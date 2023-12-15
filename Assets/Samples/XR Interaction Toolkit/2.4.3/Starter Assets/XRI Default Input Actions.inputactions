@@ -2197,6 +2197,34 @@
                     "isPartOfComposite": false
                 }
             ]
+        },
+        {
+            "name": "Test",
+            "id": "dfcde671-84f5-40a3-a040-0d9a694467a4",
+            "actions": [
+                {
+                    "name": "Switch",
+                    "type": "Button",
+                    "id": "39d9c237-f9c9-4db4-9409-34b13f9d4835",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "Press",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "60aad007-7ee0-4636-a48b-f6bba0e83cbf",
+                    "path": "<XRController>{RightHand}/{PrimaryButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Switch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
         }
     ],
     "controlSchemes": [
