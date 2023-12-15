@@ -4,7 +4,7 @@ Projektarbeit Gruppe 1 Vertiefungsprofil 1 (WiSe2023)
 Showcase-Anwendung zum Erleben von optischen Illusionen in Virtual Reality  
 Gruppe: Tristan Bäumer, Ove Brent Klasen und Jan Ole Petersen  
 
-##Welche Hardware wird für die Anwendung benötigt?  
+## Welche Hardware wird für die Anwendung benötigt?  
 TODO  
 
 ## Wie kann die Anwendung installiert werden?  
@@ -12,5 +12,5 @@ Zur Nutzung dieser Anwendung wird Unity benötigt. Die Entwicklung erfolgte dabe
 
 TODO: Genauere Anleitungen hinzufügen  
 
-##Wie kann die Anwendung gestartet werden?  
+## Wie kann die Anwendung gestartet werden?  
 TODO  
