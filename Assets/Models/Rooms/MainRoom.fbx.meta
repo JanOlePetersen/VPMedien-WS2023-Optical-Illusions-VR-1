@@ -3,7 +3,27 @@ guid: 9e16b093d300aa342b269030ed459efb
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: 59bd6330015130e46b4a755e6f52771c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TutorialWallWindow
+    second: {fileID: 2100000, guid: 5b8ed6e25440dab48a01959fb7601fa6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TutorialWallWindowOutside
+    second: {fileID: 2100000, guid: 5bb628c091d1dd04bae3dc5eb1d000b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: WallMetalDarkLighter
+    second: {fileID: 2100000, guid: 6c300988e1f3956458a72fba770f5c6a, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

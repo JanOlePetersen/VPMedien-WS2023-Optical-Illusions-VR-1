@@ -1,0 +1,57 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class OpenDoor : MonoBehaviour
+{
+    public InputActionReference toggleReference = null;
+
+    public GameObject Door;
+
+    public GameObject DoorKnob;
+
+    public GameObject DoorWheel;
+
+    public bool nearDoor = false;
+
+    public int TestValue = 0;
+
+    public int TestValue2;
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        toggleReference.action.started += Open;
+
+    }
+
+    void OnDestroy()
+    {
+        toggleReference.action.started -= Open;
+    }
+
+    private void OnTriggerEnter(Collider collider)
+    {
+       
+            nearDoor = true;
+            TestValue2++;
+        
+       
+    }
+
+    private void OnTriggerExit(Collider collider)
+    {
+        nearDoor = false;
+        TestValue2++;
+    }
+
+    void Open(InputAction.CallbackContext context)
+    {
+        if (nearDoor == true)
+        {
+            TestValue++;
+            Door.transform.Rotate(0.0f, -102.0f, 0.0f);
+        }
+    }
+}
