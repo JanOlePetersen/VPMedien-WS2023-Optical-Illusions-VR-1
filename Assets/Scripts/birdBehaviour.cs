@@ -29,8 +29,6 @@ namespace ColorIllusionBehaviour
                 Vector3 offset = new Vector3(0, 0, 0.1f);
                 cloned.transform.position = controller.transform.position + offset;
                 cloned.transform.rotation = controller.transform.rotation;
-                
-                ForceSelect(cloned.GetComponent<XRGrabInteractable>());
 
                 clicked = false;
             }
