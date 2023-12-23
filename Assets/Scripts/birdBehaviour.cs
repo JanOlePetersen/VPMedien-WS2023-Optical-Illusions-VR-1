@@ -18,14 +18,15 @@ namespace ColorIllusionBehaviour
             {
                 controller = GameObject.Find("Right Controller");
                 cloned = Instantiate(gameObject);
-                cloned.AddComponent<Colliding>();
                 cloned.AddComponent<DestroyOnDistance>();
                 cloned.AddComponent<Behaviour>();
+                Destroy(cloned.GetComponent<Colliding>());
                 Destroy(cloned.GetComponent<CloneBird>());
                 cloned.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.None;
                 cloned.GetComponent<Rigidbody>().useGravity = true;
                 cloned.GetComponent<XRGrabInteractable>().trackPosition = true;
                 cloned.GetComponent<XRGrabInteractable>().trackRotation = true;
+                cloned.GetComponent<Rigidbody>().isKinematic = false;
                 
                 Vector3 offset = new Vector3(0, 0, 0.1f);
                 cloned.transform.position = controller.transform.position + offset;
@@ -66,7 +67,7 @@ namespace ColorIllusionBehaviour
     {
         private void OnTriggerExit(Collider collider)
         {
-            if (collider.GetType() == typeof(CapsuleCollider))
+            if (collider.gameObject.name == "Right Controller" && collider.GetType() == typeof(CapsuleCollider))
             {
                 Destroy(gameObject);
             }
@@ -75,9 +76,7 @@ namespace ColorIllusionBehaviour
 
     public class Behaviour : MonoBehaviour {
         private void OnCollisionEnter (Collision collision) {
-            Debug.Log(collision.gameObject.name);
-            //TODO correct Target Collider names
-            if (collision.gameObject.name == "Target1" || collision.gameObject.name ==  "Target2" || collision.gameObject.name ==  "Target3") {
+            if (collision.gameObject.name == "TargetPosBird") {
                 float x = collision.gameObject.transform.position.x;
                 float y = collision.gameObject.transform.position.y;
                 float z = collision.gameObject.transform.position.z;
@@ -89,11 +88,37 @@ namespace ColorIllusionBehaviour
                 constraints = RigidbodyConstraints.FreezePositionZ;                
                 gameObject.GetComponent<Rigidbody>().constraints = constraints;
 
-                Destroy(gameObject.GetComponent<Colliding>());
-                gameObject.GetComponent<ParticleSystem>().Stop();
+                Destroy(gameObject.GetComponent<DestroyOnDistance>());
 
-                gameObject.transform.position = newPos;
+                gameObject.GetComponent<ParticleSystem>().Stop();
+                
                 gameObject.GetComponent<Rigidbody>().velocity = new Vector3(0, 0, 0);
+                gameObject.transform.position = newPos;
+            }
+        }
+
+        private void OnTriggerEnter (Collider collider) {
+            if (collider.gameObject.name == "Right Controller" && collider.GetType() == typeof(CapsuleCollider))
+            {
+                var constraints = gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.None;
+                gameObject.AddComponent<DestroyOnDistance>();
+            }
+            if (collider.GetType() == typeof(SphereCollider)) {
+                Destroy(gameObject.GetComponent<Colliding>());
+            }
+        }
+        private void OnTriggerExit (Collider collider) {
+            if (collider.gameObject.name == "Right Controller" && collider.GetType() == typeof(CapsuleCollider))
+            {
+                var constraints = gameObject.GetComponent<Rigidbody>().constraints;
+                constraints = RigidbodyConstraints.FreezePositionX;
+                constraints = RigidbodyConstraints.FreezePositionY;
+                constraints = RigidbodyConstraints.FreezePositionZ;                
+                gameObject.GetComponent<Rigidbody>().constraints = constraints;
+                Destroy(gameObject.GetComponent<DestroyOnDistance>());
+            }
+            if (collider.GetType() == typeof(SphereCollider)) {
+                gameObject.AddComponent<Colliding>();
             }
         }
     }

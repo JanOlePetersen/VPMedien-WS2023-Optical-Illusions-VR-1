@@ -7,7 +7,6 @@ namespace ManageSphereBehaviour
     public class CollidingSizeObject : MonoBehaviour {
 
         private void OnCollisionEnter (Collision collision) {
-            Debug.Log(collision.gameObject.name);
             if (collision.gameObject.name == "Target1" || collision.gameObject.name ==  "Target2" || collision.gameObject.name ==  "Target3") {
                 float x = collision.gameObject.transform.position.x;
                 float y = collision.gameObject.transform.position.y + 0.2f;
