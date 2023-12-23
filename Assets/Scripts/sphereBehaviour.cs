@@ -6,7 +6,7 @@ namespace ManageSphereBehaviour
 {
     public class CollidingSizeObject : MonoBehaviour {
 
-        private void OnCollisionEnter(Collision collision) {
+        private void OnCollisionEnter (Collision collision) {
             Debug.Log(collision.gameObject.name);
             if (collision.gameObject.name == "Target1" || collision.gameObject.name ==  "Target2" || collision.gameObject.name ==  "Target3") {
                 float x = collision.gameObject.transform.position.x;
@@ -18,7 +18,6 @@ namespace ManageSphereBehaviour
                 constraints = RigidbodyConstraints.FreezePositionX;
                 constraints = RigidbodyConstraints.FreezePositionY;
                 constraints = RigidbodyConstraints.FreezePositionZ;                
-
                 gameObject.GetComponent<Rigidbody>().constraints = constraints;
 
                 Destroy(gameObject.GetComponent<Colliding>());

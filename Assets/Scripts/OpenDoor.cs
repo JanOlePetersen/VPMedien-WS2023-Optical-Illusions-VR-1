@@ -33,11 +33,8 @@ public class OpenDoor : MonoBehaviour
 
     private void OnTriggerEnter(Collider collider)
     {
-       
-            nearDoor = true;
-            TestValue2++;
-        
-       
+        nearDoor = true;
+        TestValue2++;
     }
 
     private void OnTriggerExit(Collider collider)
