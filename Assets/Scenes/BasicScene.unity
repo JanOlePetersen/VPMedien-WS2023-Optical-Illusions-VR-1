@@ -5245,8 +5245,8 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.6
-  m_Height: 1.1
+  m_Radius: 0.4
+  m_Height: 0.6
   m_Direction: 0
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &49486219
@@ -15821,7 +15821,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 0}
+  light: {fileID: 447814058}
 --- !u!198 &199393479
 ParticleSystem:
   m_ObjectHideFlags: 0
@@ -31178,10 +31178,18 @@ PrefabInstance:
       propertyPath: m_StartingGroupMembers.Array.data[2]
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2819856895474916288, guid: 895f6f3c2d334633b5800312285058d2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3385890772825029785, guid: 895f6f3c2d334633b5800312285058d2, type: 3}
       propertyPath: m_InteractionManager
       value: 
       objectReference: {fileID: 452463680}
+    - target: {fileID: 3415145736139425353, guid: 895f6f3c2d334633b5800312285058d2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3711799367079663623, guid: 895f6f3c2d334633b5800312285058d2, type: 3}
       propertyPath: m_RayInteractor
       value: 
@@ -52487,7 +52495,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &830303500
 Transform:
   m_ObjectHideFlags: 0
@@ -63424,7 +63432,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 0}
+  light: {fileID: 447814058}
 --- !u!199 &975741274
 ParticleSystemRenderer:
   serializedVersion: 6

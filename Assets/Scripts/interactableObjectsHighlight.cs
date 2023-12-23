@@ -6,12 +6,20 @@ namespace ShowInteractables
         ParticleSystem mySystem;
 
         public Light light;
+        GameObject bLight = null;
 
         void Start ()
         {
             //Fetch the Material from the Renderer of the GameObject
             mySystem = gameObject.GetComponent<ParticleSystem>();
             mySystem.Stop();
+            if (light == null ) {
+                bLight = new GameObject("backupLight");
+                light = bLight.AddComponent<Light>();
+                light.color = Color.green;
+                Vector3 v = new Vector3(gameObject.transform.position.x, gameObject.transform.position.y + 0.2f, gameObject.transform.position.z);
+                bLight.transform.position = v; 
+            }
             light.enabled = false;
         }
 
