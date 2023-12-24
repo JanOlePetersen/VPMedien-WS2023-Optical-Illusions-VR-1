@@ -105,9 +105,6 @@ namespace ColorIllusionBehaviour
                 var constraints = gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.None;
                 gameObject.AddComponent<DestroyOnDistance>();
             }
-            if (collider.GetType() == typeof(SphereCollider)) {
-                Destroy(gameObject.GetComponent<Colliding>());
-            }
         }
         private void OnTriggerExit (Collider collider) {
             if (collider.gameObject.name == "Right Controller" && collider.GetType() == typeof(CapsuleCollider))
@@ -117,9 +114,8 @@ namespace ColorIllusionBehaviour
                 constraints = RigidbodyConstraints.FreezePositionY;
                 constraints = RigidbodyConstraints.FreezePositionZ;                
                 gameObject.GetComponent<Rigidbody>().constraints = constraints;
-                Destroy(gameObject.GetComponent<DestroyOnDistance>());
             }
-            if (collider.GetType() == typeof(SphereCollider)) {
+            if (collider.GetType() == typeof(SphereCollider) && gameObject.GetComponent<Colliding>() == null) {
                 gameObject.AddComponent<Colliding>();
             }
         }
