@@ -91,8 +91,10 @@ namespace ColorIllusionBehaviour
                 Destroy(gameObject.GetComponent<DestroyOnDistance>());
 
                 gameObject.GetComponent<ParticleSystem>().Stop();
-                
-                gameObject.GetComponent<Rigidbody>().velocity = new Vector3(0, 0, 0);
+                Vector3 zero = new Vector3(0, 0, 0);
+                gameObject.GetComponent<Rigidbody>().velocity = zero;
+                Quaternion q = Quaternion.Euler(zero);
+                gameObject.GetComponent<Rigidbody>().rotation = q;
                 gameObject.transform.position = newPos;
             }
         }

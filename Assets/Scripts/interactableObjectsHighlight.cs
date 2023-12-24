@@ -14,8 +14,13 @@ namespace ShowInteractables
             mySystem = gameObject.GetComponent<ParticleSystem>();
             mySystem.Stop();
             if (light == null ) {
-                bLight = new GameObject("backupLight");
-                light = bLight.AddComponent<Light>();
+                Debug.Log(GameObject.Find("backupLight"));
+                if (GameObject.Find("backupLight") == null) {
+                    bLight = new GameObject("backupLight");
+                    light = bLight.AddComponent<Light>();
+                } else {
+                    light = GameObject.Find("backupLight").AddComponent<Light>();
+                }
                 light.color = Color.green;
                 Vector3 v = new Vector3(gameObject.transform.position.x, gameObject.transform.position.y + 0.2f, gameObject.transform.position.z);
                 bLight.transform.position = v; 
