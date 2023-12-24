@@ -1309,7 +1309,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 5a4347d3179940149b3bef57f1fe3bff, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 300c0669f94114247a728af2d107be1d, type: 2}
+      objectReference: {fileID: 2100000, guid: 5d46bb438eef41d449bb7588f4a77e06, type: 2}
     - target: {fileID: -7511558181221131132, guid: 5a4347d3179940149b3bef57f1fe3bff, type: 3}
       propertyPath: m_Materials.Array.data[1]
       value: 
@@ -9358,6 +9358,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  light: {fileID: 0}
 --- !u!65 &1228588916
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -15965,6 +15966,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  light: {fileID: 0}
 --- !u!114 &1616813752
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21195,6 +21197,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  light: {fileID: 0}
 --- !u!199 &1714364801
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -21704,12 +21707,12 @@ Light:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1859193362}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 10
   m_Type: 1
   m_Shape: 0
   m_Color: {r: 0.9391687, g: 0.98018646, b: 0.990566, a: 1}
-  m_Intensity: 40
+  m_Intensity: 1
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -21748,7 +21751,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 2
+  m_Lightmapping: 4
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
@@ -22520,7 +22523,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 5a4347d3179940149b3bef57f1fe3bff, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 300c0669f94114247a728af2d107be1d, type: 2}
+      objectReference: {fileID: 2100000, guid: f989506bead56d44caa86b033de2e1e7, type: 2}
     - target: {fileID: -7511558181221131132, guid: 5a4347d3179940149b3bef57f1fe3bff, type: 3}
       propertyPath: m_Materials.Array.data[1]
       value: 
