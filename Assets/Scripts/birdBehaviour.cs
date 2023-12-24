@@ -19,6 +19,7 @@ namespace ColorIllusionBehaviour
                 controller = GameObject.Find("Right Controller");
                 cloned = Instantiate(gameObject);
                 cloned.AddComponent<DestroyOnDistance>();
+                Debug.Log("Add: Freshly Cloned");
                 cloned.AddComponent<Behaviour>();
                 Destroy(cloned.GetComponent<Colliding>());
                 Destroy(cloned.GetComponent<CloneBird>());
@@ -28,7 +29,7 @@ namespace ColorIllusionBehaviour
                 cloned.GetComponent<XRGrabInteractable>().trackRotation = true;
                 cloned.GetComponent<Rigidbody>().isKinematic = false;
                 
-                Vector3 offset = new Vector3(0, 0, 0.1f);
+                Vector3 offset = new Vector3(0, 0, 0.15f);
                 cloned.transform.position = controller.transform.position + offset;
                 cloned.transform.rotation = controller.transform.rotation;
 
@@ -67,7 +68,10 @@ namespace ColorIllusionBehaviour
     {
         private void OnTriggerExit(Collider collider)
         {
-            if (collider.gameObject.name == "Right Controller" && collider.GetType() == typeof(CapsuleCollider))
+            GameObject controller = GameObject.Find("Right Controller");
+            Vector3 diff = controller.transform.position - gameObject.transform.position;
+            var num = System.Math.Abs(diff.x) + System.Math.Abs(diff.y) + System.Math.Abs(diff.z);
+            if (collider.gameObject.name == "Right Controller Capsule" && num > 0.5f)
             {
                 Destroy(gameObject);
             }
@@ -75,12 +79,14 @@ namespace ColorIllusionBehaviour
     }
 
     public class Behaviour : MonoBehaviour {
+        Vector3 newPos;
         private void OnCollisionEnter (Collision collision) {
             if (collision.gameObject.name == "TargetPosBird") {
                 float x = collision.gameObject.transform.position.x;
                 float y = collision.gameObject.transform.position.y;
                 float z = collision.gameObject.transform.position.z;
-                Vector3 newPos = new Vector3(x, y, z);
+                newPos = new Vector3(x, y, z);
+                
                 
                 var constraints = gameObject.GetComponent<Rigidbody>().constraints;
                 constraints = RigidbodyConstraints.FreezePositionX;
@@ -89,6 +95,7 @@ namespace ColorIllusionBehaviour
                 gameObject.GetComponent<Rigidbody>().constraints = constraints;
 
                 Destroy(gameObject.GetComponent<DestroyOnDistance>());
+                Debug.Log("Remove: On Sphere Collider");
 
                 gameObject.GetComponent<ParticleSystem>().Stop();
                 Vector3 zero = new Vector3(0, 0, 0);
@@ -99,15 +106,24 @@ namespace ColorIllusionBehaviour
             }
         }
 
-        private void OnTriggerEnter (Collider collider) {
-            if (collider.gameObject.name == "Right Controller" && collider.GetType() == typeof(CapsuleCollider))
-            {
-                var constraints = gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.None;
+        private void OnCollisionExit (Collision collision) {
+            Vector3 diff = newPos - gameObject.transform.position;
+            var num = System.Math.Abs(diff.x) + System.Math.Abs(diff.y) + System.Math.Abs(diff.z);
+            Debug.Log(num);
+            if (collision.gameObject.name == "TargetPosBird" && num > 0.1f) {
+                Debug.Log("Add: Not Target Position");
                 gameObject.AddComponent<DestroyOnDistance>();
             }
         }
+
+        private void OnTriggerEnter (Collider collider) {
+            if (collider.gameObject.name == "Right Controller Capsule")
+            {
+                var constraints = gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.None;
+            }
+        }
         private void OnTriggerExit (Collider collider) {
-            if (collider.gameObject.name == "Right Controller" && collider.GetType() == typeof(CapsuleCollider))
+            if (collider.gameObject.name == "Right Controller Capsule")
             {
                 var constraints = gameObject.GetComponent<Rigidbody>().constraints;
                 constraints = RigidbodyConstraints.FreezePositionX;
