@@ -23,6 +23,18 @@ public class ChangeRoom : MonoBehaviour
 
     public GameObject instance4;
 
+    public GameObject r1;
+
+    public GameObject r1i0;
+
+    public GameObject r1i1;
+
+    public GameObject r1color;
+
+    public GameObject r1nocolor;
+
+    public GameObject tutorial;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -38,7 +50,7 @@ public class ChangeRoom : MonoBehaviour
     // Update is called once per frame
     void Switch(InputAction.CallbackContext context)
     {
-        if (RoomCounter < 6) {
+        if (RoomCounter < 9) {
             RoomCounter += 1;
         }
 
@@ -48,35 +60,52 @@ public class ChangeRoom : MonoBehaviour
         {
             case 0:
                 room1.SetActive(true);
+                tutorial.SetActive(true);
                 room3.SetActive(false);
                 break;
 
             case 1:
-                instance1.SetActive(true);
-                room1.SetActive(false);
+                r1i0.SetActive(true);
+                tutorial.SetActive(false);
                 break;
 
             case 2:
+                r1i1.SetActive(true);
+                room1.SetActive(false);
+                r1i0.SetActive(false);
+                break;
+
+            case 3:
+                r1color.SetActive(true);
+                r1nocolor.SetActive(false);
+                break;
+
+            case 4:
+                instance1.SetActive(true);
+                r1.SetActive(false);
+                break;
+
+            case 5:
                 room2.SetActive(true);
                 instance1.SetActive(false);
                 break;
 
-            case 3:
+            case 6:
                 instance2.SetActive(true);
                 room2.SetActive(false);
                 break;
 
-            case 4:
+            case 7:
                 instance3.SetActive(true);
                 instance2.SetActive(false);
                 break;
 
-            case 5:
+            case 8:
                 instance4.SetActive(true);
                 instance3.SetActive(false);
                 break;
 
-            case 6:
+            case 9:
                 room3.SetActive(true);
                 instance4.SetActive(false);
                 break;
