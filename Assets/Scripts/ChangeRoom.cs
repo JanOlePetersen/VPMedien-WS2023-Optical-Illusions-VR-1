@@ -77,11 +77,12 @@ public class ChangeRoom : MonoBehaviour
 
             case 3:
                 r1color.SetActive(true);
+                room2.SetActive(true);
                 r1nocolor.SetActive(false);
                 break;
 
             case 4:
-                instance1.SetActive(true);
+                
                 r1.SetActive(false);
                 break;
 
