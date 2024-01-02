@@ -65,24 +65,28 @@ public class ChangeRoom : MonoBehaviour
                 break;
 
             case 1:
+                r1.SetActive(true);
                 r1i0.SetActive(true);
                 tutorial.SetActive(false);
                 break;
 
             case 2:
                 r1i1.SetActive(true);
+                r1nocolor.SetActive(true);
                 room1.SetActive(false);
+                room2.SetActive(true);
                 r1i0.SetActive(false);
                 break;
 
             case 3:
                 r1color.SetActive(true);
-                room2.SetActive(true);
+                
                 r1nocolor.SetActive(false);
                 break;
 
             case 4:
-                
+                r1color.SetActive(false);
+                r1i1.SetActive(false);
                 r1.SetActive(false);
                 break;
 
