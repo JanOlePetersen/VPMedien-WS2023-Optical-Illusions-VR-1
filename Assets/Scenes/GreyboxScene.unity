@@ -5990,7 +5990,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5aec4f056bd1c4948b62d7841329fe28, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.1632292
+      value: -1.218
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5aec4f056bd1c4948b62d7841329fe28, type: 3}
       propertyPath: m_LocalRotation.w
@@ -11429,7 +11429,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 0}
+  emisisonMaterial: {fileID: 0}
 --- !u!65 &1228588916
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11639,6 +11639,67 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 5db311ffa5f7a764aa24fdcca7413cb2, type: 3}
   m_PrefabInstance: {fileID: 1262326508}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1267449457
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.4895
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.9313
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.5781
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.49999994
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.50000006
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.50000006
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999997
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 300c0669f94114247a728af2d107be1d, type: 2}
+    - target: {fileID: 919132149155446097, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+      propertyPath: m_Name
+      value: CableHolder
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
 --- !u!1001 &1269720165
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18614,7 +18675,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 0}
+  emisisonMaterial: {fileID: 0}
 --- !u!114 &1616813752
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23935,7 +23996,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 0}
+  emisisonMaterial: {fileID: 0}
 --- !u!199 &1714364801
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -31876,3 +31937,4 @@ SceneRoots:
   - {fileID: 576217353}
   - {fileID: 1050070687}
   - {fileID: 860975153}
+  - {fileID: 1267449457}
