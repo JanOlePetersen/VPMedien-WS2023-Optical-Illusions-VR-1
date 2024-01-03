@@ -157,7 +157,7 @@ Transform:
   m_GameObject: {fileID: 43119205}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 6.593, y: 0.314, z: 1.529}
+  m_LocalPosition: {x: 6.593, y: 0.3137, z: 1.529}
   m_LocalScale: {x: 0.3, y: 0.15, z: 0.15}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -175,7 +175,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 830303502}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &43119208
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -5017,10 +5017,10 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
+  m_RenderingLayerMask: 17
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: e1b4debff657aa94293a2e4e5f15b8a0, type: 2}
+  - {fileID: 2100000, guid: d1396ccd96a153b47a5c1edfd34a46f3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5226,6 +5226,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 01a5b31a3b23f5a41947ab1f72ea6287, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  clone: {fileID: 8488800465457170928, guid: 26e65ae2fe14c0540a04cd54d8f086e8, type: 3}
 --- !u!136 &43119216
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -5313,7 +5314,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &49486223
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -10412,7 +10413,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &97704496
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -15517,7 +15518,6 @@ Transform:
   - {fileID: 1783861103}
   - {fileID: 1968780825}
   - {fileID: 657584878}
-  - {fileID: 447814059}
   m_Father: {fileID: 452463681}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &199393471
@@ -15821,7 +15821,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 0}
 --- !u!198 &199393479
 ParticleSystem:
   m_ObjectHideFlags: 0
@@ -20670,7 +20670,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &250296362
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -25992,7 +25992,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &447749810
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -31040,124 +31040,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 447749807}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &447814056
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 447814059}
-  - component: {fileID: 447814058}
-  - component: {fileID: 447814057}
-  m_Layer: 0
-  m_Name: LeftoverInteractionsLight
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!114 &447814057
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 447814056}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Version: 3
-  m_UsePipelineSettings: 1
-  m_AdditionalLightsShadowResolutionTier: 2
-  m_LightLayerMask: 1
-  m_RenderingLayers: 1
-  m_CustomShadowLayers: 0
-  m_ShadowLayerMask: 1
-  m_ShadowRenderingLayers: 1
-  m_LightCookieSize: {x: 1, y: 1}
-  m_LightCookieOffset: {x: 0, y: 0}
-  m_SoftShadowQuality: 0
---- !u!108 &447814058
-Light:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 447814056}
-  m_Enabled: 1
-  serializedVersion: 10
-  m_Type: 2
-  m_Shape: 0
-  m_Color: {r: 0.91832316, g: 1, b: 0, a: 1}
-  m_Intensity: 10
-  m_Range: 5
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
-  m_CookieSize: 10
-  m_Shadows:
-    m_Type: 0
-    m_Resolution: -1
-    m_CustomResolution: -1
-    m_Strength: 1
-    m_Bias: 0.05
-    m_NormalBias: 0.4
-    m_NearPlane: 0.2
-    m_CullingMatrixOverride:
-      e00: 1
-      e01: 0
-      e02: 0
-      e03: 0
-      e10: 0
-      e11: 1
-      e12: 0
-      e13: 0
-      e20: 0
-      e21: 0
-      e22: 1
-      e23: 0
-      e30: 0
-      e31: 0
-      e32: 0
-      e33: 1
-    m_UseCullingMatrixOverride: 0
-  m_Cookie: {fileID: 0}
-  m_DrawHalo: 0
-  m_Flare: {fileID: 0}
-  m_RenderMode: 0
-  m_CullingMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RenderingLayerMask: 1
-  m_Lightmapping: 4
-  m_LightShadowCasterMode: 0
-  m_AreaSize: {x: 1, y: 1}
-  m_BounceIntensity: 1
-  m_ColorTemperature: 6570
-  m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_UseBoundingSphereOverride: 0
-  m_UseViewFrustumForShadowCasterCull: 1
-  m_ShadowRadius: 0
-  m_ShadowAngle: 0
---- !u!4 &447814059
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 447814056}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -0.12, y: 1.16, z: 1.61}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 113554827}
-  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!1001 &452463679
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -31741,7 +31623,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &541512546
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -36840,7 +36722,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &644158864
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -41939,7 +41821,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &657584880
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -47017,7 +46899,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 43119206}
-  - {fileID: 830303500}
   - {fileID: 502005688}
   - {fileID: 858907102}
   - {fileID: 942961121}
@@ -47424,7 +47305,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &797670198
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -52484,124 +52365,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41ee4efa291117c4baa15705e0ddb054, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!1 &830303499
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 830303500}
-  - component: {fileID: 830303502}
-  - component: {fileID: 830303501}
-  m_Layer: 0
-  m_Name: BirdLight
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &830303500
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 830303499}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 6.593, y: 0.445, z: 1.529}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 693636096}
-  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
---- !u!114 &830303501
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 830303499}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Version: 3
-  m_UsePipelineSettings: 1
-  m_AdditionalLightsShadowResolutionTier: 2
-  m_LightLayerMask: 1
-  m_RenderingLayers: 1
-  m_CustomShadowLayers: 0
-  m_ShadowLayerMask: 1
-  m_ShadowRenderingLayers: 1
-  m_LightCookieSize: {x: 1, y: 1}
-  m_LightCookieOffset: {x: 0, y: 0}
-  m_SoftShadowQuality: 0
---- !u!108 &830303502
-Light:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 830303499}
-  m_Enabled: 1
-  serializedVersion: 10
-  m_Type: 2
-  m_Shape: 0
-  m_Color: {r: 0.91832316, g: 1, b: 0, a: 1}
-  m_Intensity: 0.1
-  m_Range: 0.2
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
-  m_CookieSize: 10
-  m_Shadows:
-    m_Type: 0
-    m_Resolution: -1
-    m_CustomResolution: -1
-    m_Strength: 1
-    m_Bias: 0.05
-    m_NormalBias: 0.4
-    m_NearPlane: 0.2
-    m_CullingMatrixOverride:
-      e00: 1
-      e01: 0
-      e02: 0
-      e03: 0
-      e10: 0
-      e11: 1
-      e12: 0
-      e13: 0
-      e20: 0
-      e21: 0
-      e22: 1
-      e23: 0
-      e30: 0
-      e31: 0
-      e32: 0
-      e33: 1
-    m_UseCullingMatrixOverride: 0
-  m_Cookie: {fileID: 0}
-  m_DrawHalo: 0
-  m_Flare: {fileID: 0}
-  m_RenderMode: 0
-  m_CullingMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RenderingLayerMask: 1
-  m_Lightmapping: 4
-  m_LightShadowCasterMode: 0
-  m_AreaSize: {x: 1, y: 1}
-  m_BounceIntensity: 1
-  m_ColorTemperature: 6570
-  m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_UseBoundingSphereOverride: 0
-  m_UseViewFrustumForShadowCasterCull: 1
-  m_ShadowRadius: 0
-  m_ShadowAngle: 0
 --- !u!1 &831931043
 GameObject:
   m_ObjectHideFlags: 0
@@ -52958,7 +52721,7 @@ Transform:
   m_GameObject: {fileID: 892098864}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.553, y: 0.644, z: 1.529}
+  m_LocalPosition: {x: 1.561, y: 0.644, z: 1.529}
   m_LocalScale: {x: 0.15, y: 0.15, z: 0.15}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -52976,7 +52739,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &892098867
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -58087,7 +57850,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &903110211
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -63650,7 +63413,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 0}
 --- !u!199 &975741274
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -68499,7 +68262,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &999554501
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -73598,7 +73361,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &1019691585
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -79242,7 +79005,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &1674785250
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -84341,7 +84104,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &1783861105
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -89658,7 +89421,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  light: {fileID: 447814058}
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!199 &1968780827
 ParticleSystemRenderer:
   serializedVersion: 6
