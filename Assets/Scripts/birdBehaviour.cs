@@ -102,7 +102,6 @@ namespace ColorIllusionBehaviour
                 rigidBody.rotation = q;
                 gameObject.transform.position = newPos;
                 gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.FreezeAll;
-                Debug.Log("freeze");
                 collider = collision.gameObject.GetComponent<CapsuleCollider>();
                 collider.enabled = false;
 
@@ -123,7 +122,6 @@ namespace ColorIllusionBehaviour
                 collider.enabled = true;
                 rigidBody.detectCollisions = true;
                 rigidBody.useGravity = true;
-                Debug.Log("unfreeze");
                 rigidBody.constraints = RigidbodyConstraints.None;
             }
         }
