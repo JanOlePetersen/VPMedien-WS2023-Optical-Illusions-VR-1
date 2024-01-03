@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 3
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 2100000, guid: 3ad90f5568ac94542a7c1227a42bdbb7, type: 2}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 119ec07f1c7ed204db46bd8465fd5a50, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 0.28
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.05068902, g: 0.06344856, b: 0.08603925, a: 0.28}
+  m_IndirectSpecularColor: {r: 0.03329201, g: 0.087054506, b: 0.098837264, a: 0.28}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -11645,19 +11645,19 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 543450652150954266}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.4895
+      value: -0.52282095
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.9313
+      value: 3.8608837
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.5781
+      value: -1.9448535
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
       propertyPath: m_LocalRotation.w
@@ -11700,6 +11700,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+--- !u!4 &1267449458 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 5adebc49e6de4cf428368190d2c285af, type: 3}
+  m_PrefabInstance: {fileID: 1267449457}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1269720165
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -26162,6 +26167,7 @@ Transform:
   - {fileID: 1208085142}
   - {fileID: 952980531}
   - {fileID: 1091356265}
+  - {fileID: 1267449458}
   m_Father: {fileID: 4924972723266920505}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &544820180172817329
@@ -31937,4 +31943,3 @@ SceneRoots:
   - {fileID: 576217353}
   - {fileID: 1050070687}
   - {fileID: 860975153}
-  - {fileID: 1267449457}
