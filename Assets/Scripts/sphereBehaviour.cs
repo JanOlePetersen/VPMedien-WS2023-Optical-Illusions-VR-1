@@ -24,7 +24,13 @@ namespace ManageSphereBehaviour
                 gameObject.GetComponent<ParticleSystem>().Stop();
 
                 gameObject.transform.position = newPos;
-                gameObject.GetComponent<Rigidbody>().velocity = new Vector3(0, 0, 0);
+                Vector3 zero = new Vector3(0, 0, 0);
+                gameObject.GetComponent<Rigidbody>().velocity = zero;
+                Quaternion q = Quaternion.Euler(zero);
+                gameObject.GetComponent<Rigidbody>().rotation = q;
+
+                collision.gameObject.GetComponent<CapsuleCollider>().enabled = false;
+                gameObject.GetComponent<Rigidbody>().detectCollisions = false;
             }
         }
     }

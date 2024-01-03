@@ -81,7 +81,7 @@ namespace ColorIllusionBehaviour
         Vector3 newPos;
         public bool onTarget = false;
         private Collider collider;
-        private RigidBody rigidBody;
+        private Rigidbody rigidBody;
         private int i = 0;
         private void OnCollisionEnter (Collision collision) {
             if (collision.gameObject.name == "TargetPosBird") {
@@ -90,25 +90,21 @@ namespace ColorIllusionBehaviour
                 float z = collision.gameObject.transform.position.z;
                 newPos = new Vector3(x, y, z);
                 
-                
-                var constraints = gameObject.GetComponent<Rigidbody>().constraints;
-                constraints = RigidbodyConstraints.FreezePositionX;
-                constraints = RigidbodyConstraints.FreezePositionY;
-                constraints = RigidbodyConstraints.FreezePositionZ;                
-                gameObject.GetComponent<Rigidbody>().constraints = constraints;
+                rigidBody = gameObject.GetComponent<Rigidbody>();
 
                 Destroy(gameObject.GetComponent<DestroyOnDistance>());
 
+                rigidBody.useGravity = false;
                 gameObject.GetComponent<ParticleSystem>().Stop();
                 Vector3 zero = new Vector3(0, 0, 0);
-                gameObject.GetComponent<Rigidbody>().velocity = zero;
+                rigidBody.velocity = zero;
                 Quaternion q = Quaternion.Euler(zero);
-                gameObject.GetComponent<Rigidbody>().rotation = q;
+                rigidBody.rotation = q;
                 gameObject.transform.position = newPos;
+                gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.FreezeAll;
+                Debug.Log("freeze");
                 collider = collision.gameObject.GetComponent<CapsuleCollider>();
                 collider.enabled = false;
-                rigidBody = collision.gameObject.GetComponent<RigidBody>();
-                rigidBody.enabled = false;
 
                 onTarget = true;
             }
@@ -125,7 +121,10 @@ namespace ColorIllusionBehaviour
                 onTarget = false;
                 i = 0;
                 collider.enabled = true;
-                rigidBody.enabled = true;
+                rigidBody.detectCollisions = true;
+                rigidBody.useGravity = true;
+                Debug.Log("unfreeze");
+                rigidBody.constraints = RigidbodyConstraints.None;
             }
         }
 
