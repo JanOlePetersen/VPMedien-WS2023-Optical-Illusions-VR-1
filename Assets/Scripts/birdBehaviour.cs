@@ -9,6 +9,7 @@ namespace ColorIllusionBehaviour
     public class CloneBird : MonoBehaviour
     {
         GameObject cloned, controller;
+        public GameObject clone;
         static bool clicked = false;
         static bool nearBird = false;
 
@@ -17,10 +18,9 @@ namespace ColorIllusionBehaviour
             if (clicked && nearBird)
             {
                 controller = GameObject.Find("Right Controller");
-                cloned = Instantiate(gameObject);
+                cloned = Instantiate(clone);
                 cloned.AddComponent<DestroyOnDistance>();
                 cloned.AddComponent<Behaviour>();
-                Destroy(cloned.GetComponent<Colliding>());
                 Destroy(cloned.GetComponent<CloneBird>());
                 cloned.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.None;
                 cloned.GetComponent<Rigidbody>().useGravity = true;
@@ -28,7 +28,7 @@ namespace ColorIllusionBehaviour
                 cloned.GetComponent<XRGrabInteractable>().trackRotation = true;
                 cloned.GetComponent<Rigidbody>().isKinematic = false;
                 
-                Vector3 offset = new Vector3(0, 0, 0.15f);
+                Vector3 offset = new Vector3(0, 0.1f, 0);
                 cloned.transform.position = controller.transform.position + offset;
                 cloned.transform.rotation = controller.transform.rotation;
 
