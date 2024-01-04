@@ -27,7 +27,7 @@ namespace ColorIllusionBehaviour
                 cloned.GetComponent<XRGrabInteractable>().trackPosition = true;
                 cloned.GetComponent<XRGrabInteractable>().trackRotation = true;
                 cloned.GetComponent<Rigidbody>().isKinematic = false;
-                
+
                 Vector3 offset = new Vector3(0, 0.1f, 0);
                 cloned.transform.position = controller.transform.position + offset;
                 cloned.transform.rotation = controller.transform.rotation;
@@ -77,19 +77,22 @@ namespace ColorIllusionBehaviour
         }
     }
 
-    public class Behaviour : MonoBehaviour {
+    public class Behaviour : MonoBehaviour
+    {
         Vector3 newPos;
         public bool onTarget = false;
         private Collider collider;
         private Rigidbody rigidBody;
         private int i = 0;
-        private void OnCollisionEnter (Collision collision) {
-            if (collision.gameObject.name == "TargetPosBird") {
+        private void OnCollisionEnter(Collision collision)
+        {
+            if (collision.gameObject.name == "TargetPosBird")
+            {
                 float x = collision.gameObject.transform.position.x;
                 float y = collision.gameObject.transform.position.y;
                 float z = collision.gameObject.transform.position.z;
                 newPos = new Vector3(x, y, z);
-                
+
                 rigidBody = gameObject.GetComponent<Rigidbody>();
 
                 Destroy(gameObject.GetComponent<DestroyOnDistance>());
@@ -109,13 +112,16 @@ namespace ColorIllusionBehaviour
             }
         }
 
-        void Update () {
-            if (onTarget && i == 0) {
+        void Update()
+        {
+            if (onTarget && i == 0)
+            {
                 i++;
-            } 
+            }
             Vector3 diff = newPos - gameObject.transform.position;
             var num = System.Math.Abs(diff.x) + System.Math.Abs(diff.y) + System.Math.Abs(diff.z);
-            if (onTarget && num > 0.1f) {
+            if (onTarget && num > 0.1f)
+            {
                 gameObject.AddComponent<DestroyOnDistance>();
                 onTarget = false;
                 i = 0;
@@ -126,23 +132,22 @@ namespace ColorIllusionBehaviour
             }
         }
 
-        private void OnTriggerEnter (Collider collider) {
+        private void OnTriggerEnter(Collider collider)
+        {
             if (collider.gameObject.name == "Right Controller Capsule")
             {
                 var constraints = gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.None;
             }
         }
-        private void OnTriggerExit (Collider collider) {
+        private void OnTriggerExit(Collider collider)
+        {
             if (collider.gameObject.name == "Right Controller Capsule")
             {
                 var constraints = gameObject.GetComponent<Rigidbody>().constraints;
                 constraints = RigidbodyConstraints.FreezePositionX;
                 constraints = RigidbodyConstraints.FreezePositionY;
-                constraints = RigidbodyConstraints.FreezePositionZ;                
+                constraints = RigidbodyConstraints.FreezePositionZ;
                 gameObject.GetComponent<Rigidbody>().constraints = constraints;
-            }
-            if (collider.GetType() == typeof(SphereCollider) && gameObject.GetComponent<Colliding>() == null) {
-                gameObject.AddComponent<Colliding>();
             }
         }
     }
