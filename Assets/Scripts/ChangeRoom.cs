@@ -43,6 +43,14 @@ public class ChangeRoom : MonoBehaviour
 
     public GameObject r2transition;
 
+    public GameObject r3;
+
+    public GameObject r3i0;
+
+    public GameObject r3i1;
+
+    public GameObject r3i2;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -119,21 +127,23 @@ public class ChangeRoom : MonoBehaviour
 
             //Transition to R3
             case 7:
-                instance3.SetActive(true);
+                r3.SetActive(true);
+                r3i0.SetActive(true);
+                r3i2.SetActive(true);
                 r2transition.SetActive(false);
                 r2i1.SetActive(false);
                 break;
 
             //R3
             case 8:
-                instance3.SetActive(true);
+                r3i1.SetActive(true);
                 r2.SetActive(false);
                 break;
 
             //R4
             case 9:
                 instance4.SetActive(true);
-                instance3.SetActive(false);
+                r3.SetActive(false);
                 break;
 
             //Main Room End
