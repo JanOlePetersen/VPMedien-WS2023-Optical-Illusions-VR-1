@@ -86,7 +86,7 @@ namespace ColorIllusionBehaviour
         private int i = 0;
         private void OnCollisionEnter(Collision collision)
         {
-            if (collision.gameObject.name == "TargetPosBird")
+            if (collision.gameObject.name == "BirdTarget1" || collision.gameObject.name == "BirdTarget2" || collision.gameObject.name == "BirdTarget3" || collision.gameObject.name == "BirdTarget4" || collision.gameObject.name == "BirdTarget5")
             {
                 float x = collision.gameObject.transform.position.x;
                 float y = collision.gameObject.transform.position.y;
