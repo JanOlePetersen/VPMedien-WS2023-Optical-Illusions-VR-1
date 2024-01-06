@@ -9,6 +9,7 @@ namespace ColorIllusionBehaviour
     public class CloneBird : MonoBehaviour
     {
         GameObject cloned, controller;
+
         public GameObject clone;
         static bool clicked = false;
         static bool nearBird = false;
@@ -84,6 +85,14 @@ namespace ColorIllusionBehaviour
         private Collider collider;
         private Rigidbody rigidBody;
         private int i = 0;
+        public Material targetMat; // get color from Parent?
+        private Material birdMat;
+
+        void Start () 
+        {
+            birdMat = gameObject.GetComponent<MeshRenderer>().material;
+        }
+
         private void OnCollisionEnter(Collision collision)
         {
             if (collision.gameObject.name == "BirdTarget1" || collision.gameObject.name == "BirdTarget2" || collision.gameObject.name == "BirdTarget3" || collision.gameObject.name == "BirdTarget4" || collision.gameObject.name == "BirdTarget5")
@@ -107,6 +116,9 @@ namespace ColorIllusionBehaviour
                 gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.FreezeAll;
                 collider = collision.gameObject.GetComponent<CapsuleCollider>();
                 collider.enabled = false;
+                if (birdMat == targetMat) {
+                    collider.gameObject.GetComponent<MeshRenderer>().material = targetMat;
+                }
 
                 onTarget = true;
             }
