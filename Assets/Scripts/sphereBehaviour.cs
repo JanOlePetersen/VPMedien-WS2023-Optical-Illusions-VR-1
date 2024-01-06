@@ -9,7 +9,7 @@ public class CollidingSizeObject : MonoBehaviour
     {
         if (collision.gameObject.name == "Target1" || collision.gameObject.name == "Target2" || collision.gameObject.name == "Target3")
         {
-            float x = collision.gameObject.transform.position.x + 0.09f;
+            float x = collision.gameObject.transform.position.x + 0.085f;
             float y = collision.gameObject.transform.position.y;
             float z = collision.gameObject.transform.position.z - 0.54f;
             Vector3 newPos = new Vector3(x, y, z);
