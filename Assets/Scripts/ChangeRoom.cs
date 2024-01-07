@@ -43,28 +43,6 @@ public class ChangeRoom : MonoBehaviour
 
     public GameObject r2transition;
 
-    public GameObject r3;
-
-    public GameObject r3i0;
-
-    public GameObject r3i1;
-
-    public GameObject r3i2;
-
-    public GameObject r4;
-
-    public GameObject r4i0;
-
-    public GameObject r4i1;
-
-    public GameObject r4i2;
-
-    public GameObject r4Transition;
-
-    public GameObject r4Door;
-
-    public GameObject r4RemainsR3;
-
     // Start is called before the first frame update
     void Start()
     {
@@ -80,7 +58,7 @@ public class ChangeRoom : MonoBehaviour
     // Update is called once per frame
     void Switch(InputAction.CallbackContext context)
     {
-        if (RoomCounter < 12) {
+        if (RoomCounter < 10) {
             RoomCounter += 1;
         }
 
@@ -92,13 +70,13 @@ public class ChangeRoom : MonoBehaviour
             case 0:
                 room1.SetActive(true);
                 tutorial.SetActive(true);
-                
+                r1.SetActive(true);
                 room3.SetActive(false);
                 break;
 
             //Main Room 1, transition to R1
             case 1:
-                r1.SetActive(true);
+                
                 r1i0.SetActive(true);
                 tutorial.SetActive(false);
                 break;
@@ -141,50 +119,27 @@ public class ChangeRoom : MonoBehaviour
 
             //Transition to R3
             case 7:
-                r3.SetActive(true);
-                r3i0.SetActive(true);
-                r3i2.SetActive(true);
+                instance3.SetActive(true);
                 r2transition.SetActive(false);
                 r2i1.SetActive(false);
                 break;
 
             //R3
             case 8:
-                r3i1.SetActive(true);
-                r4.SetActive(true);
-                r4i0.SetActive(true);
+                instance3.SetActive(true);
                 r2.SetActive(false);
                 break;
 
-            //Transition to R4
-            case 9:
-                r4i1.SetActive(true);
-                r4i2.SetActive(true);
-                r4Door.SetActive(true);
-                r4RemainsR3.SetActive(true);
-                r4i0.SetActive(false);
-                r3.SetActive(false);
-                break;
-
             //R4
-            case 10:
-                r4Transition.SetActive(true);
-                room3.SetActive(true);
-                r4Door.SetActive(false);
-                r4i1.SetActive(false);
-                break;
-
-            //Transition to Main Room End
-            case 11:
-                room3.SetActive(true);
-                r4RemainsR3.SetActive(false);
+            case 9:
+                instance4.SetActive(true);
+                instance3.SetActive(false);
                 break;
 
             //Main Room End
-            case 12:
-                r4Transition.SetActive(false);
-                r4.SetActive(false);
-                r4i2.SetActive(false);
+            case 10:
+                room3.SetActive(true);
+                instance4.SetActive(false);
                 break;
         }
     }
