@@ -11,6 +11,8 @@ public class Lever : MonoBehaviour
     private bool L2Active;
     public GameObject Line1;
     public GameObject Line2;
+    public GameObject Light1Red;
+    public GameObject Light1Green;
     public Animator Door1;
     public Animator Door2;
     public Animator FinalDoor;
@@ -20,6 +22,7 @@ public class Lever : MonoBehaviour
     {
         L1Active = false;
         L2Active = false;
+        Light1Green.SetActive(false);
     }
 
     // Update is called once per frame
@@ -29,6 +32,8 @@ public class Lever : MonoBehaviour
         {
             L1Active = true;
             Line1.GetComponent<Renderer>().material.SetColor("_Color", Color.green);
+            Light1Green.SetActive(true);
+            Light1Red.SetActive(false);
             Door1.SetBool("open", true);
         }
 
@@ -39,7 +44,7 @@ public class Lever : MonoBehaviour
             Door2.SetBool("open", true);
         }
 
-        if (L1Active && L2Active)
+        if (L1Active && L2Active)//und active scene MainRoom
         {
             FinalDoor.SetBool("open", true);
         }
