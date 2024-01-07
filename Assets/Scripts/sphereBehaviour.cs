@@ -19,6 +19,7 @@ public class CollidingSizeObject : MonoBehaviour
             constraints = RigidbodyConstraints.FreezePositionY;
             constraints = RigidbodyConstraints.FreezePositionZ;
             gameObject.GetComponent<Rigidbody>().constraints = constraints;
+            gameObject.GetComponent<Rigidbody>().useGravity = false;
 
             Destroy(gameObject.GetComponent<Colliding>());
             Destroy(gameObject.GetComponent<XRGrabInteractable>());
