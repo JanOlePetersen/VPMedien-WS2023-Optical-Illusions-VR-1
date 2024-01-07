@@ -26,11 +26,11 @@ public class ColorIllusionCorrect : MonoBehaviour
         var s_targetMat = targetMat.ToString().Substring(0, 10);
         if (!used)
         {
-            if (m_target1[1].ToString().Substring(0, 10) == s_targetMat &&
-                m_target2[1].ToString().Substring(0, 10) == s_targetMat &&
-                m_target3[1].ToString().Substring(0, 10) == s_targetMat &&
-                m_target4[1].ToString().Substring(0, 10) == s_targetMat &&
-                m_target5[1].ToString().Substring(0, 10) == s_targetMat)
+            if (m_target1.ToString().Substring(0, 10) == s_targetMat &&
+                m_target2.ToString().Substring(0, 10) == s_targetMat &&
+                m_target3.ToString().Substring(0, 10) == s_targetMat &&
+                m_target4.ToString().Substring(0, 10) == s_targetMat &&
+                m_target5.ToString().Substring(0, 10) == s_targetMat)
             {
                 var materials = t_light.GetComponent<MeshRenderer>().materials;
                 materials[1] = green;

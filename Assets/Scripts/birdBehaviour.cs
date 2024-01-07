@@ -13,6 +13,12 @@ namespace ColorIllusionBehaviour
         public GameObject clone;
         static bool clicked = false;
         static bool nearBird = false;
+        private Material parentMat;
+
+        void Start() {
+            parentMat = gameObject.GetComponent<MeshRenderer>().material;
+            Debug.Log(parentMat);
+        }
 
         void Update()
         {
@@ -28,6 +34,8 @@ namespace ColorIllusionBehaviour
                 cloned.GetComponent<XRGrabInteractable>().trackPosition = true;
                 cloned.GetComponent<XRGrabInteractable>().trackRotation = true;
                 cloned.GetComponent<Rigidbody>().isKinematic = false;
+                cloned.transform.localScale = new Vector3 (0.1f, 232f * 0.12f, 107f * 0.12f);
+                cloned.GetComponent<MeshRenderer>().material = parentMat;
 
                 Vector3 offset = new Vector3(0, 0.1f, 0);
                 cloned.transform.position = controller.transform.position + offset;
@@ -80,17 +88,18 @@ namespace ColorIllusionBehaviour
 
     public class Behaviour : MonoBehaviour
     {
-        Vector3 newPos;
+        Vector3 newPos, newRot;
         public bool onTarget = false;
         private Collider collider;
         private Rigidbody rigidBody;
         private int i = 0;
-        public Material targetMat; // get color from Parent?
+        public Material targetMat;
         private Material birdMat;
 
         void Start () 
         {
             birdMat = gameObject.GetComponent<MeshRenderer>().material;
+            targetMat = GameObject.Find("TargetMat").GetComponent<MeshRenderer>().material;
         }
 
         private void OnCollisionEnter(Collision collision)
@@ -100,7 +109,8 @@ namespace ColorIllusionBehaviour
                 float x = collision.gameObject.transform.position.x;
                 float y = collision.gameObject.transform.position.y;
                 float z = collision.gameObject.transform.position.z;
-                newPos = new Vector3(x, y, z);
+                newPos = new Vector3(x, y, z - 1f);
+                newRot = new Vector3(270, 180, 90);
 
                 rigidBody = gameObject.GetComponent<Rigidbody>();
 
@@ -110,13 +120,14 @@ namespace ColorIllusionBehaviour
                 gameObject.GetComponent<ParticleSystem>().Stop();
                 Vector3 zero = new Vector3(0, 0, 0);
                 rigidBody.velocity = zero;
-                Quaternion q = Quaternion.Euler(zero);
-                rigidBody.rotation = q;
                 gameObject.transform.position = newPos;
+                Quaternion q = Quaternion.Euler(newRot);
+                gameObject.transform.rotation = q;
+                rigidBody.rotation = q;
                 gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.FreezeAll;
                 collider = collision.gameObject.GetComponent<CapsuleCollider>();
                 collider.enabled = false;
-                if (birdMat == targetMat) {
+                if (birdMat.ToString().Substring(0, 10) == targetMat.ToString().Substring(0, 10)) {
                     collider.gameObject.GetComponent<MeshRenderer>().material = targetMat;
                 }
 
