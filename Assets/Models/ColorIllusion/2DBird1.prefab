@@ -31,10 +31,10 @@ PrefabInstance:
     - target: {fileID: 2870134207389345264, guid: d5ad66119d58fd4479a40a426d0b5774, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 3c62842b587c75a44b114b88bf53cf78, type: 2}
+      objectReference: {fileID: -876546973899608171, guid: 7c29bca1235950347ba0da9fdf465d31, type: 3}
     - target: {fileID: 5454081620951931567, guid: d5ad66119d58fd4479a40a426d0b5774, type: 3}
       propertyPath: m_Name
-      value: 2DBird1 Variant
+      value: 2DBird1
       objectReference: {fileID: 0}
     - target: {fileID: 6777811551277112083, guid: d5ad66119d58fd4479a40a426d0b5774, type: 3}
       propertyPath: m_LocalPosition.x
