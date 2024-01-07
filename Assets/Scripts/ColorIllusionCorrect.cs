@@ -18,12 +18,13 @@ public class ColorIllusionCorrect : MonoBehaviour
     void Update()
     {
 
-        var m_target1 = GameObject.Find("BirdTarget1").GetComponent<MeshRenderer>().materials;
-        var m_target2 = GameObject.Find("BirdTarget2").GetComponent<MeshRenderer>().materials;
-        var m_target3 = GameObject.Find("BirdTarget3").GetComponent<MeshRenderer>().materials;
-        var m_target4 = GameObject.Find("BirdTarget4").GetComponent<MeshRenderer>().materials;
-        var m_target5 = GameObject.Find("BirdTarget5").GetComponent<MeshRenderer>().materials;
+        var m_target1 = GameObject.Find("BirdTarget1").GetComponent<MeshRenderer>().material;
+        var m_target2 = GameObject.Find("BirdTarget2").GetComponent<MeshRenderer>().material;
+        var m_target3 = GameObject.Find("BirdTarget3").GetComponent<MeshRenderer>().material;
+        var m_target4 = GameObject.Find("BirdTarget4").GetComponent<MeshRenderer>().material;
+        var m_target5 = GameObject.Find("BirdTarget5").GetComponent<MeshRenderer>().material;
         var s_targetMat = targetMat.ToString().Substring(0, 10);
+        
         if (!used)
         {
             if (m_target1.ToString().Substring(0, 10) == s_targetMat &&

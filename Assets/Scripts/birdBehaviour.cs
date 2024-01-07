@@ -13,15 +13,11 @@ namespace ColorIllusionBehaviour
         public GameObject clone;
         static bool clicked = false;
         static bool nearBird = false;
-        private Material parentMat;
+        public Material parentMat;
 
-        void Start() {
-            parentMat = gameObject.GetComponent<MeshRenderer>().material;
-            Debug.Log(parentMat);
-        }
-
-        void Update()
+        public void ActivateBird()
         {
+            clicked = true;
             if (clicked && nearBird)
             {
                 controller = GameObject.Find("Right Controller");
@@ -43,11 +39,6 @@ namespace ColorIllusionBehaviour
 
                 clicked = false;
             }
-        }
-
-        public void ActivateBird()
-        {
-            clicked = true;
         }
 
         public void DeactivateBird()
@@ -88,18 +79,20 @@ namespace ColorIllusionBehaviour
 
     public class Behaviour : MonoBehaviour
     {
-        Vector3 newPos, newRot;
-        public bool onTarget = false;
+        private Vector3 newPos, newRot;
+        private bool onTarget = false;
         private Collider collider;
         private Rigidbody rigidBody;
         private int i = 0;
-        public Material targetMat;
+        private Material targetMat;
         private Material birdMat;
+        private Material targetObjMaterial;
 
         void Start () 
         {
             birdMat = gameObject.GetComponent<MeshRenderer>().material;
             targetMat = GameObject.Find("TargetMat").GetComponent<MeshRenderer>().material;
+            targetObjMaterial = GameObject.Find("OriginalMaterial").GetComponent<MeshRenderer>().material;
         }
 
         private void OnCollisionEnter(Collision collision)
@@ -151,6 +144,7 @@ namespace ColorIllusionBehaviour
                 collider.enabled = true;
                 rigidBody.detectCollisions = true;
                 rigidBody.useGravity = true;
+                collider.gameObject.GetComponent<MeshRenderer>().material = targetObjMaterial;
                 rigidBody.constraints = RigidbodyConstraints.None;
             }
         }
