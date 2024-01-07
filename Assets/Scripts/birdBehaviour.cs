@@ -9,15 +9,12 @@ namespace ColorIllusionBehaviour
     public class CloneBird : MonoBehaviour
     {
         GameObject cloned, controller;
-
         public GameObject clone;
         static bool clicked = false;
         static bool nearBird = false;
-        public Material parentMat;
 
-        public void ActivateBird()
+        void Update()
         {
-            clicked = true;
             if (clicked && nearBird)
             {
                 controller = GameObject.Find("Right Controller");
@@ -30,15 +27,18 @@ namespace ColorIllusionBehaviour
                 cloned.GetComponent<XRGrabInteractable>().trackPosition = true;
                 cloned.GetComponent<XRGrabInteractable>().trackRotation = true;
                 cloned.GetComponent<Rigidbody>().isKinematic = false;
-                cloned.transform.localScale = new Vector3 (0.1f, 232f * 0.12f, 107f * 0.12f);
-                cloned.GetComponent<MeshRenderer>().material = parentMat;
-
+                
                 Vector3 offset = new Vector3(0, 0.1f, 0);
                 cloned.transform.position = controller.transform.position + offset;
                 cloned.transform.rotation = controller.transform.rotation;
 
                 clicked = false;
             }
+        }
+
+        public void ActivateBird()
+        {
+            clicked = true;
         }
 
         public void DeactivateBird()
@@ -77,34 +77,19 @@ namespace ColorIllusionBehaviour
         }
     }
 
-    public class Behaviour : MonoBehaviour
-    {
-        private Vector3 newPos, newRot;
-        private bool onTarget = false;
+    public class Behaviour : MonoBehaviour {
+        Vector3 newPos;
+        public bool onTarget = false;
         private Collider collider;
         private Rigidbody rigidBody;
         private int i = 0;
-        private Material targetMat;
-        private Material birdMat;
-        private Material targetObjMaterial;
-
-        void Start () 
-        {
-            birdMat = gameObject.GetComponent<MeshRenderer>().material;
-            targetMat = GameObject.Find("TargetMat").GetComponent<MeshRenderer>().material;
-            targetObjMaterial = GameObject.Find("OriginalMaterial").GetComponent<MeshRenderer>().material;
-        }
-
-        private void OnCollisionEnter(Collision collision)
-        {
-            if (collision.gameObject.name == "BirdTarget1" || collision.gameObject.name == "BirdTarget2" || collision.gameObject.name == "BirdTarget3" || collision.gameObject.name == "BirdTarget4" || collision.gameObject.name == "BirdTarget5")
-            {
+        private void OnCollisionEnter (Collision collision) {
+            if (collision.gameObject.name == "TargetPosBird") {
                 float x = collision.gameObject.transform.position.x;
                 float y = collision.gameObject.transform.position.y;
                 float z = collision.gameObject.transform.position.z;
-                newPos = new Vector3(x, y, z - 1f);
-                newRot = new Vector3(270, 180, 90);
-
+                newPos = new Vector3(x, y, z);
+                
                 rigidBody = gameObject.GetComponent<Rigidbody>();
 
                 Destroy(gameObject.GetComponent<DestroyOnDistance>());
@@ -113,58 +98,51 @@ namespace ColorIllusionBehaviour
                 gameObject.GetComponent<ParticleSystem>().Stop();
                 Vector3 zero = new Vector3(0, 0, 0);
                 rigidBody.velocity = zero;
-                gameObject.transform.position = newPos;
-                Quaternion q = Quaternion.Euler(newRot);
-                gameObject.transform.rotation = q;
+                Quaternion q = Quaternion.Euler(zero);
                 rigidBody.rotation = q;
+                gameObject.transform.position = newPos;
                 gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.FreezeAll;
                 collider = collision.gameObject.GetComponent<CapsuleCollider>();
                 collider.enabled = false;
-                if (birdMat.ToString().Substring(0, 10) == targetMat.ToString().Substring(0, 10)) {
-                    collider.gameObject.GetComponent<MeshRenderer>().material = targetMat;
-                }
 
                 onTarget = true;
             }
         }
 
-        void Update()
-        {
-            if (onTarget && i == 0)
-            {
+        void Update () {
+            if (onTarget && i == 0) {
                 i++;
-            }
+            } 
             Vector3 diff = newPos - gameObject.transform.position;
             var num = System.Math.Abs(diff.x) + System.Math.Abs(diff.y) + System.Math.Abs(diff.z);
-            if (onTarget && num > 0.1f)
-            {
+            if (onTarget && num > 0.1f) {
                 gameObject.AddComponent<DestroyOnDistance>();
                 onTarget = false;
                 i = 0;
                 collider.enabled = true;
                 rigidBody.detectCollisions = true;
                 rigidBody.useGravity = true;
-                collider.gameObject.GetComponent<MeshRenderer>().material = targetObjMaterial;
                 rigidBody.constraints = RigidbodyConstraints.None;
             }
         }
 
-        private void OnTriggerEnter(Collider collider)
-        {
+        private void OnTriggerEnter (Collider collider) {
             if (collider.gameObject.name == "Right Controller Capsule")
             {
                 var constraints = gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.None;
             }
         }
-        private void OnTriggerExit(Collider collider)
-        {
+        private void OnTriggerExit (Collider collider) {
             if (collider.gameObject.name == "Right Controller Capsule")
             {
                 var constraints = gameObject.GetComponent<Rigidbody>().constraints;
                 constraints = RigidbodyConstraints.FreezePositionX;
                 constraints = RigidbodyConstraints.FreezePositionY;
-                constraints = RigidbodyConstraints.FreezePositionZ;
+                constraints = RigidbodyConstraints.FreezePositionZ;                
                 gameObject.GetComponent<Rigidbody>().constraints = constraints;
+            }
+            if (collider.GetType() == typeof(SphereCollider) && gameObject.GetComponent<Colliding>() == null) {
+                gameObject.AddComponent<Colliding>();
             }
         }
     }

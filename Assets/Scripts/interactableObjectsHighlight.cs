@@ -5,7 +5,9 @@ namespace ShowInteractables
     public class Colliding : MonoBehaviour
     {
         ParticleSystem mySystem;
-        
+
+        GameObject bLight = null;
+
         private Material material;
         public Material emisisonMaterial;
 

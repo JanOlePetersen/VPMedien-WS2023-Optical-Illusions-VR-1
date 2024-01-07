@@ -15821,7 +15821,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
+  emisisonMaterial: {fileID: 0}
 --- !u!198 &199393479
 ParticleSystem:
   m_ObjectHideFlags: 0
@@ -63413,7 +63413,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
+  emisisonMaterial: {fileID: 0}
 --- !u!199 &975741274
 ParticleSystemRenderer:
   serializedVersion: 6
