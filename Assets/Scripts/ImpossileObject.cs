@@ -16,18 +16,22 @@ public class ImpossileObject : MonoBehaviour
     void Start()
     {
         done = false;
-        anim.SetBool("open", false);
+        //anim.SetBool("open", false);
     }
 
     // Update is called once per frame
     void Update()
     {
-	//mit math.round ggf grenzwerte erhöhen damit nicht auf kommastelle genau sein muss, testen
-        if(gameObject.transform.rotation.x == destinationRotation.x && gameObject.transform.rotation.y == destinationRotation.y && gameObject.transform.rotation.z == destinationRotation.z)
+        float IOX = Mathf.Round(gameObject.transform.rotation.x)%360;
+        float IOY = Mathf.Round(gameObject.transform.rotation.y)%360;
+        float IOZ = Mathf.Round(gameObject.transform.rotation.z)%360;
+
+        //mit math.round ggf grenzwerte erhöhen damit nicht auf kommastelle genau sein muss, testen
+        if (IOX == destinationRotation.x && IOY == destinationRotation.y && IOZ == destinationRotation.z)
 	    {
 		    done = true;
 		    projection.SetActive(false);
-            anim.SetBool("open", true);
+            //anim.SetBool("open", true);
 	    }
 
     }
