@@ -4,6 +4,10 @@ using UnityEngine.XR.Interaction.Toolkit;
 
 public class CollidingSizeObject : MonoBehaviour
 {
+    private Vector3 startPos;
+    void Start(){
+        startPos = gameObject.transform.position;
+    }
 
     private void OnCollisionEnter(Collision collision)
     {
@@ -33,6 +37,8 @@ public class CollidingSizeObject : MonoBehaviour
 
             collision.gameObject.GetComponent<CapsuleCollider>().enabled = false;
             gameObject.GetComponent<Rigidbody>().detectCollisions = false;
+        } else if (collision.gameObject.name == "PlaneGround") {
+            gameObject.transform.position = startPos;
         }
     }
 }

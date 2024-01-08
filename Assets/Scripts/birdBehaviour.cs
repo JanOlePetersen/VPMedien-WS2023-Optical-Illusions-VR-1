@@ -21,7 +21,7 @@ namespace ColorIllusionBehaviour
             if (clicked && nearBird)
             {
                 controller = GameObject.Find("Right Controller");
-                cloned = Instantiate(clone);
+                cloned = Instantiate(clone, GameObject.Find("BirdStand").transform.parent);
                 cloned.AddComponent<DestroyOnDistance>();
                 cloned.AddComponent<Behaviour>();
                 Destroy(cloned.GetComponent<CloneBird>());
@@ -143,9 +143,9 @@ namespace ColorIllusionBehaviour
                 i = 0;
                 collider.enabled = true;
                 rigidBody.detectCollisions = true;
-                rigidBody.useGravity = true;
                 collider.gameObject.GetComponent<MeshRenderer>().material = targetObjMaterial;
                 rigidBody.constraints = RigidbodyConstraints.None;
+                rigidBody.useGravity = true;
             }
         }
 
