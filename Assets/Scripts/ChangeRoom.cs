@@ -15,14 +15,6 @@ public class ChangeRoom : MonoBehaviour
 
     public GameObject room3;
 
-    public GameObject instance1;
-
-    public GameObject instance2;
-
-    public GameObject instance3;
-
-    public GameObject instance4;
-
     public GameObject r1;
 
     public GameObject r1i0;
