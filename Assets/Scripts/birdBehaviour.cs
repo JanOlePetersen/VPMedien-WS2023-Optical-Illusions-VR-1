@@ -35,8 +35,9 @@ namespace ColorIllusionBehaviour
 
                 Vector3 offset = new Vector3(0, 0.1f, 0);
                 cloned.transform.position = controller.transform.position + offset;
-                cloned.transform.rotation = controller.transform.rotation;
-
+                Vector3 rot = new Vector3(controller.transform.rotation.x, controller.transform.rotation.y + 90, controller.transform.rotation.z);
+                Quaternion q = Quaternion.Euler(rot);
+                cloned.transform.rotation = q;
                 clicked = false;
             }
         }
@@ -87,13 +88,20 @@ namespace ColorIllusionBehaviour
         private Material targetMat;
         private Material birdMat;
         private Material targetObjMaterial;
+        private XRInteractionManager interactionManager;
+        private XRDirectInteractor interactor;
+        private GameObject parentController;
 
         void Start () 
         {
             birdMat = gameObject.GetComponent<MeshRenderer>().material;
             targetMat = GameObject.Find("TargetMat").GetComponent<MeshRenderer>().material;
             targetObjMaterial = GameObject.Find("OriginalMaterial").GetComponent<MeshRenderer>().material;
-        }
+            interactionManager = GameObject.Find("XR Interaction Manager").GetComponent<XRInteractionManager>();
+            parentController = GameObject.Find("Right Controller Parent");
+            interactor = parentController.transform.Find("Direct Interactor").GetComponent<XRDirectInteractor>();
+            interactionManager.SelectEnter(interactor, gameObject.GetComponent<XRGrabInteractable>());
+        } 
 
         private void OnCollisionEnter(Collision collision)
         {
