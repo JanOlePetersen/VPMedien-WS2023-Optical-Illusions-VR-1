@@ -14,6 +14,14 @@ namespace ColorIllusionBehaviour
         static bool clicked = false;
         static bool nearBird = false;
         public Material parentMat;
+        private GameObject parentController;
+        private XRInteractionManager interactionManager;
+        private XRDirectInteractor interactor;
+
+        void Start () 
+        {
+            interactionManager = GameObject.Find("XR Interaction Manager").GetComponent<XRInteractionManager>();
+        }
 
         public void ActivateBird()
         {
@@ -35,9 +43,18 @@ namespace ColorIllusionBehaviour
 
                 Vector3 offset = new Vector3(0, 0.1f, 0);
                 cloned.transform.position = controller.transform.position + offset;
-                Vector3 rot = new Vector3(controller.transform.rotation.x, controller.transform.rotation.y + 90, controller.transform.rotation.z);
+                Vector3 rot = new Vector3(controller.transform.rotation.x, controller.transform.rotation.y, controller.transform.rotation.z);
                 Quaternion q = Quaternion.Euler(rot);
                 cloned.transform.rotation = q;
+
+
+                Debug.Log(parentController);
+
+                interactor = parentController.transform.Find("Direct Interactor").GetComponent<XRDirectInteractor>();
+                var controllerInteractable = cloned.GetComponent<XRGrabInteractable>();
+                    //Remove Held Objects (SelectExit() or .enableInteractions = false)
+                interactionManager.SelectEnter(interactor, controllerInteractable);
+
                 clicked = false;
             }
         }
@@ -49,9 +66,10 @@ namespace ColorIllusionBehaviour
 
         private void OnTriggerEnter(Collider collider)
         {
-            if (collider.GetType() == typeof(SphereCollider))
+            if (collider.gameObject.name == "Right Controller Parent" || collider.gameObject.name == "Left Controller Parent")
             {
                 nearBird = true;
+                parentController = GameObject.Find(collider.gameObject.name);
             }
         }
         private void OnTriggerExit(Collider collider)
@@ -88,20 +106,13 @@ namespace ColorIllusionBehaviour
         private Material targetMat;
         private Material birdMat;
         private Material targetObjMaterial;
-        private XRInteractionManager interactionManager;
-        private XRDirectInteractor interactor;
-        private GameObject parentController;
 
         void Start () 
         {
             birdMat = gameObject.GetComponent<MeshRenderer>().material;
             targetMat = GameObject.Find("TargetMat").GetComponent<MeshRenderer>().material;
             targetObjMaterial = GameObject.Find("OriginalMaterial").GetComponent<MeshRenderer>().material;
-            interactionManager = GameObject.Find("XR Interaction Manager").GetComponent<XRInteractionManager>();
-            parentController = GameObject.Find("Right Controller Parent");
-            interactor = parentController.transform.Find("Direct Interactor").GetComponent<XRDirectInteractor>();
-            interactionManager.SelectEnter(interactor, gameObject.GetComponent<XRGrabInteractable>());
-        } 
+        }
 
         private void OnCollisionEnter(Collision collision)
         {
@@ -162,8 +173,10 @@ namespace ColorIllusionBehaviour
             if (collider.gameObject.name == "Right Controller Capsule")
             {
                 var constraints = gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.None;
+                
             }
         }
+
         private void OnTriggerExit(Collider collider)
         {
             if (collider.gameObject.name == "Right Controller Capsule")
