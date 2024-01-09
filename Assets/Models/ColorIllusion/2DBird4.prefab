@@ -19,7 +19,7 @@ GameObject:
   - component: {fileID: 6508864943169644695}
   m_Layer: 0
   m_Name: 2DBird4
-  m_TagString: Untagged
+  m_TagString: ClonedBird
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -32,13 +32,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7204003805030932054}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.5381773, y: 0.45856375, z: -0.45792288, w: 0.53887945}
+  m_LocalRotation: {x: 0, y: 0, z: -0.7066252, w: 0.707588}
   m_LocalPosition: {x: -1.23, y: -3.967, z: -7.37}
   m_LocalScale: {x: 1, y: 232, z: 107}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: -9.21, y: 89.99, z: -89.922}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -89.922}
 --- !u!33 &9053002964616337207
 MeshFilter:
   m_ObjectHideFlags: 0

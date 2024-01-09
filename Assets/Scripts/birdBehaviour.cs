@@ -17,6 +17,7 @@ namespace ColorIllusionBehaviour
         private GameObject parentController;
         private XRInteractionManager interactionManager;
         private XRDirectInteractor interactor;
+        
 
         void Start () 
         {
@@ -28,8 +29,19 @@ namespace ColorIllusionBehaviour
             clicked = true;
             if (clicked && nearBird)
             {
-                controller = GameObject.Find("Right Controller");
+                controller = parentController;
+                interactor = parentController.transform.Find("Direct Interactor").GetComponent<XRDirectInteractor>();
                 cloned = Instantiate(clone, GameObject.Find("BirdStand").transform.parent);
+                
+                //remove held Birds from Hand that is  getting  new Cloned Bird
+                var instanciatedBirds = GameObject.FindGameObjectsWithTag("ClonedBird");
+                if (instanciatedBirds != null &&  instanciatedBirds.Length > 0){
+                    for (var k = 0; k < instanciatedBirds.Length; k++) {
+                        var oldContrInteractable = instanciatedBirds[k].gameObject.GetComponent<XRGrabInteractable>();
+                        interactionManager.SelectExit(interactor, oldContrInteractable);
+                    }
+                }
+
                 cloned.AddComponent<DestroyOnDistance>();
                 cloned.AddComponent<Behaviour>();
                 Destroy(cloned.GetComponent<CloneBird>());
@@ -47,12 +59,7 @@ namespace ColorIllusionBehaviour
                 Quaternion q = Quaternion.Euler(rot);
                 cloned.transform.rotation = q;
 
-
-                Debug.Log(parentController);
-
-                interactor = parentController.transform.Find("Direct Interactor").GetComponent<XRDirectInteractor>();
                 var controllerInteractable = cloned.GetComponent<XRGrabInteractable>();
-                    //Remove Held Objects (SelectExit() or .enableInteractions = false)
                 interactionManager.SelectEnter(interactor, controllerInteractable);
 
                 clicked = false;
