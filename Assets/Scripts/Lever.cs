@@ -9,13 +9,15 @@ public class Lever : MonoBehaviour
     public float targetRotation;
     private bool L1Active;
     private bool L2Active;
-    public GameObject Line1;
-    public GameObject Line2;
+    //public GameObject Line1;
+    //public GameObject Line2;
     public GameObject Light1Red;
     public GameObject Light1Green;
+    public GameObject Light2Red;
+    public GameObject Light2Green;
     public Animator Door1;
     public Animator Door2;
-    public Animator FinalDoor;
+    //public Animator FinalDoor;
 
     // Start is called before the first frame update
     void Start()
@@ -23,6 +25,7 @@ public class Lever : MonoBehaviour
         L1Active = false;
         L2Active = false;
         Light1Green.SetActive(false);
+        Light2Green.SetActive(false);
     }
 
     // Update is called once per frame
@@ -31,7 +34,7 @@ public class Lever : MonoBehaviour
         if (Lever1.transform.rotation.x >= targetRotation)
         {
             L1Active = true;
-            Line1.GetComponent<Renderer>().material.SetColor("_Color", Color.green);
+            //Line1.GetComponent<Renderer>().material.SetColor("_Color", Color.green);
             Light1Green.SetActive(true);
             Light1Red.SetActive(false);
             Door1.SetBool("open", true);
@@ -40,13 +43,15 @@ public class Lever : MonoBehaviour
         if (Lever2.transform.rotation.x >= targetRotation)
         {
             L2Active = true;
-            Line2.GetComponent<Renderer>().material.SetColor("_Color", Color.green);
+            //Line2.GetComponent<Renderer>().material.SetColor("_Color", Color.green);
+            Light2Green.SetActive(true);
+            Light2Red.SetActive(false);
             Door2.SetBool("open", true);
         }
 
-        if (L1Active && L2Active)//und active scene MainRoom
+        /*if (L1Active && L2Active)//und active scene MainRoom
         {
             FinalDoor.SetBool("open", true);
-        }
+        }*/
     }
 }
