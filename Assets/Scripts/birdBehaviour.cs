@@ -17,9 +17,9 @@ namespace ColorIllusionBehaviour
         private GameObject parentController;
         private XRInteractionManager interactionManager;
         private XRDirectInteractor interactor;
-        
 
-        void Start () 
+
+        void Start()
         {
             interactionManager = GameObject.Find("XR Interaction Manager").GetComponent<XRInteractionManager>();
         }
@@ -30,13 +30,15 @@ namespace ColorIllusionBehaviour
             if (clicked && nearBird)
             {
                 controller = parentController;
-                interactor = parentController.transform.Find("Direct Interactor").GetComponent<XRDirectInteractor>();
-                cloned = Instantiate(clone, GameObject.Find("BirdStand").transform.parent);
-                
+                interactor = controller.transform.Find("Direct Interactor").GetComponent<XRDirectInteractor>();
+                cloned = Instantiate(clone, GameObject.Find("Gradient").transform.parent);
+
                 //remove held Birds from Hand that is  getting  new Cloned Bird
                 var instanciatedBirds = GameObject.FindGameObjectsWithTag("ClonedBird");
-                if (instanciatedBirds != null &&  instanciatedBirds.Length > 0){
-                    for (var k = 0; k < instanciatedBirds.Length; k++) {
+                if (instanciatedBirds != null && instanciatedBirds.Length > 0)
+                {
+                    for (var k = 0; k < instanciatedBirds.Length; k++)
+                    {
                         var oldContrInteractable = instanciatedBirds[k].gameObject.GetComponent<XRGrabInteractable>();
                         interactionManager.SelectExit(interactor, oldContrInteractable);
                     }
@@ -50,7 +52,7 @@ namespace ColorIllusionBehaviour
                 cloned.GetComponent<XRGrabInteractable>().trackPosition = true;
                 cloned.GetComponent<XRGrabInteractable>().trackRotation = true;
                 cloned.GetComponent<Rigidbody>().isKinematic = false;
-                cloned.transform.localScale = new Vector3 (0.1f, 232f * 0.12f, 107f * 0.12f);
+                cloned.transform.localScale = new Vector3(0.1f, 232f * 0.12f, 107f * 0.12f);
                 cloned.GetComponent<MeshRenderer>().material = parentMat;
 
                 Vector3 offset = new Vector3(0, 0.1f, 0);
@@ -114,7 +116,7 @@ namespace ColorIllusionBehaviour
         private Material birdMat;
         private Material targetObjMaterial;
 
-        void Start () 
+        void Start()
         {
             birdMat = gameObject.GetComponent<MeshRenderer>().material;
             targetMat = GameObject.Find("TargetMat").GetComponent<MeshRenderer>().material;
@@ -146,7 +148,8 @@ namespace ColorIllusionBehaviour
                 gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.FreezeAll;
                 collider = collision.gameObject.GetComponent<CapsuleCollider>();
                 collider.enabled = false;
-                if (birdMat.ToString().Substring(0, 10) == targetMat.ToString().Substring(0, 10)) {
+                if (birdMat.ToString().Substring(0, 10) == targetMat.ToString().Substring(0, 10))
+                {
                     collider.gameObject.GetComponent<MeshRenderer>().material = targetMat;
                 }
 
@@ -162,7 +165,7 @@ namespace ColorIllusionBehaviour
             }
             Vector3 diff = newPos - gameObject.transform.position;
             var num = System.Math.Abs(diff.x) + System.Math.Abs(diff.y) + System.Math.Abs(diff.z);
-            if (onTarget && num > 0.1f)
+            if (onTarget && num > 0.01f)
             {
                 gameObject.AddComponent<DestroyOnDistance>();
                 onTarget = false;
@@ -180,7 +183,6 @@ namespace ColorIllusionBehaviour
             if (collider.gameObject.name == "Right Controller Capsule")
             {
                 var constraints = gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.None;
-                
             }
         }
 

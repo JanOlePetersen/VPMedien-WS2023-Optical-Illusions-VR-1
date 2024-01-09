@@ -14,6 +14,7 @@ public class ColorIllusionCorrect : MonoBehaviour
     private int i = 0;
     private bool used = false;
     public GameObject Door;
+    public GameObject AirLockCable;
 
     void Update()
     {
@@ -46,11 +47,14 @@ public class ColorIllusionCorrect : MonoBehaviour
 
     void Open()
     {
-        Door.transform.Rotate(new Vector3(0.0f, -100.0f, 0.0f) * Time.deltaTime);
+        Door.transform.position = new Vector3(Door.transform.position.x, Door.transform.position.y - 0.04f, Door.transform.position.z);
         i++;
         if (i >= 55)
         {
             used = true;
+        }
+        if (i >= 55) { // make cable visible, once shelf is away
+            AirLockCable.GetComponent<MeshRenderer>().enabled = true;
         }
     }
 }
