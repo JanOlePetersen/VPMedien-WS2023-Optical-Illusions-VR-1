@@ -55,6 +55,8 @@ public class ChangeRoom : MonoBehaviour
 
     public GameObject r4Door;
 
+    public GameObject r4Door2;
+
     public GameObject r4RemainsR3;
 
     // Start is called before the first frame update
@@ -144,6 +146,7 @@ public class ChangeRoom : MonoBehaviour
             case 8:
                 r3i1.SetActive(true);
                 r4.SetActive(true);
+                r4Door2.SetActive(true);
                 r4i0.SetActive(true);
                 r2.SetActive(false);
                 break;
@@ -162,6 +165,7 @@ public class ChangeRoom : MonoBehaviour
             case 10:
                 r4Transition.SetActive(true);
                 room3.SetActive(true);
+                r4Door2.SetActive(false);
                 r4Door.SetActive(false);
                 r4i1.SetActive(false);
                 break;

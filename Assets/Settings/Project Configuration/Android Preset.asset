@@ -74,11 +74,11 @@ MonoBehaviour:
     enableWrite: 1
     stencilSettings:
       overrideStencilState: 1
-      stencilReference: 1
-      stencilCompareFunction: 2
+      stencilReference: 0
+      stencilCompareFunction: 4
       passOperation: 1
       failOperation: 1
-      zFailOperation: 5
+      zFailOperation: 1
     cameraSettings:
       overrideCamera: 0
       restoreCamera: 1
@@ -101,9 +101,9 @@ MonoBehaviour:
     hdrDebugViewPS: {fileID: 4800000, guid: 573620ae32aec764abd4d728906d2587, type: 3}
   m_RendererFeatures:
   - {fileID: -4882244517948796115}
-  - {fileID: -3713531943045572227}
   - {fileID: 9192973877989061962}
-  m_RendererFeatureMap: 2d5310697ac83ebc7dd9b3785fe276cc4ab5fb1a0901947f
+  - {fileID: -3713531943045572227}
+  m_RendererFeatureMap: 2d5310697ac83ebc4ab5fb1a0901947f7dd9b3785fe276cc
   m_UseNativeRenderPass: 0
   postProcessData: {fileID: 11400000, guid: 41439944d30ece34e96484bdb6645b55, type: 2}
   xrSystemData: {fileID: 11400000, guid: 60e1133243b97e347b653163a8c01b64, type: 2}
