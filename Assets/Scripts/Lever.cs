@@ -17,8 +17,11 @@ public class Lever : MonoBehaviour
     public GameObject Light1Green;
     public GameObject Light2Red;
     public GameObject Light2Green;
-    public Animator Door1;
-    public Animator Door2;
+    public GameObject Door1;
+    public GameObject Door2;
+    private int i = 0;
+    private int j = 0;
+    private int k = 0;
     //public Animator FinalDoor;
 
     // Start is called before the first frame update
@@ -33,7 +36,7 @@ public class Lever : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Lever1.transform.rotation.z >= targetRotation)
+        if (Lever1.transform.rotation.z >= targetRotation && i <= 55)
         {
             L1Active = true;
             //Line1.GetComponent<Renderer>().material.SetColor("_Color", Color.green);
@@ -52,7 +55,7 @@ public class Lever : MonoBehaviour
             Lever1.GetComponent<ParticleSystem>().Stop();
         }
 
-        if (Lever2.transform.rotation.z >= targetRotation)
+        if (Lever2.transform.rotation.z >= targetRotation && j <= 55)
         {
             L2Active = true;
             //Line2.GetComponent<Renderer>().material.SetColor("_Color", Color.green);
@@ -71,9 +74,28 @@ public class Lever : MonoBehaviour
             Lever2.GetComponent<ParticleSystem>().Stop();
         }
 
-        /*if (L1Active && L2Active)//und active scene MainRoom
+        if (L1Active && i <= 55) {
+            OpenDoor(Door1, 1.0f);
+            i++;
+        }
+        if (L2Active &&  j <= 55) {
+            OpenDoor(Door2, -1.5f);
+            j++;
+        }
+
+        /*if (L1Active && L2Active && k <= 55)//und active scene MainRoom
         {
-            FinalDoor.SetBool("open", true);
+            OpenAirlock();
+            k++;
         }*/
+    }
+
+    private void OpenDoor(GameObject Door, float multiplyer) {
+        Door.transform.Rotate(0.0f, 1.5f * multiplyer, 0.0f);
+    }
+
+    private void OpenAirlock(GameObject upperPart, GameObject LowerPart) {
+        upperPart.transform.Rotate(0.0f, 0.0f, 1.0f);
+        upperPart.transform.Rotate(0.0f, 0.0f, -1.0f);
     }
 }

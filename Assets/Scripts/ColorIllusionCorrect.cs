@@ -52,8 +52,6 @@ public class ColorIllusionCorrect : MonoBehaviour
         if (i >= 55)
         {
             used = true;
-        }
-        if (i >= 55) { // make cable visible, once shelf is away
             AirLockCable.GetComponent<MeshRenderer>().enabled = true;
         }
     }

@@ -29,7 +29,7 @@ public class OpenMeshDoor : MonoBehaviour
 
     void Open()
     {
-        Door.transform.Rotate(new Vector3(0.0f, -100.0f, 0.0f) * Time.deltaTime);
+        Door.transform.Rotate(new Vector3(0.0f, -1.15f, 0.0f));
         i++;
         if (i >= 125) {
             used = true;

@@ -8,6 +8,7 @@ using UnityEngine.XR.Interaction.Toolkit;
 public class CheckTargets : MonoBehaviour
 {
     int i = 0;
+    public Material baseTargetMat;
     void Update()
     {
         i++;
@@ -16,7 +17,7 @@ public class CheckTargets : MonoBehaviour
             i = 0;
 
             var targets = GameObject.FindGameObjectsWithTag("BirdTarget");
-            float[] num = new float[targets.Length];
+            float[] num = new float[targets.Length * 5];
 
             var instanciatedBirds = GameObject.FindGameObjectsWithTag("ClonedBird");
 
@@ -26,18 +27,22 @@ public class CheckTargets : MonoBehaviour
                 {
                     bool isFree = true;
                     Vector3 target = new Vector3(targets[i].transform.position.x, targets[i].transform.position.y, targets[i].transform.position.z - 1f);
-                    for (var k = 0; k < instanciatedBirds.Length || !isFree; k++)
+                    for (var k = 0; k < instanciatedBirds.Length - 1 || !isFree; k++)
                     {
-                        Vector3 diff = instanciatedBirds[k].transform.position - target;
-                        num[k] = System.Math.Abs(diff.x) + System.Math.Abs(diff.y) + System.Math.Abs(diff.z);
-                        if (num[k] <= 0.01f)
+                        if (instanciatedBirds[k] != null)
                         {
-                            isFree = false;
+                            Vector3 diff = instanciatedBirds[k].transform.position - target;
+                            num[i] = System.Math.Abs(diff.x) + System.Math.Abs(diff.y) + System.Math.Abs(diff.z);
+                            if (num[i] <= 0.01f)
+                            {
+                                isFree = false;
+                            }
                         }
                     }
                     if (isFree)
                     {
                         targets[i].GetComponent<CapsuleCollider>().enabled = true;
+                        targets[i].GetComponent<MeshRenderer>().material = baseTargetMat;
                     }
                 }
             }

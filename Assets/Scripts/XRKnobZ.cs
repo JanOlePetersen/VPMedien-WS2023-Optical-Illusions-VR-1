@@ -261,17 +261,17 @@ public class XRKnobZ : XRBaseInteractable
         // We cache the three potential sources of rotation - the position offset, the forward vector of the controller, and up vector of the controller
         // We store any data used for determining which rotation to use, then flatten the vectors to the local xz plane
         var localOffset = transform.InverseTransformVector(interactorTransform.position - m_Handle.position);
-        localOffset.z = 0.0f;
+        localOffset.y = 0.0f;
         var radiusOffset = transform.TransformVector(localOffset).magnitude;
         localOffset.Normalize();
 
         var localForward = transform.InverseTransformDirection(interactorTransform.forward);
-        var localZ = Math.Abs(localForward.z);
-        localForward.z = 0.0f;
+        var localY = Math.Abs(localForward.y);
+        localForward.y = 0.0f;
         localForward.Normalize();
 
         var localUp = transform.InverseTransformDirection(interactorTransform.up);
-        localUp.z = 0.0f;
+        localUp.y = 0.0f;
         localUp.Normalize();
 
         if (m_PositionDriven && !freshCheck)
@@ -294,12 +294,12 @@ public class XRKnobZ : XRBaseInteractable
         if (!freshCheck)
         {
             if (!m_UpVectorDriven)
-                localZ *= (1.0f - (k_ModeSwitchDeadZone * 0.5f));
+                localY *= (1.0f - (k_ModeSwitchDeadZone * 0.5f));
             else
-                localZ *= (1.0f + (k_ModeSwitchDeadZone * 0.5f));
+                localY *= (1.0f + (k_ModeSwitchDeadZone * 0.5f));
         }
 
-        if (localZ > 0.707f)
+        if (localY > 0.707f)
         {
             if (!m_UpVectorDriven || freshCheck)
             {

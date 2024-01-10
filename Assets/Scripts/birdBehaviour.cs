@@ -152,7 +152,7 @@ namespace ColorIllusionBehaviour
                 {
                     collider.gameObject.GetComponent<MeshRenderer>().material = targetMat;
                 }
-
+                gameObject.transform.parent = GameObject.Find("Gradient").transform.parent;
                 onTarget = true;
             }
         }
