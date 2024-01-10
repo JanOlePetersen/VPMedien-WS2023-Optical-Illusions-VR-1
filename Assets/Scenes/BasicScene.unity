@@ -37480,6 +37480,7 @@ MonoBehaviour:
   nearDoor: 0
   TestValue: 0
   TestValue2: 0
+  targetRotation: 0.9847
 --- !u!65 &550153415
 BoxCollider:
   m_ObjectHideFlags: 0

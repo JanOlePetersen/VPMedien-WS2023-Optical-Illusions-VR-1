@@ -19,6 +19,7 @@ public class OpenDoor : MonoBehaviour
 
     public int TestValue2;
     private int i;
+    public float targetRotation;
 
     // Start is called before the first frame update
     void Start()
@@ -53,8 +54,8 @@ public class OpenDoor : MonoBehaviour
     {
         if (DoorWheel.transform.rotation.z >= targetRotation && i <= 55)
         {
-            Open();
-            i++
+            toggleReference.action.started += Open;
+            i++;
         }
     }
 
