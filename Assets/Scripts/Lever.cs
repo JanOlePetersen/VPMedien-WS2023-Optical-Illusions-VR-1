@@ -1,10 +1,12 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using ShowInteractables;
 
 public class Lever : MonoBehaviour
 {
     public GameObject Lever1;
+    public Material LeverMat;
     public GameObject Lever2;
     public float targetRotation;
     private bool L1Active;
@@ -44,8 +46,12 @@ public class Lever : MonoBehaviour
             rigidbody = Lever1.GetComponent<Rigidbody>();
             rigidbody.constraints = RigidbodyConstraints.FreezeAll;
             rigidbody.rotation = q;
+            Destroy(Lever1.GetComponent<Colliding>());
+            Destroy(GameObject.Find("LeverRotator1").GetComponent<XRKnobZ>());
+            Lever1.GetComponent<MeshRenderer>().material = LeverMat;
+            Lever1.GetComponent<ParticleSystem>().Stop();
         }
-        
+
         if (Lever2.transform.rotation.z >= targetRotation)
         {
             L2Active = true;
@@ -59,7 +65,10 @@ public class Lever : MonoBehaviour
             rigidbody = Lever2.GetComponent<Rigidbody>();
             rigidbody.constraints = RigidbodyConstraints.FreezeAll;
             rigidbody.rotation = q;
-            
+            Destroy(Lever2.GetComponent<Colliding>());
+            Destroy(GameObject.Find("LeverRotator2").GetComponent<XRKnobZ>());
+            Lever2.GetComponent<MeshRenderer>().material = LeverMat;
+            Lever2.GetComponent<ParticleSystem>().Stop();
         }
 
         /*if (L1Active && L2Active)//und active scene MainRoom

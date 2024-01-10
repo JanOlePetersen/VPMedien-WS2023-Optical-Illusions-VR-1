@@ -100,11 +100,11 @@ using UnityEngine.XR.Interaction.Toolkit;
 
         [SerializeField]
         [Tooltip("Rotation of the knob at value '1'")]
-        float m_MaxAngle = 90.0f;
+        float m_MaxAngle = 360000.0f;
 
         [SerializeField]
         [Tooltip("Rotation of the knob at value '0'")]
-        float m_MinAngle = -90.0f;
+        float m_MinAngle = -360000.0f;
 
         [SerializeField]
         [Tooltip("Angle increments to support, if greater than '0'")]
@@ -352,7 +352,7 @@ using UnityEngine.XR.Interaction.Toolkit;
             }
 
             if (m_Handle != null)
-                m_Handle.localEulerAngles = new Vector3(0.0f, angleY, 0.0f);
+                m_Handle.localEulerAngles = new Vector3(angleX, angleY, angleZ);
         }
 
         void SetValue(float newValue)
@@ -413,6 +413,7 @@ using UnityEngine.XR.Interaction.Toolkit;
 
             var circleX = knobTransform.right;
             var circleY = knobTransform.forward;
+            var circleZ = knobTransform.up;
 
             Gizmos.color = Color.green;
             var segmentCounter = 0;

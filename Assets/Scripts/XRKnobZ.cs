@@ -348,7 +348,7 @@ public class XRKnobZ : XRBaseInteractable
         }
 
         if (m_Handle != null)
-            m_Handle.localEulerAngles = new Vector3(angle, 0.0f, angle);
+            m_Handle.localEulerAngles = new Vector3(0.0f, 0.0f, angle);
     }
 
     void SetValue(float newValue)
@@ -361,7 +361,7 @@ public class XRKnobZ : XRBaseInteractable
             var angleRange = m_MaxAngle - m_MinAngle;
             var angle = Mathf.Lerp(0.0f, angleRange, newValue);
             angle = Mathf.Round(angle / m_AngleIncrement) * m_AngleIncrement;
-            newValue = Mathf.InverseLerp(0.0f, angleRange, angle);
+            newValue = Mathf.InverseLerp(0.0f, angleRange, 2 * angle);
         }
 
         m_Value = newValue;
@@ -409,6 +409,7 @@ public class XRKnobZ : XRBaseInteractable
 
         var circleX = knobTransform.right;
         var circleY = knobTransform.forward;
+        var circleZ = knobTransform.up;
 
         Gizmos.color = Color.green;
         var segmentCounter = 0;
@@ -418,8 +419,8 @@ public class XRKnobZ : XRBaseInteractable
             segmentCounter++;
             var endAngle = segmentCounter * k_SegmentRatio * 2.0f * Mathf.PI;
 
-            Gizmos.DrawLine(circleCenter + (Mathf.Cos(startAngle) * circleX + Mathf.Sin(startAngle) * circleY) * m_PositionTrackedRadius,
-                circleCenter + (Mathf.Cos(endAngle) * circleX + Mathf.Sin(endAngle) * circleY) * m_PositionTrackedRadius);
+            Gizmos.DrawLine(circleCenter + (Mathf.Cos(startAngle) * circleY + Mathf.Sin(startAngle) * circleZ) * m_PositionTrackedRadius,
+                circleCenter + (Mathf.Cos(endAngle) * circleY + Mathf.Sin(endAngle) * circleZ) * m_PositionTrackedRadius);
         }
     }
 
