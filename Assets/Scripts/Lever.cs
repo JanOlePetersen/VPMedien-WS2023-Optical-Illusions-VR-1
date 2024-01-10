@@ -31,22 +31,35 @@ public class Lever : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Lever1.transform.rotation.x >= targetRotation)
+        if (Lever1.transform.rotation.z >= targetRotation)
         {
             L1Active = true;
             //Line1.GetComponent<Renderer>().material.SetColor("_Color", Color.green);
             Light1Green.SetActive(true);
             Light1Red.SetActive(false);
-            Door1.SetBool("open", true);
+            //Door1.SetBool("open", true);
+            Rigidbody rigidbody = GameObject.Find("LeverRotator1").GetComponent<Rigidbody>();
+            rigidbody.constraints = RigidbodyConstraints.FreezeAll;
+            Quaternion q = Quaternion.Euler(new Vector3(0, 0, 200));
+            rigidbody = Lever1.GetComponent<Rigidbody>();
+            rigidbody.constraints = RigidbodyConstraints.FreezeAll;
+            rigidbody.rotation = q;
         }
-
-        if (Lever2.transform.rotation.x >= targetRotation)
+        
+        if (Lever2.transform.rotation.z >= targetRotation)
         {
             L2Active = true;
             //Line2.GetComponent<Renderer>().material.SetColor("_Color", Color.green);
             Light2Green.SetActive(true);
             Light2Red.SetActive(false);
-            Door2.SetBool("open", true);
+            //Door2.SetBool("open", true);
+            Rigidbody rigidbody = GameObject.Find("LeverRotator2").GetComponent<Rigidbody>();
+            rigidbody.constraints = RigidbodyConstraints.FreezeAll;
+            Quaternion q = Quaternion.Euler(new Vector3(0, 0, 200));
+            rigidbody = Lever2.GetComponent<Rigidbody>();
+            rigidbody.constraints = RigidbodyConstraints.FreezeAll;
+            rigidbody.rotation = q;
+            
         }
 
         /*if (L1Active && L2Active)//und active scene MainRoom
