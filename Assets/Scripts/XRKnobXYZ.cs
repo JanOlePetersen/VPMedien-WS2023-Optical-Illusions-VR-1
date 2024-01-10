@@ -394,40 +394,6 @@ using UnityEngine.XR.Interaction.Toolkit;
             return angleDelta * angleSign;
         }
 
-        void OnDrawGizmosSelected()
-        {
-            const int k_CircleSegments = 16;
-            const float k_SegmentRatio = 1.0f / k_CircleSegments;
-
-            // Nothing to do if position radius is too small
-            if (m_PositionTrackedRadius <= Mathf.Epsilon)
-                return;
-
-            var knobTransform = transform;
-
-            // Draw a circle from the handle point at size of position tracked radius
-            var circleCenter = knobTransform.position;
-
-            if (m_Handle != null)
-                circleCenter = m_Handle.position;
-
-            var circleX = knobTransform.right;
-            var circleY = knobTransform.forward;
-            var circleZ = knobTransform.up;
-
-            Gizmos.color = Color.green;
-            var segmentCounter = 0;
-            while (segmentCounter < k_CircleSegments)
-            {
-                var startAngle = segmentCounter * k_SegmentRatio * 2.0f * Mathf.PI;
-                segmentCounter++;
-                var endAngle = segmentCounter * k_SegmentRatio * 2.0f * Mathf.PI;
-
-                Gizmos.DrawLine(circleCenter + (Mathf.Cos(startAngle) * circleX + Mathf.Sin(startAngle) * circleY) * m_PositionTrackedRadius,
-                    circleCenter + (Mathf.Cos(endAngle) * circleX + Mathf.Sin(endAngle) * circleY) * m_PositionTrackedRadius);
-            }
-        }
-
         void OnValidate()
         {
             if (m_ClampedMotion)

@@ -261,17 +261,17 @@ public class XRKnobZ : XRBaseInteractable
         // We cache the three potential sources of rotation - the position offset, the forward vector of the controller, and up vector of the controller
         // We store any data used for determining which rotation to use, then flatten the vectors to the local xz plane
         var localOffset = transform.InverseTransformVector(interactorTransform.position - m_Handle.position);
-        localOffset.y = 0.0f;
+        localOffset.z = 0.0f;
         var radiusOffset = transform.TransformVector(localOffset).magnitude;
         localOffset.Normalize();
 
         var localForward = transform.InverseTransformDirection(interactorTransform.forward);
-        var localY = Math.Abs(localForward.y);
-        localForward.y = 0.0f;
+        var localZ = Math.Abs(localForward.z);
+        localForward.z = 0.0f;
         localForward.Normalize();
 
         var localUp = transform.InverseTransformDirection(interactorTransform.up);
-        localUp.y = 0.0f;
+        localUp.z = 0.0f;
         localUp.Normalize();
 
         if (m_PositionDriven && !freshCheck)
@@ -294,12 +294,12 @@ public class XRKnobZ : XRBaseInteractable
         if (!freshCheck)
         {
             if (!m_UpVectorDriven)
-                localY *= (1.0f - (k_ModeSwitchDeadZone * 0.5f));
+                localZ *= (1.0f - (k_ModeSwitchDeadZone * 0.5f));
             else
-                localY *= (1.0f + (k_ModeSwitchDeadZone * 0.5f));
+                localZ *= (1.0f + (k_ModeSwitchDeadZone * 0.5f));
         }
 
-        if (localY > 0.707f)
+        if (localZ > 0.707f)
         {
             if (!m_UpVectorDriven || freshCheck)
             {
@@ -388,40 +388,6 @@ public class XRKnobZ : XRBaseInteractable
             angleDelta = -(max - angleDelta);
 
         return angleDelta * angleSign;
-    }
-
-    void OnDrawGizmosSelected()
-    {
-        const int k_CircleSegments = 16;
-        const float k_SegmentRatio = 1.0f / k_CircleSegments;
-
-        // Nothing to do if position radius is too small
-        if (m_PositionTrackedRadius <= Mathf.Epsilon)
-            return;
-
-        var knobTransform = transform;
-
-        // Draw a circle from the handle point at size of position tracked radius
-        var circleCenter = knobTransform.position;
-
-        if (m_Handle != null)
-            circleCenter = m_Handle.position;
-
-        var circleX = knobTransform.right;
-        var circleY = knobTransform.forward;
-        var circleZ = knobTransform.up;
-
-        Gizmos.color = Color.green;
-        var segmentCounter = 0;
-        while (segmentCounter < k_CircleSegments)
-        {
-            var startAngle = segmentCounter * k_SegmentRatio * 2.0f * Mathf.PI;
-            segmentCounter++;
-            var endAngle = segmentCounter * k_SegmentRatio * 2.0f * Mathf.PI;
-
-            Gizmos.DrawLine(circleCenter + (Mathf.Cos(startAngle) * circleY + Mathf.Sin(startAngle) * circleZ) * m_PositionTrackedRadius,
-                circleCenter + (Mathf.Cos(endAngle) * circleY + Mathf.Sin(endAngle) * circleZ) * m_PositionTrackedRadius);
-        }
     }
 
     void OnValidate()
