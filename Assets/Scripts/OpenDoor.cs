@@ -18,11 +18,13 @@ public class OpenDoor : MonoBehaviour
     public int TestValue = 0;
 
     public int TestValue2;
+    private int i;
 
     // Start is called before the first frame update
     void Start()
     {
         toggleReference.action.started += Open;
+        i = 0;
 
     }
 
@@ -33,22 +35,35 @@ public class OpenDoor : MonoBehaviour
 
     private void OnTriggerEnter(Collider collider)
     {
-        nearDoor = true;
-        TestValue2++;
+        if (collider.GetType() == typeof(CapsuleCollider)) {
+            nearDoor = true;
+            TestValue2++;
+        }
     }
 
     private void OnTriggerExit(Collider collider)
     {
-        nearDoor = false;
-        TestValue2++;
+        if (collider.GetType() == typeof(CapsuleCollider)) {
+            nearDoor = false;
+            TestValue2++;
+        }
+    }
+
+    void Update()
+    {
+        if (DoorWheel.transform.rotation.z >= targetRotation && i <= 55)
+        {
+            Open();
+            i++
+        }
     }
 
     void Open(InputAction.CallbackContext context)
     {
-        if (nearDoor == true)
+        if (nearDoor == true && i <= 55)
         {
             TestValue++;
-            Door.transform.Rotate(0.0f, -102.0f, 0.0f);
+            Door.transform.Rotate(0.0f, -1.0f, 0.0f);
         }
     }
 }
