@@ -4,15 +4,26 @@ using UnityEngine;
 
 public class NewBehaviourScript : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
+    public GameObject Show1;
+    public GameObject Show2;
+    public GameObject Show3;
+    public GameObject Show4;
+    public GameObject Remove1;
+    public GameObject Remove2;
+    public GameObject Remove3;
+    public GameObject Remove4;
+
+
+    private void OnTriggerEnter(Collider collider)
     {
-        
+        if (Show1 != null) Show1.SetActive(true);
+        if (Show2 != null) Show2.SetActive(true);
+        if (Show3 != null) Show3.SetActive(true);
+        if (Show4 != null) Show4.SetActive(true);
+        if (Remove1 != null) Remove1.SetActive(false);
+        if (Remove2 != null) Remove2.SetActive(false);
+        if (Remove3 != null) Remove3.SetActive(false);
+        if (Remove4 != null) Remove4.SetActive(false);
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }
