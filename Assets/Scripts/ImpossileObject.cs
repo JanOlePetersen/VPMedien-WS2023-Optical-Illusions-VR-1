@@ -11,8 +11,9 @@ public class ImpossileObject : MonoBehaviour
     public Vector3 destinationRotation;
     public GameObject projection;
     public GameObject redGlass;
+    public float timeToTurn = 5;
 
-	
+
     // Start is called before the first frame update
     void Start()
     {
@@ -34,10 +35,24 @@ public class ImpossileObject : MonoBehaviour
         if (IOX >= destinationRotation.x - 5 && IOX <= destinationRotation.x + 5 && IOY >= destinationRotation.y - 5 && IOY <= destinationRotation.y + 5 && IOZ >= destinationRotation.z - 5 && IOZ <= destinationRotation.z + 5)
         {
             done = true;
+            StartCoroutine(Turn());
             redGlass.SetActive(true);
         }
 
     }
-    
+    private IEnumerator Turn()
+    {
+        float timeElapsed = 0;
+        Quaternion currentRotation = transform.rotation;
+        Quaternion newRotation = Quaternion.Euler(0f, 90f, 0f);
+
+        while (timeElapsed < timeToTurn)
+        {
+            projection.transform.rotation = Quaternion.Lerp(currentRotation, newRotation, timeElapsed / timeToTurn);
+            timeElapsed += Time.deltaTime;
+            yield return null;
+        }
+    }
+
 
 }

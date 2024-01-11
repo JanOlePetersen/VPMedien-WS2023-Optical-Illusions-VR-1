@@ -4,18 +4,20 @@ using UnityEngine;
 
 public class RedGlass : MonoBehaviour
 {
-    public GameObject Holder;
-    public Vector3 targetPosition;
+    //public Vector3 targetPosition;
+    public GameObject oldRoom;
+    public GameObject newRoom;
 
-    // Start is called before the first frame update
-    void Start()
+    private void OnTriggerEnter(Collider collision)
     {
-        
-    }
 
-    // Update is called once per frame
-    void Update()
-    {
-        //if(Collision.
+        if (collision.gameObject.name.Equals("RedGlass"))
+        {
+            collision.gameObject.transform.position = new Vector3(-1.473f, 1.027584f, -0.575f);
+            collision.gameObject.transform.rotation = Quaternion.Euler(0f, 90f, 0f);
+            Destroy(collision.gameObject.GetComponent<BoxCollider>());
+            oldRoom.SetActive(false);
+            newRoom.SetActive(true);
+        }
     }
 }
