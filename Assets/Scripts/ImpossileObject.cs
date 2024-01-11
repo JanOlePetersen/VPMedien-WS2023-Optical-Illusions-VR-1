@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.XR.Interaction.Toolkit;
@@ -9,7 +10,6 @@ public class ImpossileObject : MonoBehaviour
     private bool done;
     public Vector3 destinationRotation;
     public GameObject projection;
-    public Animator anim;
     public GameObject redGlass;
 
 	
@@ -17,7 +17,6 @@ public class ImpossileObject : MonoBehaviour
     void Start()
     {
         done = false;
-        //anim.SetBool("open", false);
         redGlass.SetActive(false);
     }
 
@@ -32,16 +31,13 @@ public class ImpossileObject : MonoBehaviour
         if (IOY < 0) { IOY = IOY + 360; }
         if (IOZ < 0) { IOZ = IOZ + 360; }
 
-        //mit math.round ggf grenzwerte erhöhen damit nicht auf kommastelle genau sein muss, testen
         if (IOX >= destinationRotation.x - 5 && IOX <= destinationRotation.x + 5 && IOY >= destinationRotation.y - 5 && IOY <= destinationRotation.y + 5 && IOZ >= destinationRotation.z - 5 && IOZ <= destinationRotation.z + 5)
-	    {
-		    done = true;
-		    projection.SetActive(false);
-            //anim.SetBool("open", true);
-
+        {
+            done = true;
             redGlass.SetActive(true);
         }
 
     }
+    
 
 }
