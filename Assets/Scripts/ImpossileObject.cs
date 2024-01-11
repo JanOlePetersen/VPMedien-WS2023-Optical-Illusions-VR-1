@@ -24,9 +24,9 @@ public class ImpossileObject : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        float IOX = Mathf.Round(gameObject.transform.rotation.x) % 360;
-        float IOY = Mathf.Round(gameObject.transform.rotation.y) % 360;
-        float IOZ = Mathf.Round(gameObject.transform.rotation.z) % 360;
+        float IOX = Mathf.Round(gameObject.transform.rotation.x*360) % 360;
+        float IOY = Mathf.Round(gameObject.transform.rotation.y*360) % 360;
+        float IOZ = Mathf.Round(gameObject.transform.rotation.z*360) % 360;
 
         if (IOX < 0) { IOX = IOX + 360; }
         if (IOY < 0) { IOY = IOY + 360; }
@@ -44,7 +44,7 @@ public class ImpossileObject : MonoBehaviour
     {
         float timeElapsed = 0;
         Quaternion currentRotation = transform.rotation;
-        Quaternion newRotation = Quaternion.Euler(0f, 90f, 0f);
+        Quaternion newRotation = Quaternion.Euler(0f, 45f, 0f);
 
         while (timeElapsed < timeToTurn)
         {

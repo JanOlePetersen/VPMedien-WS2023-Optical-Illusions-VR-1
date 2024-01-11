@@ -12,7 +12,7 @@ public class CheckTargets : MonoBehaviour
     void Update()
     {
         i++;
-        if (i >= 5)
+        //if (i >= 5)
         {
             i = 0;
 
