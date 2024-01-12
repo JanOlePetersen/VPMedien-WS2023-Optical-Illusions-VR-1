@@ -16,15 +16,16 @@ public class NewBehaviourScript : MonoBehaviour
 
     private void OnTriggerEnter(Collider collider)
     {
-        if (collider.GetType() == typeof(SphereCollider)) {
+        if (collider.GetType() == typeof(SphereCollider))
+        {
             if (Show1 != null) Show1.SetActive(true);
-        if (Show2 != null) Show2.SetActive(true);
-        if (Show3 != null) Show3.SetActive(true);
-        if (Show4 != null) Show4.SetActive(true);
-        if (Remove1 != null) Remove1.SetActive(false);
-        if (Remove2 != null) Remove2.SetActive(false);
-        if (Remove3 != null) Remove3.SetActive(false);
-        if (Remove4 != null) Remove4.SetActive(false);
+            if (Show2 != null) Show2.SetActive(true);
+            if (Show3 != null) Show3.SetActive(true);
+            if (Show4 != null) Show4.SetActive(true);
+            if (Remove1 != null) Remove1.SetActive(false);
+            if (Remove2 != null) Remove2.SetActive(false);
+            if (Remove3 != null) Remove3.SetActive(false);
+            if (Remove4 != null) Remove4.SetActive(false);
         }
     }
 

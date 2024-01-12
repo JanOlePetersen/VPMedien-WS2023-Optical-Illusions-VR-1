@@ -21,13 +21,15 @@ public class RotateLever : XRBaseInteractable
 
     void Rotate(float angleZ)
     {
-        if (angleZ < 0) {
+        if (angleZ < 0)
+        {
             angleZ = 0;
         }
         gameObject.transform.eulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
         oldY = controller.transform.position.y;
 
-        if (angleZ >= 170) {
+        if (angleZ >= 170)
+        {
             EndRotation(170f);
         }
     }
@@ -61,9 +63,12 @@ public class RotateLever : XRBaseInteractable
     {
         float z = ((controller.transform.position.y - oldY) * 240);
         float angleZ;
-        if (z > 0) {
+        if (z > 0)
+        {
             angleZ = ((controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
-        } else {
+        }
+        else
+        {
             angleZ = -((controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
         }
 
