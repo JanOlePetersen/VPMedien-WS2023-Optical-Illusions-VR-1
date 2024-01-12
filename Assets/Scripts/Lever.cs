@@ -36,7 +36,7 @@ public class Lever : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Lever1.transform.rotation.z >= targetRotation && i <= 55)
+        if (Lever1.transform.eulerAngles.z >= targetRotation && i <= 55)
         {
             L1Active = true;
             //Line1.GetComponent<Renderer>().material.SetColor("_Color", Color.green);
@@ -55,7 +55,7 @@ public class Lever : MonoBehaviour
             Lever1.GetComponent<ParticleSystem>().Stop();
         }
 
-        if (Lever2.transform.rotation.z >= targetRotation && j <= 55)
+        if (Lever2.transform.eulerAngles.z >= targetRotation && j <= 55)
         {
             L2Active = true;
             //Line2.GetComponent<Renderer>().material.SetColor("_Color", Color.green);

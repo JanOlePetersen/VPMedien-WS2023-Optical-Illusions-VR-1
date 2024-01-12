@@ -48,25 +48,25 @@ public class XRKnobZ : XRBaseInteractable
         /// <summary>
         /// Sets a new anchor rotation while maintaining any previously accumulated offset
         /// </summary>
-        /// <param name="direction">The XZ vector used to calculate a rotation angle</param>
+        /// <param name="direction">The YZ vector used to calculate a rotation angle</param>
         public void SetBaseFromVector(Vector3 direction)
         {
             // Update any accumulated angle
             m_AccumulatedAngle += m_CurrentOffset;
 
             // Now set a new base angle
-            m_BaseAngle = Mathf.Atan2(direction.z, direction.x) * Mathf.Rad2Deg;
+            m_BaseAngle = Mathf.Atan2(direction.z, direction.y) * Mathf.Rad2Deg;
             m_CurrentOffset = 0.0f;
         }
 
         /// <summary>
         /// Updates current offset and base angle based on target direction.
         /// </summary>
-        /// <param name="direction">The XZ vector used to calculate a rotation angle</param>
+        /// <param name="direction">The YZ vector used to calculate a rotation angle</param>
         public void SetTargetFromVector(Vector3 direction)
         {
             // Set the target angle
-            var targetAngle = Mathf.Atan2(direction.z, direction.x) * Mathf.Rad2Deg;
+            var targetAngle = Mathf.Atan2(direction.z, direction.y) * Mathf.Rad2Deg;
 
             // Return the offset
             m_CurrentOffset = ShortestAngleDistance(m_BaseAngle, targetAngle, 360.0f);
@@ -259,7 +259,7 @@ public class XRKnobZ : XRBaseInteractable
         var interactorTransform = m_Interactor.GetAttachTransform(this);
 
         // We cache the three potential sources of rotation - the position offset, the forward vector of the controller, and up vector of the controller
-        // We store any data used for determining which rotation to use, then flatten the vectors to the local xz plane
+        // We store any data used for determining which rotation to use, then flatten the vectors to the local yz plane
         var localOffset = transform.InverseTransformVector(interactorTransform.position - m_Handle.position);
         localOffset.y = 0.0f;
         var radiusOffset = transform.TransformVector(localOffset).magnitude;

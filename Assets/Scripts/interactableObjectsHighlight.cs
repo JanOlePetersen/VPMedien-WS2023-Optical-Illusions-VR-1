@@ -20,12 +20,12 @@ namespace ShowInteractables
 
         private void OnTriggerEnter(Collider collider)
         {
-            if (collider.GetType() == typeof(SphereCollider))
+            if (collider.GetType() == typeof(SphereCollider) && (collider.gameObject.name == "Left Controller Parent" || collider.gameObject.name == "Right Controller Parent"))
             {
                 mySystem.Stop();
                 gameObject.GetComponent<MeshRenderer>().material = emisisonMaterial;
             }
-            else if (collider.GetType() == typeof(CapsuleCollider))
+            else if (collider.GetType() == typeof(CapsuleCollider) && collider.gameObject.name == "Right Controller Capsule")
             {
                 mySystem.Play();
                 gameObject.GetComponent<MeshRenderer>().material = material;
@@ -34,12 +34,12 @@ namespace ShowInteractables
 
         private void OnTriggerExit(Collider collider)
         {
-            if (collider.GetType() == typeof(SphereCollider))
+            if (collider.GetType() == typeof(SphereCollider) && (collider.gameObject.name == "Left Controller Parent" || collider.gameObject.name == "Right Controller Parent"))
             {
                 gameObject.GetComponent<MeshRenderer>().material = material;
                 mySystem.Play();
             }
-            else if (collider.GetType() == typeof(CapsuleCollider))
+            else if (collider.GetType() == typeof(CapsuleCollider) && collider.gameObject.name == "Right Controller Capsule")
             {
                 mySystem.Stop();
             }
