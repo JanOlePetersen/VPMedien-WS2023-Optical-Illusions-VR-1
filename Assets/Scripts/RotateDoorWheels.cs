@@ -15,20 +15,20 @@ public class RotateDoorWheel : XRBaseInteractable
     public GameObject interactable;
     private bool right = false;
     public bool useYZ = true;
-    private int i;
 
     void Start()
     {
         defaultMat = interactable.GetComponent<MeshRenderer>().material;
-        int i = 0;
     }
 
     void Rotate(float angleZ)
     {
+        angleZ = angleZ;
         gameObject.transform.eulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
+        Debug.Log(angleZ);
 
-        if (angleZ <= 100) {
-            EndRotation(-150f);
+        if (angleZ >= 100 && angleZ < 110) {
+            EndRotation(100f);
         }
 
         oldX = controller.transform.position.x;
@@ -64,14 +64,6 @@ public class RotateDoorWheel : XRBaseInteractable
     void UpdateRotation(bool freshCheck = false)
     {
         float y = controller.transform.position.y - oldY;
-        if (i == 1)
-        {
-            i = 0;
-            if (oldZ > controller.transform.position.z)
-            {
-                //loft or right
-            }
-        }
         if (useYZ)
         {
             float z = controller.transform.position.z - oldZ;
@@ -104,7 +96,6 @@ public class RotateDoorWheel : XRBaseInteractable
 
     private void OnTriggerEnter(Collider collider)
     {
-        i = 1;
         if (collider.gameObject.name == "Right Controller Parent" || collider.gameObject.name == "Left Controller Parent")
         {
             controller = GameObject.Find(collider.gameObject.name);
