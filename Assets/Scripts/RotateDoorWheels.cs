@@ -17,6 +17,9 @@ namespace DoorRotation
         private bool right = false;
         public bool useYZ = true;
         public GameObject interactor;
+        public GameObject Door;
+        private bool openDoor = false;
+        private int i = 0;
 
         void Start()
         {
@@ -53,6 +56,7 @@ namespace DoorRotation
             Destroy(interactor.GetComponent<Colliding>());
             interactor.GetComponent<MeshRenderer>().material = defaultMat;
             interactor.GetComponent<ParticleSystem>().Stop();
+            openDoor = true;
         }
 
 
@@ -117,6 +121,16 @@ namespace DoorRotation
                     oldZ = controller.transform.position.z;
                 }
                 oldY = controller.transform.position.y;
+            }
+        }
+
+        void Update()
+        {
+            if (openDoor && i <= 55)
+            {
+                /*toggleReference.action.started += */
+                Door.transform.Rotate(new Vector3(0.0f, -1.0f, 0.0f));
+                i++;
             }
         }
     }

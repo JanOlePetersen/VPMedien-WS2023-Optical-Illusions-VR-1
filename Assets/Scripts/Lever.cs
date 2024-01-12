@@ -50,7 +50,7 @@ public class Lever : MonoBehaviour
             rigidbody.constraints = RigidbodyConstraints.FreezeAll;
             rigidbody.rotation = q;
             Destroy(Lever1.GetComponent<Colliding>());
-            Destroy(GameObject.Find("LeverRotator1").GetComponent<XRKnobZ>());
+            Destroy(GameObject.Find("LeverRotator1").GetComponent<RotateLever>());
             Lever1.GetComponent<MeshRenderer>().material = LeverMat;
             Lever1.GetComponent<ParticleSystem>().Stop();
         }
@@ -69,7 +69,7 @@ public class Lever : MonoBehaviour
             rigidbody.constraints = RigidbodyConstraints.FreezeAll;
             rigidbody.rotation = q;
             Destroy(Lever2.GetComponent<Colliding>());
-            Destroy(GameObject.Find("LeverRotator2").GetComponent<XRKnobZ>());
+            Destroy(GameObject.Find("LeverRotator2").GetComponent<RotateLever>());
             Lever2.GetComponent<MeshRenderer>().material = LeverMat;
             Lever2.GetComponent<ParticleSystem>().Stop();
         }
