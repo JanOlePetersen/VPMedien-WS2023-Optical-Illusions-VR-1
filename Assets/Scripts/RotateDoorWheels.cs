@@ -22,6 +22,7 @@ namespace DoorRotation
         private bool closeDoor = false;
         public float multiplyer = 1f;
         private int i;
+        public AudioSource Sound;
 
         void Start()
         {
@@ -59,6 +60,7 @@ namespace DoorRotation
             interactor.GetComponent<MeshRenderer>().material = defaultMat;
             interactor.GetComponent<ParticleSystem>().Stop();
             openDoor = true;
+            Sound.Play();
         }
 
 

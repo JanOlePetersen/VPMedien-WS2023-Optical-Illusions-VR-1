@@ -14,6 +14,7 @@ public class RotateLever : XRBaseInteractable
     private Material defaultMat;
     public GameObject interactable;
     private Vector3 leverRotation = new Vector3(0, 0, 30);
+    public AudioSource Sound;
 
     void Start()
     {
@@ -30,6 +31,7 @@ public class RotateLever : XRBaseInteractable
         if (angleZ < 200)
         {
             gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
+            Sound.Play();
             if (angleZ >= 170)
             {
                 EndRotation(170f);

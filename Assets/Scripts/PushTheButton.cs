@@ -7,6 +7,7 @@ public class PushTheButton : MonoBehaviour
     public GameObject PushOffset;
     float unPushed;
     public Animator FinalDoor;
+    public AudioSource Sound;
 
     // Start is called before the first frame update
     void Start()
@@ -20,6 +21,7 @@ public class PushTheButton : MonoBehaviour
         if(PushOffset.transform.position.y < unPushed)
         {
             FinalDoor.SetBool("open", true);
+            Sound.Play();
         }
     }
 }

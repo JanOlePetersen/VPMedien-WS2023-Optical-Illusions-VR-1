@@ -22,6 +22,7 @@ public class Lever : MonoBehaviour
     private int i = 0;
     private int j = 0;
     private int k = 0;
+    public AudioSource Sound;
     //public Animator FinalDoor;
 
     // Start is called before the first frame update
@@ -53,6 +54,7 @@ public class Lever : MonoBehaviour
             Destroy(GameObject.Find("LeverRotator1").GetComponent<RotateLever>());
             Lever1.GetComponent<MeshRenderer>().material = LeverMat;
             Lever1.GetComponent<ParticleSystem>().Stop();
+            Sound.Play();
         }
 
         if (Lever2.transform.eulerAngles.z >= targetRotation && j <= 55)
@@ -72,6 +74,7 @@ public class Lever : MonoBehaviour
             Destroy(GameObject.Find("LeverRotator2").GetComponent<RotateLever>());
             Lever2.GetComponent<MeshRenderer>().material = LeverMat;
             Lever2.GetComponent<ParticleSystem>().Stop();
+            Sound.Play();
         }
 
         if (L1Active && i <= 55) {
