@@ -11,7 +11,8 @@ public class ImpossileObject : MonoBehaviour
     public Vector3 destinationRotation;
     public GameObject projection;
     public GameObject redGlass;
-    public float timeToTurn = 5;
+    public float timeToTurn = 50;
+    public float offset = 5;
 
 
     // Start is called before the first frame update
@@ -32,7 +33,9 @@ public class ImpossileObject : MonoBehaviour
         if (IOY < 0) { IOY = IOY + 360; }
         if (IOZ < 0) { IOZ = IOZ + 360; }
 
-        if (IOX >= destinationRotation.x - 5 && IOX <= destinationRotation.x + 5 && IOY >= destinationRotation.y - 5 && IOY <= destinationRotation.y + 5 && IOZ >= destinationRotation.z - 5 && IOZ <= destinationRotation.z + 5)
+        Debug.Log(IOX + " ; " + destinationRotation.x + " ; " + IOY + " ; " + destinationRotation.y + " ; " + IOZ + " ; " + destinationRotation.z);
+
+        if (IOX >= destinationRotation.x - offset && IOX <= destinationRotation.x + offset && IOY >= destinationRotation.y - offset && IOY <= destinationRotation.y + offset && IOZ >= destinationRotation.z - offset && IOZ <= destinationRotation.z + offset)
         {
             done = true;
             StartCoroutine(Turn());
