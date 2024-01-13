@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using ShowInteractables;
 
 public class PushTheButton : MonoBehaviour
 {
@@ -8,6 +9,7 @@ public class PushTheButton : MonoBehaviour
     float unPushed = 0f;
     public Animator FinalDoor;
     public AudioSource Sound;
+    public GameObject buttonAnimation;
 
 
     // Update is called once per frame
@@ -20,6 +22,8 @@ public class PushTheButton : MonoBehaviour
             {
                 FinalDoor.SetBool("open", true);
                 Sound.Play();
+                Destroy(buttonAnimation.GetComponent<Colliding>());
+                buttonAnimation.GetComponent<ParticleSystem>().Stop();
             }
             unPushed++;
         }
