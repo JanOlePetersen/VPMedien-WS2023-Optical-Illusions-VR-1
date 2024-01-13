@@ -11539,7 +11539,7 @@ MonoBehaviour:
   m_OnDeactivate:
     m_PersistentCalls:
       m_Calls: []
-  useYZ: 0
+  useYZ: 1
   interactor: {fileID: 1028744079}
   Door: {fileID: 803748713}
   multiplyer: -1.5
