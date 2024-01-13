@@ -24,6 +24,11 @@ namespace DoorRotation
         private int i;
         public AudioSource Sound;
 
+        public GameObject Show1;
+        public GameObject Show2;
+        public GameObject Remove1;
+        public GameObject Remove2;
+
         void Start()
         {
             defaultMat = interactor.GetComponent<MeshRenderer>().material;
@@ -126,7 +131,8 @@ namespace DoorRotation
                 }
                 oldY = controller.transform.position.y;
             }
-            if (openDoor && i >= 55 && (collider.gameObject.name == "Right Controller Parent" || collider.gameObject.name == "Left Controller Parent")){
+            if (openDoor && i >= 55 && collider.gameObject.name == "Main Camera")
+            {
                 closeDoor = true;
             }
         }
@@ -138,14 +144,21 @@ namespace DoorRotation
                 Door.transform.Rotate(new Vector3(0.0f, -1.0f * multiplyer, 0.0f));
                 i++;
             }
-            if (i <= 260 && i >= 60) {
+            if (closeDoor && i <= 260 && i >= 60)
+            {
                 i++;
             }
-            if (closeDoor && i >= 260 && i <= 320) {
-                Door.transform.Rotate(new Vector3(0.0f, 1.0f* multiplyer, 0.0f));
+            if (closeDoor && i >= 260 && i <= 320)
+            {
+                Door.transform.Rotate(new Vector3(0.0f, 1.0f * multiplyer, 0.0f));
                 i++;
             }
-            if ( i >= 320) {
+            if (i >= 320)
+            {
+                if (Show1 != null) Show1.SetActive(true);
+                if (Show2 != null) Show2.SetActive(true);
+                if (Remove1 != null) Remove1.SetActive(false);
+                if (Remove2 != null) Remove2.SetActive(false);
                 Destroy(gameObject.GetComponent<RotateDoorWheel>());
             }
         }
