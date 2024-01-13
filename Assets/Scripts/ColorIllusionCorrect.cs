@@ -15,6 +15,7 @@ public class ColorIllusionCorrect : MonoBehaviour
     private bool used = false;
     public GameObject Door;
     public GameObject AirLockCable;
+    public AudioSource Sound;
 
     void Update()
     {
@@ -53,6 +54,10 @@ public class ColorIllusionCorrect : MonoBehaviour
         {
             used = true;
             AirLockCable.GetComponent<MeshRenderer>().enabled = true;
+        }
+        if (i == 1)
+        {
+            Sound.Play();
         }
     }
 }
