@@ -451,7 +451,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &25440835
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76097,7 +76097,6 @@ Transform:
   m_LocalScale: {x: 50, y: 50, z: 50}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 2058633374}
   - {fileID: 1299172507}
   - {fileID: 1060266030}
   - {fileID: 1119519145}
@@ -89293,12 +89292,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2058633373}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.5000003, y: -0.49999967, z: 0.49999967, w: -0.5000003}
-  m_LocalPosition: {x: 0.03572, y: -0.0195, z: 0.0511}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0.7071068, y: -0.000000029802322, z: -0.000000044703484, w: -0.7071068}
+  m_LocalPosition: {x: -1.5831645, y: 0.021839142, z: 1.4333196}
+  m_LocalScale: {x: 50, y: 50, z: 50}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1893292856}
+  m_Father: {fileID: 543450652150954266}
   m_LocalEulerAnglesHint: {x: 90, y: 180, z: 0}
 --- !u!114 &2058633375
 MonoBehaviour:
@@ -89333,7 +89332,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -3090952630425384446, guid: 9e16b093d300aa342b269030ed459efb, type: 3}
 --- !u!114 &2058633377
@@ -98816,6 +98815,7 @@ Transform:
   - {fileID: 2012085883}
   - {fileID: 677798622}
   - {fileID: 38432369}
+  - {fileID: 2058633374}
   - {fileID: 782180022}
   - {fileID: 354441584}
   - {fileID: 280504213}
@@ -210173,7 +210173,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
