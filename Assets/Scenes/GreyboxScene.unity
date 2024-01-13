@@ -17644,7 +17644,7 @@ GameObject:
   - component: {fileID: 735549275}
   - component: {fileID: 735549277}
   - component: {fileID: 735549276}
-  m_Layer: 12
+  m_Layer: 7
   m_Name: WandTutorialRaum
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19560,7 +19560,7 @@ Transform:
   m_GameObject: {fileID: 877491551}
   serializedVersion: 2
   m_LocalRotation: {x: -0.29528424, y: -0.61754996, z: 0.2691594, w: -0.67748994}
-  m_LocalPosition: {x: 6.823247, y: 8.619583, z: -0.25668}
+  m_LocalPosition: {x: -11.55, y: 8.62, z: 0.12}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -19601,7 +19601,7 @@ Light:
   m_Type: 1
   m_Shape: 0
   m_Color: {r: 0.9391687, g: 0.98018646, b: 0.990566, a: 1}
-  m_Intensity: 1
+  m_Intensity: 40
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -19861,7 +19861,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 887003296}
-  m_Layer: 12
+  m_Layer: 7
   m_Name: Tutorial
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27001,7 +27001,7 @@ GameObject:
   - component: {fileID: 1001166924}
   - component: {fileID: 1001166926}
   - component: {fileID: 1001166925}
-  m_Layer: 12
+  m_Layer: 7
   m_Name: DeckeTutorial
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45021,7 +45021,7 @@ Light:
   m_RenderMode: 0
   m_CullingMask:
     serializedVersion: 2
-    m_Bits: 1
+    m_Bits: 4097
   m_RenderingLayerMask: 1
   m_Lightmapping: 4
   m_LightShadowCasterMode: 0
@@ -45325,13 +45325,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1859193362}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.9167118, z: -0.39954922, w: 0}
+  m_LocalRotation: {x: -0.089027084, y: -0.8571431, z: 0.15832055, w: -0.48199025}
   m_LocalPosition: {x: -0.7933209, y: 8.619583, z: 7.373246}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 782180022}
-  m_LocalEulerAnglesHint: {x: 47.1, y: 180, z: 0}
+  m_LocalEulerAnglesHint: {x: 20.93, y: -238.7, z: 0}
 --- !u!114 &1859193365
 MonoBehaviour:
   m_ObjectHideFlags: 0
