@@ -19,19 +19,22 @@ namespace DoorRotation
         public GameObject interactor;
         public GameObject Door;
         private bool openDoor = false;
-        private int i = 0;
+        private bool closeDoor = false;
+        public float multiplyer = 1f;
+        private int i;
 
         void Start()
         {
             defaultMat = interactor.GetComponent<MeshRenderer>().material;
+            i = 0;
         }
 
         void Rotate(float angleZ)
         {
-            angleZ = angleZ;
+            //angleZ = angleZ;
             gameObject.transform.eulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
 
-            if (angleZ >= 100 && angleZ < 110)
+            if (angleZ >= 100 && angleZ < 105)
             {
                 EndRotation(100f);
             }
@@ -52,7 +55,6 @@ namespace DoorRotation
         {
             gameObject.GetComponent<Rigidbody>().constraints = RigidbodyConstraints.FreezeAll;
             gameObject.transform.eulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
-            Destroy(gameObject.GetComponent<RotateDoorWheel>());
             Destroy(interactor.GetComponent<Colliding>());
             interactor.GetComponent<MeshRenderer>().material = defaultMat;
             interactor.GetComponent<ParticleSystem>().Stop();
@@ -122,15 +124,27 @@ namespace DoorRotation
                 }
                 oldY = controller.transform.position.y;
             }
+            if (openDoor && i >= 55 && (collider.gameObject.name == "Right Controller Parent" || collider.gameObject.name == "Left Controller Parent")){
+                closeDoor = true;
+            }
         }
 
         void Update()
         {
-            if (openDoor && i <= 55)
+            if (openDoor && i <= 60)
             {
-                /*toggleReference.action.started += */
-                Door.transform.Rotate(new Vector3(0.0f, -1.0f, 0.0f));
+                Door.transform.Rotate(new Vector3(0.0f, -1.0f * multiplyer, 0.0f));
                 i++;
+            }
+            if (i <= 260 && i >= 60) {
+                i++;
+            }
+            if (closeDoor && i >= 260 && i <= 320) {
+                Door.transform.Rotate(new Vector3(0.0f, 1.0f* multiplyer, 0.0f));
+                i++;
+            }
+            if ( i >= 320) {
+                Destroy(gameObject.GetComponent<RotateDoorWheel>());
             }
         }
     }

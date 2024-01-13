@@ -13,6 +13,7 @@ public class RotateLever : XRBaseInteractable
     private float oldY;
     private Material defaultMat;
     public GameObject interactable;
+    private Vector3 leverRotation = new Vector3(0,0,30);
 
     void Start()
     {
@@ -25,8 +26,9 @@ public class RotateLever : XRBaseInteractable
         {
             angleZ = 0;
         }
-        gameObject.transform.eulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
+        gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
         oldY = controller.transform.position.y;
+        interactable.transform.localEulerAngles = leverRotation;
 
         if (angleZ >= 170)
         {
