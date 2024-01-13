@@ -8,7 +8,7 @@ using UnityEngine.XR.Interaction.Toolkit;
 public class ImpossileObject : MonoBehaviour
 {
     private bool done;
-    public Vector3 destinationRotation = new Vector3(-170, 90, 43);
+    public Vector3 destinationRotation;
     public GameObject projection;
     public GameObject redGlass;
     public float timeToTurn = 5;
@@ -24,9 +24,9 @@ public class ImpossileObject : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        float IOX = Mathf.Round(gameObject.transform.rotation.x * 360) % 360;
-        float IOY = Mathf.Round(gameObject.transform.rotation.y * 360) % 360;
-        float IOZ = Mathf.Round(gameObject.transform.rotation.z * 360) % 360;
+        float IOX = Mathf.Round(gameObject.transform.localEulerAngles.x) % 360;
+        float IOY = Mathf.Round(gameObject.transform.localEulerAngles.y) % 360;
+        float IOZ = Mathf.Round(gameObject.transform.localEulerAngles.z) % 360;
 
         if (IOX < 0) { IOX = IOX + 360; }
         if (IOY < 0) { IOY = IOY + 360; }
