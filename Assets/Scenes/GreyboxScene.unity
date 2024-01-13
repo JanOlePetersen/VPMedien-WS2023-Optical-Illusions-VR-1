@@ -446,12 +446,12 @@ GameObject:
   - component: {fileID: 25440839}
   - component: {fileID: 25440840}
   m_Layer: 0
-  m_Name: DoorRotator1
+  m_Name: DoorRotator TutorialRoom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &25440835
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -89278,7 +89278,7 @@ GameObject:
   - component: {fileID: 2058633383}
   - component: {fileID: 2058633382}
   - component: {fileID: 2058633381}
-  m_Layer: 12
+  m_Layer: 0
   m_Name: Door Valve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -89333,7 +89333,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 1
+  m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -3090952630425384446, guid: 9e16b093d300aa342b269030ed459efb, type: 3}
 --- !u!114 &2058633377
