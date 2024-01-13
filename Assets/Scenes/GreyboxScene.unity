@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 0.28
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 0.28}
+  m_IndirectSpecularColor: {r: 0.049143665, g: 0.12848735, b: 0.14586625, a: 0.28}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -90306,7 +90306,7 @@ ParticleSystem:
     startSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 0.01
+      scalar: 0.001
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -90888,7 +90888,7 @@ ParticleSystem:
     sphericalDirectionAmount: 0
     randomPositionAmount: 0
     radius:
-      value: 0.4
+      value: 0.004
       mode: 0
       spread: 0
       speed:
@@ -104748,6 +104748,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -89.922
       objectReference: {fileID: 0}
+    - target: {fileID: 1977167853801350157, guid: 43f03322933d3d34fbec669b37aaa652, type: 3}
+      propertyPath: m_TrackPosition
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1977167853801350157, guid: 43f03322933d3d34fbec669b37aaa652, type: 3}
+      propertyPath: m_TrackRotation
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1977167853801350157, guid: 43f03322933d3d34fbec669b37aaa652, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 576217354}
     - target: {fileID: 4331560268497787007, guid: 43f03322933d3d34fbec669b37aaa652, type: 3}
       propertyPath: m_Name
       value: 2DBird1
@@ -136377,7 +136389,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!23 &1954350992974636503
 MeshRenderer:
   m_ObjectHideFlags: 0
