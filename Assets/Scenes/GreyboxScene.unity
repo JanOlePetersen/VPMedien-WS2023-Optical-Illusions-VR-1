@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 0.28
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.049143665, g: 0.12848735, b: 0.14586625, a: 0.28}
+  m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 0.28}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -1890,7 +1890,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 602777354}
+  m_Father: {fileID: 1296533987827312134}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!114 &91502580
 MonoBehaviour:
@@ -2688,7 +2688,7 @@ Light:
   m_RenderMode: 0
   m_CullingMask:
     serializedVersion: 2
-    m_Bits: 64503
+    m_Bits: 64375
   m_RenderingLayerMask: 1
   m_Lightmapping: 4
   m_LightShadowCasterMode: 0
@@ -4664,7 +4664,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &315722915
 Transform:
   m_ObjectHideFlags: 0
@@ -4792,7 +4792,7 @@ GameObject:
   - component: {fileID: 322854090}
   - component: {fileID: 322854089}
   - component: {fileID: 322854088}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: Door Valve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11918,7 +11918,7 @@ GameObject:
   - component: {fileID: 434730906}
   - component: {fileID: 434730905}
   - component: {fileID: 434730904}
-  m_Layer: 7
+  m_Layer: 15
   m_Name: Door Valve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17293,7 +17293,7 @@ Light:
   m_RenderMode: 0
   m_CullingMask:
     serializedVersion: 2
-    m_Bits: 7415
+    m_Bits: 7927
   m_RenderingLayerMask: 1
   m_Lightmapping: 1
   m_LightShadowCasterMode: 0
@@ -17692,7 +17692,7 @@ Light:
     m_Strength: 1
     m_Bias: 0.05
     m_NormalBias: 0.4
-    m_NearPlane: 0.1
+    m_NearPlane: 0.19
     m_CullingMatrixOverride:
       e00: 1
       e01: 0
@@ -18783,7 +18783,7 @@ Transform:
   m_GameObject: {fileID: 545528223}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 1.486, y: 0.505, z: -1.028}
+  m_LocalPosition: {x: 1.486, y: 0.505, z: -0.998}
   m_LocalScale: {x: 0.20000002, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -24906,6 +24906,10 @@ PrefabInstance:
       propertyPath: m_StartingInteractionOverridesMap.Array.size
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3332500879931428239, guid: 65eb6b98091a5734ba9d9ca871cef69a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4070768305116155721, guid: 65eb6b98091a5734ba9d9ca871cef69a, type: 3}
       propertyPath: m_Layer
       value: 15
@@ -25012,6 +25016,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2871854915733156399, guid: 65eb6b98091a5734ba9d9ca871cef69a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 576217357}
+    - targetCorrespondingSourceObject: {fileID: 2871854915733156399, guid: 65eb6b98091a5734ba9d9ca871cef69a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 576217359}
+    - targetCorrespondingSourceObject: {fileID: 2871854915733156399, guid: 65eb6b98091a5734ba9d9ca871cef69a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 576217358}
     - targetCorrespondingSourceObject: {fileID: 2871854917430088273, guid: 65eb6b98091a5734ba9d9ca871cef69a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 925641374}
@@ -25112,6 +25122,56 @@ MonoBehaviour:
   m_BeforeTransparentBundles: []
   m_BeforeStackBundles: []
   m_AfterStackBundles: []
+--- !u!54 &576217358
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 576217355}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!136 &576217359
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 576217355}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.007903093
+  m_Height: 0.03480046
+  m_Direction: 1
+  m_Center: {x: -0.00028559566, y: -0.0036262777, z: 0.003268812}
 --- !u!1 &576257824
 GameObject:
   m_ObjectHideFlags: 0
@@ -26125,11 +26185,7 @@ Transform:
   - {fileID: 1802461533}
   - {fileID: 1655368806}
   - {fileID: 1121667912}
-  - {fileID: 91502579}
   - {fileID: 356013066}
-  - {fileID: 861569741}
-  - {fileID: 1448293482}
-  - {fileID: 980081566}
   - {fileID: 360515893}
   - {fileID: 104544364}
   m_Father: {fileID: 1296533987827312134}
@@ -29523,11 +29579,11 @@ Transform:
   m_GameObject: {fileID: 861569740}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.371, y: 2.488, z: 0.669}
+  m_LocalPosition: {x: -1.371, y: 2.488, z: 0.66900015}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 602777354}
+  m_Father: {fileID: 1296533987827312134}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &861569742
 MonoBehaviour:
@@ -29570,13 +29626,13 @@ Light:
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 0
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
     m_Bias: 0.05
     m_NormalBias: 0.4
-    m_NearPlane: 0.2
+    m_NearPlane: 0.15
     m_CullingMatrixOverride:
       e00: 1
       e01: 0
@@ -31867,7 +31923,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 602777354}
+  m_Father: {fileID: 1296533987827312134}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &980081567
 MonoBehaviour:
@@ -31910,13 +31966,13 @@ Light:
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 0
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
     m_Bias: 0.05
     m_NormalBias: 0.4
-    m_NearPlane: 0.2
+    m_NearPlane: 0.1
     m_CullingMatrixOverride:
       e00: 1
       e01: 0
@@ -37219,7 +37275,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &990787606
 Transform:
   m_ObjectHideFlags: 0
@@ -38060,7 +38116,7 @@ GameObject:
   - component: {fileID: 1028744083}
   - component: {fileID: 1028744082}
   - component: {fileID: 1028744081}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: Door Valve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43967,7 +44023,7 @@ Transform:
   m_GameObject: {fileID: 1067166434}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.563, y: 0.5049999, z: -1.184}
+  m_LocalPosition: {x: 1.111, y: 0.5049999, z: -1.234}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -44006,7 +44062,7 @@ BoxCollider:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 896
   m_LayerOverridePriority: 0
   m_IsTrigger: 1
   m_ProvidesContacts: 0
@@ -49418,7 +49474,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 602777354}
+  m_Father: {fileID: 1296533987827312134}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1448293483
 MonoBehaviour:
@@ -49461,13 +49517,13 @@ Light:
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 0
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
     m_Bias: 0.05
     m_NormalBias: 0.4
-    m_NearPlane: 0.2
+    m_NearPlane: 0.06
     m_CullingMatrixOverride:
       e00: 1
       e01: 0
@@ -55396,7 +55452,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1544361680
 Transform:
   m_ObjectHideFlags: 0
@@ -56146,7 +56202,7 @@ GameObject:
   - component: {fileID: 1609789390}
   - component: {fileID: 1609789389}
   - component: {fileID: 1609789388}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: imp obj pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56339,7 +56395,7 @@ GameObject:
   - component: {fileID: 1612218185}
   - component: {fileID: 1612218184}
   - component: {fileID: 1612218183}
-  m_Layer: 0
+  m_Layer: 15
   m_Name: DoorRotator1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -56609,8 +56665,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.43020773, y: 2.1305764, z: 1.1701182}
-  m_Center: {x: 0.33279902, y: 0.5652882, z: -0.08505911}
+  m_Size: {x: 0.4302077, y: 2.1305764, z: 2.2103446}
+  m_Center: {x: 0.33279902, y: 0.5652882, z: -0.3036258}
 --- !u!1 &1612415222
 GameObject:
   m_ObjectHideFlags: 0
@@ -63450,7 +63506,7 @@ Transform:
   m_GameObject: {fileID: 1704503387}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0.513, y: 0.505, z: 1.238}
+  m_LocalPosition: {x: -0.0924, y: 0.505, z: 0.957}
   m_LocalScale: {x: 0.41000003, y: 1, z: 0.48}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -63495,8 +63551,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.43020773, y: 2.1305764, z: 1.1701182}
-  m_Center: {x: 0.33279902, y: 0.5652882, z: -0.08505911}
+  m_Size: {x: 2.8948236, y: 2.1305764, z: 0.461053}
+  m_Center: {x: -0.8995098, y: 0.5652882, z: -0.43959033}
 --- !u!1 &1727238785
 GameObject:
   m_ObjectHideFlags: 0
@@ -63954,7 +64010,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1750428673
 Transform:
   m_ObjectHideFlags: 0
@@ -110746,6 +110802,10 @@ Transform:
   - {fileID: 298128547}
   - {fileID: 602228002}
   - {fileID: 778163736}
+  - {fileID: 91502579}
+  - {fileID: 861569741}
+  - {fileID: 1448293482}
+  - {fileID: 980081566}
   - {fileID: 1794138221}
   - {fileID: 602777354}
   - {fileID: 1819184313}
@@ -135841,7 +135901,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!23 &1954350992974636503
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -149485,7 +149545,7 @@ Light:
   m_RenderMode: 0
   m_CullingMask:
     serializedVersion: 2
-    m_Bits: 62455
+    m_Bits: 62327
   m_RenderingLayerMask: 1
   m_Lightmapping: 4
   m_LightShadowCasterMode: 0

@@ -16,7 +16,7 @@ public class NewBehaviourScript : MonoBehaviour
 
     private void OnTriggerEnter(Collider collider)
     {
-        if (collider.gameObject.name == "Right Controller Parent" || collider.gameObject.name == "Left Controller Parent")
+        if (collider.gameObject.name == "Main Camera")
         {
             if (Show1 != null) Show1.SetActive(true);
             if (Show2 != null) Show2.SetActive(true);
