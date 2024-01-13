@@ -5,23 +5,23 @@ using UnityEngine;
 public class PushTheButton : MonoBehaviour
 {
     public GameObject PushOffset;
-    float unPushed;
+    float unPushed = 0f;
     public Animator FinalDoor;
     public AudioSource Sound;
 
-    // Start is called before the first frame update
-    void Start()
-    {
-        unPushed = PushOffset.transform.position.y;
-    }
 
     // Update is called once per frame
     void Update()
     {
-        if(PushOffset.transform.position.y < unPushed)
+        Debug.Log(PushOffset.transform.position.y + " " + unPushed);
+        if(PushOffset.transform.position.y < 1.04f)
         {
-            FinalDoor.SetBool("open", true);
-            Sound.Play();
+            if (unPushed == 1)
+            {
+                FinalDoor.SetBool("open", true);
+                Sound.Play();
+            }
+            unPushed++;
         }
     }
 }
