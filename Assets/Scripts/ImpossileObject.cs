@@ -7,18 +7,17 @@ using UnityEngine.XR.Interaction.Toolkit;
 
 public class ImpossileObject : MonoBehaviour
 {
-    private bool done;
     public Vector3 destinationRotation;
     public GameObject projection;
     public GameObject redGlass;
     public float timeToTurn = 50;
     public float offset = 5;
+    public Animator anim;
 
 
     // Start is called before the first frame update
     void Start()
     {
-        done = false;
         redGlass.SetActive(false);
     }
 
@@ -33,12 +32,12 @@ public class ImpossileObject : MonoBehaviour
         if (IOY < 0) { IOY = IOY + 360; }
         if (IOZ < 0) { IOZ = IOZ + 360; }
 
-        Debug.Log(IOX + " ; " + destinationRotation.x + " ; " + IOY + " ; " + destinationRotation.y + " ; " + IOZ + " ; " + destinationRotation.z);
+        //Debug.Log(IOX + " ; " + destinationRotation.x + " ; " + IOY + " ; " + destinationRotation.y + " ; " + IOZ + " ; " + destinationRotation.z);
 
         if (IOX >= destinationRotation.x - offset && IOX <= destinationRotation.x + offset && IOY >= destinationRotation.y - offset && IOY <= destinationRotation.y + offset && IOZ >= destinationRotation.z - offset && IOZ <= destinationRotation.z + offset)
         {
-            done = true;
-            StartCoroutine(Turn());
+            anim.SetBool("done", true);
+            //StartCoroutine(Turn());
             redGlass.SetActive(true);
         }
 
@@ -47,7 +46,7 @@ public class ImpossileObject : MonoBehaviour
     {
         float timeElapsed = 0;
         Quaternion currentRotation = transform.rotation;
-        Quaternion newRotation = Quaternion.Euler(0f, 45f, 0f);
+        Quaternion newRotation = Quaternion.Euler(0f, 180f, 0f);
 
         while (timeElapsed < timeToTurn)
         {
