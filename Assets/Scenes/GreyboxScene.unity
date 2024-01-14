@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 0.28
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.049143665, g: 0.12848735, b: 0.14586625, a: 0.28}
+  m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 0.28}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -19122,7 +19122,7 @@ Light:
   m_Shape: 0
   m_Color: {r: 0.7783019, g: 1, b: 0.99999994, a: 1}
   m_Intensity: 0.5
-  m_Range: 1.5
+  m_Range: 2.84
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
@@ -28080,7 +28080,7 @@ Light:
   m_Shape: 0
   m_Color: {r: 0.7783019, g: 1, b: 0.99999994, a: 1}
   m_Intensity: 0.5
-  m_Range: 1.5
+  m_Range: 2.84
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
@@ -28091,7 +28091,7 @@ Light:
     m_Strength: 1
     m_Bias: 0.05
     m_NormalBias: 0.4
-    m_NearPlane: 0.015
+    m_NearPlane: 0.028399998
     m_CullingMatrixOverride:
       e00: 1
       e01: 0
@@ -28116,7 +28116,7 @@ Light:
   m_RenderMode: 0
   m_CullingMask:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 261879
   m_RenderingLayerMask: 1
   m_Lightmapping: 1
   m_LightShadowCasterMode: 0
@@ -30092,7 +30092,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -4216859302048453862, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.8437536
+      value: -1.854
       objectReference: {fileID: 0}
     - target: {fileID: -4216859302048453862, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -30129,6 +30129,14 @@ PrefabInstance:
     - target: {fileID: -927199367670048503, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
       propertyPath: m_Name
       value: Measuring Meter
+      objectReference: {fileID: 0}
+    - target: {fileID: -927199367670048503, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 4762278305747000750, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -35030,7 +35038,7 @@ Light:
   m_Shape: 0
   m_Color: {r: 0.7783019, g: 1, b: 0.99999994, a: 1}
   m_Intensity: 0.5
-  m_Range: 1.5
+  m_Range: 2.84
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
@@ -35041,7 +35049,7 @@ Light:
     m_Strength: 1
     m_Bias: 0.05
     m_NormalBias: 0.4
-    m_NearPlane: 0.015
+    m_NearPlane: 0.028399998
     m_CullingMatrixOverride:
       e00: 1
       e01: 0
@@ -49157,7 +49165,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -4216859302048453862, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.8437536
+      value: -1.8557535
       objectReference: {fileID: 0}
     - target: {fileID: -4216859302048453862, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -49195,7 +49203,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: Measuring Meter
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: -5716681864270162303, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -71172,7 +71181,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -4216859302048453862, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.11367911
+      value: 0.114
       objectReference: {fileID: 0}
     - target: {fileID: -4216859302048453862, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
       propertyPath: m_LocalPosition.y
@@ -71180,7 +71189,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -4216859302048453862, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.8437536
+      value: -1.853
       objectReference: {fileID: 0}
     - target: {fileID: -4216859302048453862, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -71217,6 +71226,14 @@ PrefabInstance:
     - target: {fileID: -927199367670048503, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
       propertyPath: m_Name
       value: Measuring Meter
+      objectReference: {fileID: 0}
+    - target: {fileID: -927199367670048503, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 4762278305747000750, guid: a9bf13133ff02b445a400dbb5fa84b7d, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -128366,7 +128383,7 @@ Transform:
   m_GameObject: {fileID: 8248394035840757500}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.399, y: 0.85, z: -1.87}
+  m_LocalPosition: {x: -0.399, y: 0.85, z: -1.882}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -128383,7 +128400,7 @@ Transform:
   m_GameObject: {fileID: 8248394034436944937}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.399, y: 0.86, z: -1.87}
+  m_LocalPosition: {x: -0.399, y: 0.86, z: -1.88}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -160698,7 +160715,7 @@ Transform:
   m_GameObject: {fileID: 4940545058334535936}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -0.399, y: 0.86, z: -1.87}
+  m_LocalPosition: {x: -0.399, y: 0.86, z: -1.879}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
