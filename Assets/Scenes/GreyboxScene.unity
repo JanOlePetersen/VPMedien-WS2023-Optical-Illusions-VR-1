@@ -2724,7 +2724,7 @@ MonoBehaviour:
   Show2: {fileID: 0}
   Remove1: {fileID: 1924697743630711996}
   Remove2: {fileID: 0}
-  shortenCloseTime: 0
+  shortenCloseTime: 1
 --- !u!135 &113966059
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -28465,7 +28465,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &602777354
 Transform:
   m_ObjectHideFlags: 0
@@ -28503,8 +28503,6 @@ Transform:
   - {fileID: 1121667912}
   - {fileID: 356013066}
   - {fileID: 360515893}
-  - {fileID: 2135316285}
-  - {fileID: 711535933}
   m_Father: {fileID: 1296533987827312134}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &607722884
@@ -30364,7 +30362,7 @@ Transform:
   - {fileID: 1610231341}
   - {fileID: 2077687493}
   - {fileID: 1864427761}
-  m_Father: {fileID: 602777354}
+  m_Father: {fileID: 1406668925}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &713638465
 GameObject:
@@ -48171,7 +48169,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1083721998}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.000000015454319, y: -0.70710635, z: 0.0000000154543, w: 0.70710725}
+  m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 1.9224074, y: 3.19684, z: -1.848686}
   m_LocalScale: {x: 50, y: 50, z: 50}
   m_ConstrainProportionsScale: 0
@@ -48179,7 +48177,7 @@ Transform:
   - {fileID: 1204304240}
   - {fileID: 113966055}
   m_Father: {fileID: 706968029}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
 --- !u!23 &1083722000
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -58974,6 +58972,8 @@ Transform:
   - {fileID: 2129443769}
   - {fileID: 1610409578}
   - {fileID: 960554499}
+  - {fileID: 711535933}
+  - {fileID: 2135316285}
   m_Father: {fileID: 602777354}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1411642368
@@ -71257,7 +71257,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.3493209, y: 0.67058367}
+  m_AnchoredPosition: {x: -1.3493209, y: 0.538}
   m_SizeDelta: {x: 0.5, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1610409579
@@ -80697,7 +80697,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1794138221
 Transform:
   m_ObjectHideFlags: 0
@@ -113369,7 +113369,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 602777354}
+    m_TransformParent: {fileID: 1406668925}
     m_Modifications:
     - target: {fileID: 4687745579503887624, guid: daacdc53b2cf107448f823e9aaa8fd2b, type: 3}
       propertyPath: m_Name
@@ -113389,11 +113389,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8261411934936113550, guid: daacdc53b2cf107448f823e9aaa8fd2b, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.019999996
+      value: 0.019999994
       objectReference: {fileID: 0}
     - target: {fileID: 8261411934936113550, guid: daacdc53b2cf107448f823e9aaa8fd2b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.933
+      value: -1.9330001
       objectReference: {fileID: 0}
     - target: {fileID: 8261411934936113550, guid: daacdc53b2cf107448f823e9aaa8fd2b, type: 3}
       propertyPath: m_LocalPosition.y
@@ -113401,7 +113401,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8261411934936113550, guid: daacdc53b2cf107448f823e9aaa8fd2b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.708
+      value: 0.70799994
       objectReference: {fileID: 0}
     - target: {fileID: 8261411934936113550, guid: daacdc53b2cf107448f823e9aaa8fd2b, type: 3}
       propertyPath: m_LocalRotation.w
@@ -122143,7 +122143,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!1 &919132148848911050
 GameObject:
   m_ObjectHideFlags: 0
@@ -153168,7 +153168,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!23 &1954350992974636503
 MeshRenderer:
   m_ObjectHideFlags: 0
