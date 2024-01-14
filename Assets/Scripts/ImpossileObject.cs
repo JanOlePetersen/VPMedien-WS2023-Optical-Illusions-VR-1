@@ -37,7 +37,7 @@ public class ImpossileObject : MonoBehaviour
         if (IOX >= destinationRotation.x - offset && IOX <= destinationRotation.x + offset && IOY >= destinationRotation.y - offset && IOY <= destinationRotation.y + offset && IOZ >= destinationRotation.z - offset && IOZ <= destinationRotation.z + offset)
         {
             Destroy(gameObject.GetComponent<XRGrabInteractable>());
-            gameObject.transform.Rotate(destinationRotation);
+            gameObject.transform.localEulerAngles = destinationRotation;
 
             anim.SetBool("done", true);
             //StartCoroutine(Turn());
