@@ -82,16 +82,14 @@ public class RotateLever : XRBaseInteractable
 
     void UpdateRotation(bool freshCheck = false)
     {
-        float z = ((controller.transform.position.y - oldY) * 240);
         float angleZ;
 
-        if (controller.transform.position.y < 0) {
-            angleZ = ((-controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
-            oldY = -controller.transform.position.y;
+        if (controller.transform.position.y - oldY < 0) {
+            angleZ = (-(controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
         }  else {
             angleZ = ((controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
-            oldY = controller.transform.position.y;
         }
+        oldY = controller.transform.position.y;
 
         Rotate(angleZ);
     }

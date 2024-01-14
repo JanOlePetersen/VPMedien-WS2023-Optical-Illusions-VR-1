@@ -46,5 +46,9 @@ public class CollidingSizeObject : MonoBehaviour
             collision.gameObject.GetComponent<CapsuleCollider>().enabled = false;
             gameObject.GetComponent<Rigidbody>().detectCollisions = false;
         }
+
+        if (collision.gameObject.name == "PlaneGround") {
+            gameObject.transform.position = startPos;
+        }
     }
 }
