@@ -30,7 +30,11 @@ public class RotateLever : XRBaseInteractable
         Debug.Log(angleZ);
         if (angleZ < 200)
         {
-            gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
+            if (gameObject.transform.localEulerAngles.z < -110) {
+                gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, -110);
+            } else {
+                gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
+            }
             Sound.Play();
             if (angleZ >= 170)
             {

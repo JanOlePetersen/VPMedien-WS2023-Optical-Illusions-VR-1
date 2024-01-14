@@ -139,11 +139,16 @@ namespace DoorRotation
 
         void Update()
         {
-            if (openDoor && i <= 60)
+            if (openDoor)
             {
-                Door.transform.Rotate(new Vector3(0.0f, -1.0f * multiplyer, 0.0f));
-                i++;
+                gameObject.transform.localEulerAngles = new Vector3(0, 180, 0);
+                if (i <= 60)
+                {
+                    Door.transform.Rotate(new Vector3(0.0f, -1.0f * multiplyer, 0.0f));
+                    i++;
+                }
             }
+
             if (closeDoor && i <= 260 && i >= 60)
             {
                 i++;
