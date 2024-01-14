@@ -5,6 +5,7 @@ using UnityEngine.XR.Interaction.Toolkit;
 public class CollidingSizeObject : MonoBehaviour
 {
     private Vector3 startPos;
+    public AudioSource Sound;
     void Start(){
         startPos = gameObject.transform.position;
     }
@@ -28,6 +29,7 @@ public class CollidingSizeObject : MonoBehaviour
             Destroy(gameObject.GetComponent<Colliding>());
             Destroy(gameObject.GetComponent<XRGrabInteractable>());
             gameObject.GetComponent<ParticleSystem>().Stop();
+            Sound.Play();
 
             gameObject.transform.position = newPos;
             Vector3 zero = new Vector3(0, 0, 0);
