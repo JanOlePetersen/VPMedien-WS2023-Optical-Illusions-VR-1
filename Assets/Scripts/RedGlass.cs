@@ -9,6 +9,7 @@ public class RedGlass : MonoBehaviour
     public GameObject oldRoom;
     public GameObject newRoom;
     public GameObject roomOG;
+    public AudioSource Sound;
 
     private void OnTriggerEnter(Collider collision)
     {
@@ -20,6 +21,7 @@ public class RedGlass : MonoBehaviour
             oldRoom.SetActive(false);
             newRoom.SetActive(true);
             roomOG.SetActive(true);
+            Sound.Play();
         }
     }
 }
