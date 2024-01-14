@@ -17,7 +17,7 @@ public class PushTheButton : MonoBehaviour
     {
         Debug.Log(PushOffset.transform.position.y);
 
-        if(PushOffset.transform.position.y < 1.028f)
+        if(PushOffset.transform.position.y < 0.939f)
         {
             if (unPushed < 1)
             {
