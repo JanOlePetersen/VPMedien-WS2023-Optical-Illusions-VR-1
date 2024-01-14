@@ -13,11 +13,9 @@ public class RedGlass : MonoBehaviour
     private void OnTriggerEnter(Collider collision)
     {
 
-        if (collision.gameObject.name.Equals("RedGlass"))
+        if (collision.gameObject.name.Equals("RedGlassHull"))
         {
             Destroy(collision.gameObject.GetComponent<XRGrabInteractable>());
-            collision.gameObject.transform.position = new Vector3(-1.473f, 1.027584f, -0.575f);
-            collision.gameObject.transform.rotation = Quaternion.Euler(0f, 90f, 0f);
             collision.gameObject.SetActive(false);
             oldRoom.SetActive(false);
             newRoom.SetActive(true);
