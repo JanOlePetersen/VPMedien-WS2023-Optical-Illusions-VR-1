@@ -8,6 +8,7 @@ namespace ShowInteractables
         
         private Material material;
         public Material emisisonMaterial;
+        public AudioSource Sound;
 
         void Start()
         {
@@ -43,6 +44,11 @@ namespace ShowInteractables
             {
                 mySystem.Stop();
             }
+        }
+
+        public void PlaySound()
+        {
+            Sound.Play();
         }
     }
 }
