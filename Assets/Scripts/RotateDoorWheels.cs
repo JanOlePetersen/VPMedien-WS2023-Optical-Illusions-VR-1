@@ -14,6 +14,7 @@ namespace DoorRotation
         private GameObject controller;
         private float oldX, oldY, oldZ;
         private Material defaultMat;
+        private Vector3 rotation;
         private bool right = false;
         public bool useYZ = true;
         public GameObject interactor;
@@ -32,6 +33,7 @@ namespace DoorRotation
         void Start()
         {
             defaultMat = interactor.GetComponent<MeshRenderer>().material;
+            rotation = new Vector3(gameObject.transform.localEulerAngles.x, gameObject.transform.localEulerAngles.y, gameObject.transform.localEulerAngles.z);
             i = 0;
         }
 
@@ -141,7 +143,7 @@ namespace DoorRotation
         {
             if (openDoor)
             {
-                gameObject.transform.localEulerAngles = new Vector3(0, 180, 0);
+                gameObject.transform.localEulerAngles = rotation;
                 if (i <= 60)
                 {
                     Door.transform.Rotate(new Vector3(0.0f, -1.0f * multiplyer, 0.0f));
