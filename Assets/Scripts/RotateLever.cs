@@ -46,7 +46,7 @@ public class RotateLever : XRBaseInteractable
                 }
             }
 
-            if (angleZ >= 180)
+            if (angleZ >= 210)
             {
                 Sound.Play();
                 EndRotation(170f);
@@ -85,8 +85,12 @@ public class RotateLever : XRBaseInteractable
     {
         float z = ((controller.transform.position.y - oldY) * 240);
         float angleZ;
-        angleZ = ((controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
 
+        if (controller.transform.position.y < 0) {
+            angleZ = ((-controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
+        }  else {
+            angleZ = ((controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
+        }
 
         Rotate(angleZ);
     }
