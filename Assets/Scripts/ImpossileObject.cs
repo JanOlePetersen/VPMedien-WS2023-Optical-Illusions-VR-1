@@ -13,6 +13,7 @@ public class ImpossileObject : MonoBehaviour
     public float timeToTurn = 50;
     public float offset = 5;
     public Animator anim;
+    public AudioSource Sound;
 
 
     // Start is called before the first frame update
@@ -38,6 +39,7 @@ public class ImpossileObject : MonoBehaviour
         {
             Destroy(gameObject.GetComponent<XRGrabInteractable>());
             gameObject.transform.localEulerAngles = destinationRotation;
+            Sound.Play();
 
             anim.SetBool("done", true);
             //StartCoroutine(Turn());

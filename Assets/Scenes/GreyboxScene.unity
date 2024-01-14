@@ -12105,6 +12105,7 @@ MonoBehaviour:
   oldRoom: {fileID: 1406668924}
   newRoom: {fileID: 1819184312}
   roomOG: {fileID: 706968028}
+  Sound: {fileID: 0}
 --- !u!1001 &369813968
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18779,6 +18780,7 @@ MonoBehaviour:
   oldRoom: {fileID: 1406668924}
   newRoom: {fileID: 1819184312}
   roomOG: {fileID: 706968028}
+  Sound: {fileID: 1096631569}
 --- !u!65 &451623922
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -40637,6 +40639,7 @@ MonoBehaviour:
   timeToTurn: 5
   offset: 5
   anim: {fileID: 41534955}
+  Sound: {fileID: 1096631569}
 --- !u!114 &982628794
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -106674,6 +106677,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   target: {fileID: 3253593070614977078}
   WheelRotator: {fileID: 25440834}
+  Sound: {fileID: 1096631569}
 --- !u!64 &2058633376
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -119000,7 +119004,7 @@ Transform:
   m_GameObject: {fileID: 2136285224}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.2843, y: 0.4597949, z: 1}
+  m_LocalPosition: {x: 0.284, y: 0.4597949, z: -0.7459}
   m_LocalScale: {x: 0.62500006, y: 0.62500006, z: 0.62500006}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -127718,7 +127722,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!1 &919132148848911050
 GameObject:
   m_ObjectHideFlags: 0
@@ -177882,7 +177886,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41ee4efa291117c4baa15705e0ddb054, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Sound: {fileID: 0}
+  Sound: {fileID: 1096631569}
 --- !u!4 &3592523628029756887
 Transform:
   m_ObjectHideFlags: 0
@@ -188728,7 +188732,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41ee4efa291117c4baa15705e0ddb054, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Sound: {fileID: 0}
+  Sound: {fileID: 1096631569}
 --- !u!23 &4028775983472790806
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -245837,7 +245841,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41ee4efa291117c4baa15705e0ddb054, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Sound: {fileID: 0}
+  Sound: {fileID: 1096631569}
 --- !u!33 &7105595039346093848
 MeshFilter:
   m_ObjectHideFlags: 0
