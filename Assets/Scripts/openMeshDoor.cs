@@ -12,7 +12,8 @@ public class OpenMeshDoor : MonoBehaviour
     public Material green;
     private bool used = false;
     int i = 0;
-    
+    public AudioSource Sound;
+
     void Update()
     {
         if (!used) {
@@ -20,7 +21,9 @@ public class OpenMeshDoor : MonoBehaviour
             var m_target2 = GameObject.Find("Target2").GetComponent<MeshRenderer>().materials;
             var m_target3 = GameObject.Find("Target3").GetComponent<MeshRenderer>().materials;
             var greenStr = green.ToString().Substring(0, 21);
-            if (m_target1[1].ToString().Substring(0, 21) == greenStr && m_target2[1].ToString().Substring(0, 21) == greenStr && m_target3[1].ToString().Substring(0, 21) == greenStr) {
+            if (m_target1[1].ToString().Substring(0, 21) == greenStr && m_target2[1].ToString().Substring(0, 21) == greenStr && m_target3[1].ToString().Substring(0, 21) == greenStr)
+            {
+                Sound.Play();
                 Open();
             }
         }
