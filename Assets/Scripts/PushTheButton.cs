@@ -17,16 +17,16 @@ public class PushTheButton : MonoBehaviour
     {
         Debug.Log(PushOffset.transform.position.y);
 
-        if(PushOffset.transform.position.y < 1.03f)
+        if(PushOffset.transform.position.y < 1.028f)
         {
-            //if (unPushed == 1)
-            //{
+            if (unPushed < 1)
+            {
                 FinalDoor.SetBool("open", true);
                 Sound.Play();
                 Destroy(buttonAnimation.GetComponent<Colliding>());
                 buttonAnimation.GetComponent<ParticleSystem>().Stop();
-            //}
-            //unPushed++;
+            }
+            unPushed++;
         }
     }
 }

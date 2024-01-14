@@ -35,7 +35,12 @@ namespace DoorRotation
             defaultMat = interactor.GetComponent<MeshRenderer>().material;
             rotation = new Vector3(gameObject.transform.localEulerAngles.x, gameObject.transform.localEulerAngles.y, gameObject.transform.localEulerAngles.z);
             i = 0;
+            if (shortenCloseTime) {
+                shorten = 100;
+            }
         }
+        public bool shortenCloseTime = false;
+        private int shorten = 0;
 
         void Rotate(float angleZ)
         {
@@ -151,16 +156,16 @@ namespace DoorRotation
                 }
             }
 
-            if (closeDoor && i <= 260 && i >= 60)
+            if (closeDoor && i <= 260 - shorten && i >= 60)
             {
                 i++;
             }
-            if (closeDoor && i >= 260 && i <= 320)
+            if (closeDoor && i >= 260 - shorten && i <= 320 - shorten)
             {
                 Door.transform.Rotate(new Vector3(0.0f, 1.0f * multiplyer, 0.0f));
                 i++;
             }
-            if (i >= 320)
+            if (i >= 320 - shorten)
             {
                 if (Show1 != null) Show1.SetActive(true);
                 if (Show2 != null) Show2.SetActive(true);

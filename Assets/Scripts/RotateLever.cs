@@ -27,7 +27,7 @@ public class RotateLever : XRBaseInteractable
         {
             angleZ = 0;
         }
-        Debug.Log(angleZ);
+        
         if (angleZ < 200)
         {
             if (gameObject.transform.localEulerAngles.z < -110) {
