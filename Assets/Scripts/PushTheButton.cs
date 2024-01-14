@@ -15,16 +15,18 @@ public class PushTheButton : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(PushOffset.transform.position.y < 1.04f)
+        Debug.Log(PushOffset.transform.position.y);
+
+        if(PushOffset.transform.position.y < 1.03f)
         {
-            if (unPushed == 1)
-            {
+            //if (unPushed == 1)
+            //{
                 FinalDoor.SetBool("open", true);
                 Sound.Play();
                 Destroy(buttonAnimation.GetComponent<Colliding>());
                 buttonAnimation.GetComponent<ParticleSystem>().Stop();
-            }
-            unPushed++;
+            //}
+            //unPushed++;
         }
     }
 }
