@@ -15,7 +15,7 @@ public class PushTheButton : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        Debug.Log(PushOffset.transform.position.y);
+        //Debug.Log(PushOffset.transform.position.y);
 
         if(PushOffset.transform.position.y < 0.935f)
         {
