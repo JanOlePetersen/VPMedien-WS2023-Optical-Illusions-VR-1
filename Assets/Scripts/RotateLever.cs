@@ -26,7 +26,7 @@ public class RotateLever : XRBaseInteractable
     {
         if (angleZ < 0)
         {
-            angleZ = -angelZ;
+            angleZ = -angleZ;
         }
 
         if (angleZ < 170)
