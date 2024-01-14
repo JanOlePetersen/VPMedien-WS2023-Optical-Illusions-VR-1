@@ -11274,80 +11274,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 5db311ffa5f7a764aa24fdcca7413cb2, type: 3}
   m_PrefabInstance: {fileID: 347846493}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &349953362
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 349953363}
-  - component: {fileID: 349953365}
-  - component: {fileID: 349953364}
-  m_Layer: 7
-  m_Name: TutorialCollider
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &349953363
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 349953362}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.39600003, y: 0.505, z: 0.27200007}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 782180022}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &349953364
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 349953362}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 01bc2217a37bb794ba7127b2695d8237, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Show1: {fileID: 1794138220}
-  Show2: {fileID: 1924697743630711996}
-  Show3: {fileID: 0}
-  Show4: {fileID: 0}
-  Remove1: {fileID: 782180021}
-  Remove2: {fileID: 0}
-  Remove3: {fileID: 0}
-  Remove4: {fileID: 0}
---- !u!65 &349953365
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 349953362}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 4224
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.43020773, y: 2.1305764, z: 1.1701182}
-  m_Center: {x: 0.33279902, y: 0.5652882, z: -0.08505911}
 --- !u!1 &350654277
 GameObject:
   m_ObjectHideFlags: 0
@@ -31720,7 +31646,6 @@ Transform:
   - {fileID: 1789964558}
   - {fileID: 1262326509}
   - {fileID: 1293436279}
-  - {fileID: 349953363}
   - {fileID: 1859193364}
   m_Father: {fileID: 543450652150954266}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -57969,7 +57894,7 @@ GameObject:
   - component: {fileID: 1358252410}
   - component: {fileID: 1358252412}
   - component: {fileID: 1358252411}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: tutorial text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -58015,8 +57940,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Die T\xFCr scheint nicht aufzugehen, probiere das T\xFCrrad wieder anzubringen,
-    um herrauszufinden, wie du es aufhebst betrachte deine rechte Hand."
+  m_text: "T\xFCr\xF6ffnung erfolgt \xFCber manuelle Drehung des T\xFCrrades.\n\nSollte
+    dieses Fehlen, bitte Ersatzrad aufnehmen und an der T\xFCr befestigen.\n\nBei
+    Orientierungsproblemen stets die n\xE4chste verf\xFCgbare T\xFCr \xF6ffnen."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d93aab159e0dc3645809a87cd2de8035, type: 2}
   m_sharedMaterial: {fileID: -367202169141708668, guid: d93aab159e0dc3645809a87cd2de8035, type: 2}
@@ -58025,8 +57951,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 2197815295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 0.50980395}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -58079,7 +58005,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: -0.05331731, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -127419,7 +127345,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!1 &919132148848911050
 GameObject:
   m_ObjectHideFlags: 0
@@ -127467,7 +127393,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &920292855987702941
 MonoBehaviour:
   m_ObjectHideFlags: 0
