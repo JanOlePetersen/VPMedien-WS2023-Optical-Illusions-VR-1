@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 0.28
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.049143665, g: 0.12848735, b: 0.14586625, a: 0.28}
+  m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 0.28}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -559,9 +559,9 @@ MonoBehaviour:
   Door: {fileID: 1155298509273353244}
   multiplyer: 1.1
   Sound: {fileID: 977696721}
-  Show1: {fileID: 0}
+  Show1: {fileID: 1924697743630711996}
   Show2: {fileID: 0}
-  Remove1: {fileID: 0}
+  Remove1: {fileID: 782180021}
   Remove2: {fileID: 0}
 --- !u!135 &25440837
 SphereCollider:
@@ -2472,9 +2472,9 @@ MonoBehaviour:
   Door: {fileID: 1083721998}
   multiplyer: 1.2
   Sound: {fileID: 977696721}
-  Show1: {fileID: 0}
+  Show1: {fileID: 1415312829747556776}
   Show2: {fileID: 0}
-  Remove1: {fileID: 0}
+  Remove1: {fileID: 1924697743630711996}
   Remove2: {fileID: 0}
 --- !u!135 &113966059
 SphereCollider:
@@ -10236,7 +10236,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &349953363
 Transform:
   m_ObjectHideFlags: 0
@@ -11661,7 +11661,7 @@ MonoBehaviour:
   Sound: {fileID: 0}
   Show1: {fileID: 0}
   Show2: {fileID: 0}
-  Remove1: {fileID: 0}
+  Remove1: {fileID: 919132148848911050}
   Remove2: {fileID: 0}
 --- !u!135 &413850952
 SphereCollider:
@@ -12119,7 +12119,7 @@ GameObject:
   - component: {fileID: 434730906}
   - component: {fileID: 434730905}
   - component: {fileID: 434730904}
-  m_Layer: 0
+  m_Layer: 15
   m_Name: Door Valve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17826,7 +17826,7 @@ GameObject:
   - component: {fileID: 475600766}
   - component: {fileID: 475600765}
   - component: {fileID: 475600764}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Impossible image
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18564,7 +18564,7 @@ Transform:
   m_GameObject: {fileID: 522660125}
   serializedVersion: 2
   m_LocalRotation: {x: 0.000000030908623, y: 0.7071068, z: 0.7071067, w: 0.000000030908616}
-  m_LocalPosition: {x: 0, y: 2.514792, z: 0}
+  m_LocalPosition: {x: 0, y: 2.2, z: 0}
   m_LocalScale: {x: -100, y: -100, z: -100}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -19090,13 +19090,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 545528223}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 1.486, y: 0.505, z: -0.998}
+  m_LocalRotation: {x: 0, y: 0.80778414, z: 0, w: 0.5894784}
+  m_LocalPosition: {x: 1.486, y: 0.505, z: -1.181}
   m_LocalScale: {x: 0.20000002, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1908680369}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 107.76, z: 0}
 --- !u!114 &545528225
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19434,7 +19434,7 @@ GameObject:
   - component: {fileID: 557196348}
   - component: {fileID: 557196347}
   - component: {fileID: 557196346}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: button pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26064,10 +26064,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.007903093
+  m_Radius: 0.011417815
   m_Height: 0.03480046
   m_Direction: 1
-  m_Center: {x: -0.00028559566, y: -0.0036262777, z: 0.003268812}
+  m_Center: {x: -0.00028559566, y: -0.0036262777, z: 0.006783538}
 --- !u!1 &576257824
 GameObject:
   m_ObjectHideFlags: 0
@@ -26180,7 +26180,7 @@ Transform:
   m_GameObject: {fileID: 586124004}
   serializedVersion: 2
   m_LocalRotation: {x: 0.000000030908623, y: 0.7071068, z: 0.7071067, w: 0.000000030908616}
-  m_LocalPosition: {x: 0, y: 2.514792, z: 0}
+  m_LocalPosition: {x: 0, y: 2.2, z: 0}
   m_LocalScale: {x: -100, y: -99.99998, z: -99.99998}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -27048,7 +27048,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &602777354
 Transform:
   m_ObjectHideFlags: 0
@@ -28070,7 +28070,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &671835534
 Transform:
   m_ObjectHideFlags: 0
@@ -28125,8 +28125,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.43020773, y: 2.1305764, z: 1.1701182}
-  m_Center: {x: 0.33279902, y: 0.5652882, z: -0.08505911}
+  m_Size: {x: 13.929428, y: 2.1305764, z: 0.95279855}
+  m_Center: {x: 1.0101043, y: 0.5652882, z: -0.09403154}
 --- !u!1001 &677798621
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -28233,7 +28233,7 @@ GameObject:
   - component: {fileID: 689047203}
   - component: {fileID: 689047202}
   - component: {fileID: 689047201}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Impossible image (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45406,7 +45406,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1067166435
 Transform:
   m_ObjectHideFlags: 0
@@ -45475,7 +45475,7 @@ GameObject:
   - component: {fileID: 1069006024}
   - component: {fileID: 1069006023}
   - component: {fileID: 1069006022}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: button pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -48191,13 +48191,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1255809959}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.011000958, y: 0.000013570835, z: 0.0011343014}
+  m_LocalRotation: {x: -0.20163666, y: -0.2509721, z: -0.1245944, w: 0.93852645}
+  m_LocalPosition: {x: 0.02172, y: -0.0162, z: 0.00284}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1946667043}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -26.169, y: -27.963, z: -8.5}
 --- !u!23 &1255809961
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -48605,7 +48605,7 @@ GameObject:
   - component: {fileID: 1277839368}
   - component: {fileID: 1277839367}
   - component: {fileID: 1277839366}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: button pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -53839,7 +53839,7 @@ GameObject:
   - component: {fileID: 1286940844}
   - component: {fileID: 1286940843}
   - component: {fileID: 1286940842}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Impossible image (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -54637,9 +54637,9 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2780079193034442088, guid: f0238e7fb5810d04c86437c9bb3e43dc, type: 3}
-  - {fileID: 6509383921711574797, guid: f0238e7fb5810d04c86437c9bb3e43dc, type: 3}
-  - {fileID: 7243678739363559485, guid: f0238e7fb5810d04c86437c9bb3e43dc, type: 3}
+  - {fileID: 2100000, guid: 61ac0f7f0789fe04bbe7a83877d619b3, type: 2}
+  - {fileID: 2100000, guid: ca7e3fcf02f04914aa5086315057ce16, type: 2}
+  - {fileID: 2100000, guid: d42fb4ab6adf97a4f80500791fecd8de, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -57384,7 +57384,7 @@ GameObject:
   - component: {fileID: 1517522541}
   - component: {fileID: 1517522540}
   - component: {fileID: 1517522539}
-  m_Layer: 7
+  m_Layer: 8
   m_Name: Door Valve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63964,11 +63964,11 @@ MonoBehaviour:
   useYZ: 0
   interactor: {fileID: 434730902}
   Door: {fileID: 1544361679}
-  multiplyer: -1.2
+  multiplyer: 1.2
   Sound: {fileID: 977696721}
-  Show1: {fileID: 0}
-  Show2: {fileID: 0}
-  Remove1: {fileID: 0}
+  Show1: {fileID: 671835533}
+  Show2: {fileID: 9060241183162704996}
+  Remove1: {fileID: 1544361679}
   Remove2: {fileID: 0}
 --- !u!135 &1612218186
 SphereCollider:
@@ -71189,7 +71189,7 @@ Transform:
   m_GameObject: {fileID: 1729687311}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -1, z: -0, w: 0}
-  m_LocalPosition: {x: 1.861, y: 2.705, z: -2.488}
+  m_LocalPosition: {x: 2.092, y: 2.705, z: -2.488}
   m_LocalScale: {x: 0.42, y: 1, z: 0.47}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -71234,8 +71234,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.43020773, y: 2.1305764, z: 1.1701182}
-  m_Center: {x: 0.33279902, y: 0.5652882, z: -0.08505911}
+  m_Size: {x: 0.43020767, y: 2.1305764, z: 2.6021657}
+  m_Center: {x: 0.33279902, y: 0.5652882, z: 0.27058148}
 --- !u!1 &1731692288
 GameObject:
   m_ObjectHideFlags: 0
@@ -72434,7 +72434,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1794138221
 Transform:
   m_ObjectHideFlags: 0
@@ -72527,8 +72527,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.43020773, y: 2.1305764, z: 1.1701182}
-  m_Center: {x: 0.33279902, y: 0.5652882, z: -0.08505911}
+  m_Size: {x: 0.81230503, y: 2.1305764, z: 1.1701182}
+  m_Center: {x: 0.14174964, y: 0.5652882, z: -0.0850591}
 --- !u!1001 &1802461532
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -86103,10 +86103,10 @@ MonoBehaviour:
   Door: {fileID: 8617835152491531860}
   multiplyer: 1.5
   Sound: {fileID: 977696721}
-  Show1: {fileID: 0}
+  Show1: {fileID: 602777353}
   Show2: {fileID: 0}
-  Remove1: {fileID: 0}
-  Remove2: {fileID: 0}
+  Remove1: {fileID: 919132148430611360}
+  Remove2: {fileID: 1794138220}
 --- !u!135 &2011375809
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -91848,7 +91848,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2049646232
 Transform:
   m_ObjectHideFlags: 0
@@ -102642,7 +102642,7 @@ Transform:
   m_GameObject: {fileID: 2077178286}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 1.486, y: 0.505, z: -0.888}
+  m_LocalPosition: {x: 1.486, y: 0.505, z: -0.939}
   m_LocalScale: {x: 0.20000002, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -104213,7 +104213,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Show1: {fileID: 1819184312}
-  Show2: {fileID: 0}
+  Show2: {fileID: 706968028}
   Show3: {fileID: 0}
   Show4: {fileID: 0}
   Remove1: {fileID: 1406668924}
@@ -105955,7 +105955,7 @@ GameObject:
   - component: {fileID: 8844848890832367348}
   - component: {fileID: 174032711328027686}
   - component: {fileID: 4214446385939283063}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: glass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -105974,7 +105974,7 @@ GameObject:
   - component: {fileID: 8844848890088764449}
   - component: {fileID: 174032712329121523}
   - component: {fileID: 4214446387057354402}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: glass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -106637,7 +106637,7 @@ GameObject:
   - component: {fileID: 7677474317125353246}
   - component: {fileID: 1649752834220431763}
   - component: {fileID: 2521153615010858828}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: EmergencyStop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -106655,7 +106655,7 @@ GameObject:
   - component: {fileID: 7677474316444591563}
   - component: {fileID: 1649752833589412678}
   - component: {fileID: 2521153613976804761}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: EmergencyStop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -113001,7 +113001,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!1 &919132148848911050
 GameObject:
   m_ObjectHideFlags: 0
@@ -123904,7 +123904,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: 1e449e63dbac9954a97cce0eda5c2f5c, type: 2}
-  - {fileID: -8309319643020345216, guid: 7ab6f3b0fd1a6ba41b2a47766c16613f, type: 3}
+  - {fileID: 2100000, guid: f989506bead56d44caa86b033de2e1e7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -144025,7 +144025,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!23 &1954350992974636503
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -144916,7 +144916,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1294979101670563952}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -150694,7 +150694,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: 1e449e63dbac9954a97cce0eda5c2f5c, type: 2}
-  - {fileID: -8309319643020345216, guid: 7ab6f3b0fd1a6ba41b2a47766c16613f, type: 3}
+  - {fileID: 2100000, guid: f989506bead56d44caa86b033de2e1e7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -150737,7 +150737,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: 1e449e63dbac9954a97cce0eda5c2f5c, type: 2}
-  - {fileID: -8309319643020345216, guid: 7ab6f3b0fd1a6ba41b2a47766c16613f, type: 3}
+  - {fileID: 2100000, guid: f989506bead56d44caa86b033de2e1e7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -150974,7 +150974,7 @@ GameObject:
   - component: {fileID: 11230805474915709}
   - component: {fileID: 414531601184716615}
   - component: {fileID: 6908641024832743296}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Projection Wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -156579,7 +156579,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2814971318874088793}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -156595,7 +156595,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2814971320138907532}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -162975,7 +162975,7 @@ GameObject:
   - component: {fileID: 6657348392160016951}
   - component: {fileID: 2309608113006763194}
   - component: {fileID: 1446947385714262629}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: EmergencyStop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -173718,7 +173718,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ca7e3fcf02f04914aa5086315057ce16, type: 2}
+  - {fileID: 2100000, guid: 0a6388dd7825b6f4aadd20820a5ee0a4, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -190346,6 +190346,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Interaction Affordance
       objectReference: {fileID: 0}
+    - target: {fileID: 3774509235512974894, guid: eb9104ef66b7305468adb3697fdeed5e, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 4896237787779704601, guid: eb9104ef66b7305468adb3697fdeed5e, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 5258331117553129771, guid: eb9104ef66b7305468adb3697fdeed5e, type: 3}
       propertyPath: m_RootOrder
       value: 0
@@ -190731,7 +190739,7 @@ GameObject:
   - component: {fileID: 8388177131062622976}
   - component: {fileID: 8388177131062622975}
   - component: {fileID: 8388177131062622974}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Push Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -211726,7 +211734,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8483099133619270164}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: EmergencyStopOffset
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -211742,7 +211750,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8483099132353931457}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: EmergencyStopOffset
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -212268,8 +212276,8 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -2039218799539206217, guid: 7ab6f3b0fd1a6ba41b2a47766c16613f, type: 3}
-  - {fileID: -1561660181216592469, guid: 7ab6f3b0fd1a6ba41b2a47766c16613f, type: 3}
+  - {fileID: 2100000, guid: f989506bead56d44caa86b033de2e1e7, type: 2}
+  - {fileID: 2100000, guid: 69beab218aebaf14db2a5eff3b1011db, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -224042,7 +224050,7 @@ GameObject:
   - component: {fileID: 194711954770464914}
   - component: {fileID: 3160610651999122744}
   - component: {fileID: 7378533594513894530}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Emergency Stop Plate
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -224060,7 +224068,7 @@ GameObject:
   - component: {fileID: 194711954176084551}
   - component: {fileID: 3160610650864267245}
   - component: {fileID: 7378533595849487959}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Emergency Stop Plate
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -245830,8 +245838,8 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -2039218799539206217, guid: 7ab6f3b0fd1a6ba41b2a47766c16613f, type: 3}
-  - {fileID: -1561660181216592469, guid: 7ab6f3b0fd1a6ba41b2a47766c16613f, type: 3}
+  - {fileID: 2100000, guid: f989506bead56d44caa86b033de2e1e7, type: 2}
+  - {fileID: 2100000, guid: 69beab218aebaf14db2a5eff3b1011db, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -245873,8 +245881,8 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -2039218799539206217, guid: 7ab6f3b0fd1a6ba41b2a47766c16613f, type: 3}
-  - {fileID: -1561660181216592469, guid: 7ab6f3b0fd1a6ba41b2a47766c16613f, type: 3}
+  - {fileID: 2100000, guid: f989506bead56d44caa86b033de2e1e7, type: 2}
+  - {fileID: 2100000, guid: 69beab218aebaf14db2a5eff3b1011db, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -256656,7 +256664,7 @@ GameObject:
   - component: {fileID: 3772811819588505454}
   - component: {fileID: 2104526303806057156}
   - component: {fileID: 5804480314158035838}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Emergency Stop Plate
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -257597,7 +257605,7 @@ GameObject:
   - component: {fileID: 7240069619905626301}
   - component: {fileID: 2709712979949014233}
   - component: {fileID: 4792027405769064404}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Push Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -257617,7 +257625,7 @@ GameObject:
   - component: {fileID: 7240069620856461928}
   - component: {fileID: 2709712980576949772}
   - component: {fileID: 4792027404872754433}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Push Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -257644,7 +257652,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: ca7e3fcf02f04914aa5086315057ce16, type: 2}
+  - {fileID: 2100000, guid: 0a6388dd7825b6f4aadd20820a5ee0a4, type: 2}
   - {fileID: 2100000, guid: 7f230461256d1ac499de453c106fa1c5, type: 2}
   - {fileID: 2100000, guid: 2211e9ea501afb24695f8db87c9fada8, type: 2}
   - {fileID: 2100000, guid: d1d72921d43288946ade6eba49af5941, type: 2}
@@ -268571,7 +268579,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4851076736120958440}
   - component: {fileID: 8880774099061484222}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: EmergencyStopOffset
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -273887,7 +273895,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &9071545792116110779
 MonoBehaviour:
   m_ObjectHideFlags: 0
