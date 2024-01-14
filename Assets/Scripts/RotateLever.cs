@@ -15,6 +15,7 @@ public class RotateLever : XRBaseInteractable
     public GameObject interactable;
     private Vector3 leverRotation = new Vector3(0, 0, 30);
     public AudioSource Sound;
+    private float oldZ = 0f;
 
     void Start()
     {
@@ -27,15 +28,22 @@ public class RotateLever : XRBaseInteractable
         {
             angleZ = 1;
         }
-        
-        if (angleZ < 200)
+
+        if (angleZ < 170)
         {
-            if (gameObject.transform.localEulerAngles.z < -110) {
+            if (gameObject.transform.localEulerAngles.z < -110)
+            {
                 gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, 1);
-            } else {
-                gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
             }
-            
+            else
+            {
+                if (angleZ > oldZ + 20) {
+                    gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, oldZ + 20);
+                } else {
+                    gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
+                }
+            }
+
             if (angleZ >= 170)
             {
                 Sound.Play();
@@ -75,14 +83,8 @@ public class RotateLever : XRBaseInteractable
     {
         float z = ((controller.transform.position.y - oldY) * 240);
         float angleZ;
-        if (z > 0)
-        {
-            angleZ = ((controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
-        }
-        else
-        {
-            angleZ = -((controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
-        }
+        angleZ = ((controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
+
 
         Rotate(angleZ);
     }
