@@ -138,7 +138,7 @@ namespace DoorRotation
                 }
                 oldY = controller.transform.position.y;
             }
-            if (openDoor && i >= 55 && collider.gameObject.name == "Main Camera")
+            if (openDoor && i >= 60 && collider.gameObject.name == "Main Camera")
             {
                 closeDoor = true;
             }
