@@ -23,7 +23,7 @@ public class OpenMeshDoor : MonoBehaviour
             var greenStr = green.ToString().Substring(0, 21);
             if (m_target1[1].ToString().Substring(0, 21) == greenStr && m_target2[1].ToString().Substring(0, 21) == greenStr && m_target3[1].ToString().Substring(0, 21) == greenStr)
             {
-                Sound.Play();
+                if (i == 0)   Sound.Play();
                 Open();
             }
         }
