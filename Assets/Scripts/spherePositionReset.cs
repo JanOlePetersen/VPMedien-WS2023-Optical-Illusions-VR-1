@@ -13,9 +13,8 @@ public class SizeObjectReposition : MonoBehaviour
         rotation = gameObject.transform.rotation;
     }
 
-    private void OnCollisionEnter(Collision collision)
-    {
-        if (collision.gameObject.name == "PlaneGround") {
+    void Update () {
+        if (gameObject.transform.position.y <= -2.5) {
             gameObject.transform.position = startPos;
             gameObject.transform.localScale = scale;
             gameObject.transform.rotation = rotation;

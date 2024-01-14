@@ -10,6 +10,12 @@ public class CollidingSizeObject : MonoBehaviour
         startPos = gameObject.transform.position;
     }
 
+    void Update () {
+        if (gameObject.transform.position.y <= -2.5) {
+            gameObject.transform.position = startPos;
+        }
+    }
+
     private void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.name == "Target1" || collision.gameObject.name == "Target2" || collision.gameObject.name == "Target3")
@@ -39,8 +45,6 @@ public class CollidingSizeObject : MonoBehaviour
 
             collision.gameObject.GetComponent<CapsuleCollider>().enabled = false;
             gameObject.GetComponent<Rigidbody>().detectCollisions = false;
-        } else if (collision.gameObject.name == "PlaneGround") {
-            gameObject.transform.position = startPos;
         }
     }
 }
