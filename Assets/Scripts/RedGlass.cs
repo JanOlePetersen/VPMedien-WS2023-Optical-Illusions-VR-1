@@ -16,12 +16,12 @@ public class RedGlass : MonoBehaviour
 
         if (collision.gameObject.name.Equals("RedGlassHull"))
         {
+            Sound.Play();
             Destroy(collision.gameObject.GetComponent<XRGrabInteractable>());
             collision.gameObject.SetActive(false);
             oldRoom.SetActive(false);
             newRoom.SetActive(true);
             roomOG.SetActive(true);
-            Sound.Play();
         }
     }
 }

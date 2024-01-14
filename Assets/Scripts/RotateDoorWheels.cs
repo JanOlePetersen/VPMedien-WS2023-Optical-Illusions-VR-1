@@ -47,7 +47,7 @@ namespace DoorRotation
             //angleZ = angleZ;
             gameObject.transform.eulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
 
-            if (angleZ >= 100 && angleZ < 105)
+            if (angleZ % 360 >= 100 && angleZ % 360 < 105)
             {
                 EndRotation(100f);
             }

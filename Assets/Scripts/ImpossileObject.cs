@@ -39,9 +39,9 @@ public class ImpossileObject : MonoBehaviour
         {
             Destroy(gameObject.GetComponent<XRGrabInteractable>());
             gameObject.transform.localEulerAngles = destinationRotation;
-            Sound.Play();
 
             anim.SetBool("done", true);
+            Sound.Play();
             //StartCoroutine(Turn());
             redGlass.SetActive(true);
         }
