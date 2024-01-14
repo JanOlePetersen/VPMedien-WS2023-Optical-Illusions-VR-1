@@ -29,9 +29,9 @@ public class RotateLever : XRBaseInteractable
             angleZ = -angleZ;
         }
 
-        if (angleZ < 210)
+        if (angleZ < 200)
         {
-            if (gameObject.transform.localEulerAngles.z < -110)
+            if (gameObject.transform.localEulerAngles.z < -10)
             {
                 gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, 1);
             }
@@ -52,7 +52,6 @@ public class RotateLever : XRBaseInteractable
                 EndRotation(170f);
             }
         }
-        oldY = controller.transform.position.y;
         interactable.transform.localEulerAngles = leverRotation;
     }
 
@@ -88,8 +87,10 @@ public class RotateLever : XRBaseInteractable
 
         if (controller.transform.position.y < 0) {
             angleZ = ((-controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
+            oldY = -controller.transform.position.y;
         }  else {
             angleZ = ((controller.transform.position.y - oldY) * 240) + gameObject.transform.localEulerAngles.z;
+            oldY = controller.transform.position.y;
         }
 
         Rotate(angleZ);
