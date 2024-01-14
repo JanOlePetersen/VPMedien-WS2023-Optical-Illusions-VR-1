@@ -7,7 +7,7 @@ public class SizeObjectReposition : MonoBehaviour
     private Vector3 startPos;
     private Vector3 scale;
     private Quaternion rotation;
-    void Start(){
+    void Start() {
         startPos = gameObject.transform.position;
         scale = new Vector3(gameObject.transform.localScale.x, gameObject.transform.localScale.y, gameObject.transform.localScale.z);
         rotation = gameObject.transform.rotation;

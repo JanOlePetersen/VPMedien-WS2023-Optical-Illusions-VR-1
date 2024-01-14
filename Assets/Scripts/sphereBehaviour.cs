@@ -6,7 +6,7 @@ public class CollidingSizeObject : MonoBehaviour
 {
     private Vector3 startPos;
     public AudioSource Sound;
-    void Start(){
+    void Start() {
         startPos = gameObject.transform.position;
     }
 
