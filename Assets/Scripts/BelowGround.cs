@@ -2,7 +2,7 @@ using UnityEngine;
 using ShowInteractables;
 using UnityEngine.XR.Interaction.Toolkit;
 
-public class BelowGround : MonoBehaviour
+public class BelowGroundScript : MonoBehaviour
 {
     private Vector3 startPos;
     private Vector3 scale;
