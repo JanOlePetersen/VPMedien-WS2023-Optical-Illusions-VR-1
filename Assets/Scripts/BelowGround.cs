@@ -14,7 +14,7 @@ public class BelowGroundScript : MonoBehaviour
     }
 
     void Update () {
-        if (gameObject.transform.position.y <= -2.5) {
+        if (gameObject.transform.position.y <= -5) {
             gameObject.transform.position = startPos;
             gameObject.transform.localScale = scale;
             gameObject.transform.rotation = rotation;

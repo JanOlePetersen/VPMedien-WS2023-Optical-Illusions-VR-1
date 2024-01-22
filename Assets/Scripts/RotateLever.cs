@@ -37,9 +37,10 @@ public class RotateLever : XRBaseInteractable
             }
             else
             {
-                Debug.Log(angleZ);
                 if (angleZ > oldZ + 20) {
                     gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, oldZ + 20);
+                } else if (gameObject.transform.eulerAngles.z < 0) {
+                    gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, 30);
                 } else {
                     gameObject.transform.localEulerAngles = new Vector3(gameObject.transform.eulerAngles.x, gameObject.transform.eulerAngles.y, angleZ);
                     
