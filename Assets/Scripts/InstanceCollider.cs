@@ -8,10 +8,12 @@ public class NewBehaviourScript : MonoBehaviour
     public GameObject Show2;
     public GameObject Show3;
     public GameObject Show4;
+    public GameObject Show5;
     public GameObject Remove1;
     public GameObject Remove2;
     public GameObject Remove3;
     public GameObject Remove4;
+    public GameObject Remove5;
 
 
     private void OnTriggerEnter(Collider collider)
@@ -22,10 +24,12 @@ public class NewBehaviourScript : MonoBehaviour
             if (Show2 != null) Show2.SetActive(true);
             if (Show3 != null) Show3.SetActive(true);
             if (Show4 != null) Show4.SetActive(true);
+            if (Show5 != null) Show5.SetActive(true);
             if (Remove1 != null) Remove1.SetActive(false);
             if (Remove2 != null) Remove2.SetActive(false);
             if (Remove3 != null) Remove3.SetActive(false);
             if (Remove4 != null) Remove4.SetActive(false);
+            if (Remove5 != null) Remove5.SetActive(false);
         }
     }
 

@@ -30,6 +30,10 @@ namespace DoorRotation
         public GameObject Remove1;
         public GameObject Remove2;
 
+        public bool switchDoor = false;
+        public GameObject SwitchOut;
+        public GameObject SwitchIn;
+
         void Start()
         {
             defaultMat = interactor.GetComponent<MeshRenderer>().material;
@@ -153,6 +157,12 @@ namespace DoorRotation
                 {
                     Door.transform.Rotate(new Vector3(0.0f, -1.0f * multiplyer, 0.0f));
                     i++;
+                }
+                else if (i >= 60 && switchDoor == true)
+                {
+                    SwitchIn.SetActive(true);
+                    SwitchOut.SetActive(false);
+                    switchDoor = false;
                 }
             }
 
