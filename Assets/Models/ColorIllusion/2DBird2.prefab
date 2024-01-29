@@ -15,8 +15,8 @@ GameObject:
   - component: {fileID: 8431171003486781214}
   - component: {fileID: 6372864025546080606}
   - component: {fileID: 376126182923506867}
-  - component: {fileID: 2089294920825211097}
   - component: {fileID: 8433549037734865588}
+  - component: {fileID: 15949315038443823}
   m_Layer: 0
   m_Name: 2DBird2
   m_TagString: ClonedBird
@@ -4936,19 +4936,6 @@ ParticleSystemRenderer:
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
   m_MaskInteraction: 0
---- !u!114 &2089294920825211097
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5454081620951931567}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8fc867370594e2141881020ff0c150be, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
 --- !u!114 &8433549037734865588
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5113,3 +5100,17 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!114 &15949315038443823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5454081620951931567}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1122b3109cdf4864eb69f191fe72fd93, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
+  Sound: {fileID: 0}

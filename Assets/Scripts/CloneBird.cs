@@ -4,8 +4,6 @@ using System.Collections.Generic;
 using ShowInteractables;
 using UnityEngine.XR.Interaction.Toolkit;
 
-namespace ColorIllusionBehaviour
-{
     public class CloneBird : MonoBehaviour
     {
         GameObject cloned, controller;
@@ -198,4 +196,3 @@ namespace ColorIllusionBehaviour
             }
         }
     }
-}

@@ -4,11 +4,7 @@ using UnityEngine.Events;
 using UnityEngine.XR.Interaction.Toolkit;
 using ShowInteractables;
 
-/// <summary>
-/// An interactable knob that follows the rotation of the interactor
-/// </summary>
-namespace DoorRotation
-{
+namespace DoorRotation {
     public class RotateDoorWheel : XRBaseInteractable
     {
         private GameObject controller;

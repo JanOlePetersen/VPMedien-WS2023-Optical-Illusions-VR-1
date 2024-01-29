@@ -1,7 +1,6 @@
 using UnityEngine;
 
-namespace ShowInteractables
-{
+namespace ShowInteractables {
     public class Colliding : MonoBehaviour
     {
         ParticleSystem mySystem;
