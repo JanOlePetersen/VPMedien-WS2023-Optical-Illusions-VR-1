@@ -11,7 +11,7 @@ public class ImpossileObject : MonoBehaviour
     public GameObject projection;
     public GameObject redGlass;
     public float timeToTurn = 50;
-    public float offset = 10;
+    public float offset = 20;
     public Animator anim;
     public AudioSource Sound;
 
