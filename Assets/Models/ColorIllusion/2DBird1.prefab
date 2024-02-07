@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 1977167853801350157}
   - component: {fileID: 8080869057491701365}
   - component: {fileID: 5784735194763351534}
+  - component: {fileID: 2334320365034929517}
   m_Layer: 0
   m_Name: 2DBird1
   m_TagString: ClonedBird
@@ -4912,7 +4913,19 @@ MonoBehaviour:
       m_Calls: []
   m_SelectEntered:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2334320365034929517}
+        m_TargetAssemblyTypeName: ChangeScale, Assembly-CSharp
+        m_MethodName: setScale
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_SelectExited:
     m_PersistentCalls:
       m_Calls: []
@@ -5114,3 +5127,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
   Sound: {fileID: 0}
+--- !u!114 &2334320365034929517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4331560268497787007}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 687316c39da9b4a44ad9bc4b7bc447bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

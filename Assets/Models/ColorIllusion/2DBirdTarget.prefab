@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 5636408886872009465}
   - component: {fileID: 2757275385609446089}
   - component: {fileID: 2208052803828573167}
+  - component: {fileID: 6924970943777513925}
   m_Layer: 0
   m_Name: 2DBirdTarget
   m_TagString: ClonedBird
@@ -4987,9 +4988,9 @@ MonoBehaviour:
   m_SelectEntered:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: ColorIllusionBehaviour.CloneBird, Assembly-CSharp
-        m_MethodName: ActivateBird
+      - m_Target: {fileID: 6924970943777513925}
+        m_TargetAssemblyTypeName: ChangeScale, Assembly-CSharp
+        m_MethodName: setScale
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -5114,3 +5115,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   emisisonMaterial: {fileID: 2100000, guid: b74998f939909804b9c9cff00b54f3c4, type: 2}
   Sound: {fileID: 0}
+--- !u!114 &6924970943777513925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3718444656697720336}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 687316c39da9b4a44ad9bc4b7bc447bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
