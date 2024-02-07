@@ -156,8 +156,8 @@ namespace DoorRotation {
                 }
                 else if (i >= 60 && switchDoor == true)
                 {
-                    SwitchIn.SetActive(true);
-                    SwitchOut.SetActive(false);
+                    if (SwitchIn != null) SwitchIn.SetActive(true);
+                    if (SwitchOut != null) SwitchOut.SetActive(false);
                     switchDoor = false;
                 }
             }
