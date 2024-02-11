@@ -13,7 +13,7 @@ Zur Nutzung dieser Anwendung wird Unity benötigt. Die Entwicklung erfolgte dabe
 Dieses Repository muss dafür geklont und anschließend als Unity Projekt geöffnet werden.
 
 ### Nutzung der festen .exe Dateien
-Um die fertig kompilierten Versionen zu installieren, muss der Ordner "Builds.zp" heruntergeladen und entpackt werden.
+Um die fertig kompilierten Versionen zu installieren, muss der Ordner "Builds.zip" heruntergeladen und entpackt werden.
 
 ## Wie kann die Anwendung gestartet werden?  
 ### Mit Unity Editor
